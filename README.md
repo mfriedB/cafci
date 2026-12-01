@@ -29,6 +29,7 @@ Base: `https://raw.githubusercontent.com/mfriedB/cafci/datos/procesado/`
 - AUM promedio = numeral por día calendario / días del mes. Rendimiento = AUM final − AUM inicial − suscripciones netas.
 - Facturación = honorario % anual × patrimonio diario / 365.
 - Clases en dólares a pesos con el **promedio de dólar MEP y CCL del día** (es el tipo de cambio que usa 1816: validado día por día, desvío 0,3%). Con `"tipo_cambio": "mep"` en `config.json` se usa solo el MEP.
+- En los cierres de mes validados contra 1816 se usa el **tipo de cambio implícito de 1816** (`mapeo/dolar_1816.csv`: mediana de AUM CAFCI / AUM 1816 de los fondos en dólares), así el AUM inicial y final del mes coincide con 1816. Para agregar un mes: bajar Snapshot Industria · Métricas por Fondo de 1816 (fecha inicial = último día del mes anterior, fecha final = último día del mes), calcular la mediana y sumar la fila. Hoy: 31/10/2026 = 1.622,87 y 30/11/2026 = 1.698,34.
 - Se excluyen fondos cerrados y Decreto 596. Cada fondo toma el dato de su propia fecha (los que publican con
   atraso se toman de la planilla siguiente); días sin planilla se completan con la columna "día anterior".
 - Se descartan datos puntuales erróneos de la planilla (saltos de un día) y flujos imposibles.

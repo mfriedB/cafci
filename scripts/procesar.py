@@ -313,6 +313,13 @@ def main():
         else:
             tc = dl.mep
         tc = tc.dropna()
+        # tipo de cambio implicito de 1816 en fechas validadas (mapeo/dolar_1816.csv): 1816 usa una serie propia que no
+        # coincide con ninguna publica; en los cierres de mes validados se usa su valor para que el AUM coincida con 1816
+        ov_path = os.path.join(BASE, "mapeo", "dolar_1816.csv")
+        if os.path.exists(ov_path):
+            ov = pd.read_csv(ov_path, parse_dates=["fecha"]).dropna(subset=["tc_1816"]).set_index("fecha").tc_1816
+            tc = pd.concat([tc[~tc.index.isin(ov.index)], ov]).sort_index()
+            print("tipo de cambio 1816 aplicado en", len(ov), "fechas:", ", ".join(f"{d:%Y-%m-%d}" for d in ov.index))
         f = pd.to_datetime(D.fecha)
         D["fx_usd"] = tc.reindex(pd.date_range(tc.index.min(), max(tc.index.max(), f.max()))).ffill().reindex(f).values
         usd = D.moneda != "ARS"
