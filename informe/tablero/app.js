@@ -6,7 +6,7 @@
     const ult = M.fechas[M.lastMi].split("-").reverse().join("/");
     const gen = M.generado ? new Date(M.generado).toLocaleDateString("es-AR") : "";
     document.getElementById("meta").textContent = M.fuente === "1816"
-      ? `Datos 1816 (Métricas por Fondo) al ${ult} · meses sin subida de 1816: CAFCI/CNV, actualizado ${gen}`
+      ? `Datos 1816 (Métricas por Fondo) al ${ult}${M.baseFuente === "1816" ? "" : " · meses sin subida de 1816: CAFCI/CNV"} · actualizado ${gen}`
       : `Datos CAFCI/CNV al ${ult} · actualizado ${gen}`;
   };
   meta();

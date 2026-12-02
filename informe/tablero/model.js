@@ -83,7 +83,7 @@
     M.TC = (ind.tc_oficial || {}).serie || [];   // dólar oficial vendedor del BCRA, [[fecha, valor], ...]
     M.tcAl = f => { let v = null; for (const x of M.TC) { if (x[0] > f) break; v = x; } return v; };   // último dato hasta esa fecha
     M.base = { meses: M.meses.slice(), fechas: M.fechas.slice(), ARS: M.ARS, USD: M.USD };
-    M.fuente = "CAFCI/CNV";
+    M.baseFuente = M.fuente = ind.fuente || "CAFCI/CNV";   // "1816": bajadas de Métricas por Fondo de las carpetas del Power BI
     derivar();
   };
   function derivar() {
@@ -94,9 +94,9 @@
     M.idx = mes => M.meses.indexOf(mes);
   }
 
-  /* ---------- industria desde las subidas de 1816 ("Métricas por Fondo", carga_internos.js) ----------
-     El tablero va con 1816 como el Power BI: cada mes subido (en pesos y en dólares, por separado) reemplaza al de la base
-     CAFCI/CNV, y los meses posteriores al último mes subido no se muestran. Los meses que no se subieron siguen con CAFCI/CNV. */
+  /* ---------- industria desde las bajadas de 1816 ("Métricas por Fondo") ----------
+     La base (data/industria.json) son las bajadas de 1816 de las carpetas del Power BI (PBI - Mati y Fondos_1816_USD).
+     Cada mes subido a mano en Datos internos (en pesos y en dólares, por separado) agrega ese mes o reemplaza al de la base. */
   const pad2 = n => String(n).padStart(2, "0");
   const finMes = mes => { const [y, m] = mes.split("-").map(Number); return `${mes}-${pad2(new Date(Date.UTC(y, m, 0)).getUTCDate())}`; };
   // tipo de fondo (Categoria) de un subtipo de 1816: el que tiene en la base; si es nuevo, por el prefijo
@@ -124,10 +124,11 @@
   M.aplicar1816 = function (docs) {
     const B = M.base; docs = (docs || []).filter(d => d.mes && d.mes !== "fijo");
     if (!docs.length) {
-      Object.assign(M, { meses: B.meses.slice(), fechas: B.fechas.slice(), ARS: B.ARS, USD: B.USD, fuente: "CAFCI/CNV", meses1816: [] });
+      Object.assign(M, { meses: B.meses.slice(), fechas: B.fechas.slice(), ARS: B.ARS, USD: B.USD, fuente: M.baseFuente, meses1816: [] });
       derivar(); return;
     }
-    const ult = docs.map(d => d.mes).sort().pop();
+    // base CAFCI (versión anterior): el tablero llega hasta el último mes subido de 1816; base 1816: se suman todos los meses
+    const ult = M.baseFuente === "1816" ? "9999-12" : docs.map(d => d.mes).sort().pop();
     const meses = [...new Set(B.meses.filter(m => m <= ult).concat(docs.map(d => d.mes)))].sort();
     const fechas = meses.map(m => { const i = B.meses.indexOf(m); return i >= 0 ? B.fechas[i] : finMes(m); });
     const nuevo = new Map(meses.map((m, i) => [m, i]));
