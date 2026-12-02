@@ -224,6 +224,46 @@
       extra2: acdi.size ? { tipo: "acdis", meses: { [mes]: [...acdi.values()].map(z => [z[0], Math.round(z[1] * 1000) / 1000, Math.round(z[2] * 1000) / 1000]) } } : null };
   }
 
+  /* 1816 · Datos Patrimoniales · Snapshot Industria · "Métricas por Fondo" (industria, reemplaza a la base CAFCI en ese mes).
+     Acepta la tabulación cruzada que baja 1816 (snap_fci_fci.xlsx: -FCI-, -Gerente-, -Subtipo Fondo-, Patrimonio inicio/fin período,
+     Suscripciones netas, Patrimonio numeral, Honorarios Gerente y Depositaria en $) y los fondos_para_looker_AAAA-MM-DD.csv de las
+     carpetas "PBI - Mati" (pesos) y "Fondos_1816_USD" (dólares). Montos en millones. La moneda se reconoce comparando el total con
+     la base CAFCI del mes (se puede cambiar antes de guardar); el mes sale de la columna Fecha o del nombre del archivo. */
+  const M1816 = { fondo: ["fci", "fondo"], ger: ["gerente"], sub: ["subtipofondo", "subtipo", "subcategoria"], cat: ["categoria", "tipofondo"],
+    ini: ["patrimonioinicioperiodo", "auminicial"], fin: ["patrimoniofinperiodo", "aumfinal"], susc: ["suscripcionesnetas", "suscnetas"],
+    num: ["patrimonionumeral", "aumpromedio"], hg: ["honorariosgerente", "facturaciongerente"], hd: ["honorariosdepositaria", "facturaciondepo"], fecha: ["fecha"] };
+  function cab1816(tab) {
+    for (let i = 0; i < Math.min(10, tab.length); i++) {
+      const raw = (tab[i] || []).map(limpio), hn = raw.map(norm), ix = {};
+      for (const [k, al] of Object.entries(M1816)) ix[k] = hn.findIndex((h, j) => al.includes(h) && !raw[j].includes("%"));
+      if (["fondo", "ger", "sub", "ini", "fin", "susc"].every(k => ix[k] >= 0)) return { fila: i, ix };
+    }
+    return null;
+  }
+  function metricas1816(tab, nombre, mesF, monF) {
+    const c = cab1816(tab);
+    if (!c) throw new Error("No encuentro las columnas de Métricas por Fondo de 1816 (-FCI-, -Gerente-, -Subtipo Fondo-, Patrimonio inicio período, Patrimonio fin período, Suscripciones netas).");
+    const { ix } = c, v = (r, k) => (ix[k] >= 0 ? r[ix[k]] : null), conFecha = ix.fecha >= 0, meses = {};
+    // sin columna Fecha: el mes de la fecha final si el nombre trae el rango (snap_fci_fci_2026-10-31_a_2026-11-30), si no el del nombre o el mes cerrado
+    const fs = String(nombre || "").match(/20\d{2}[-_.]\d{2}[-_.]\d{2}|\d{1,2}[-_.]\d{1,2}[-_.]20\d{2}/g);
+    const mesNom = fs && fs.length > 1 ? fechaDeNombre(fs[fs.length - 1]).slice(0, 7) : mesDeNombre(nombre);
+    for (const r of tab.slice(c.fila + 1)) {
+      const f = limpio(v(r, "fondo")); if (!r || !f || /^total$/i.test(f)) continue;
+      const mes = mesF || (conFecha ? aMes(v(r, "fecha")) : null) || mesNom; if (!mes) continue;
+      (meses[mes] = meses[mes] || []).push([f, limpio(v(r, "ger")), limpio(v(r, "cat")), limpio(v(r, "sub")),
+        num(v(r, "num")), num(v(r, "ini")), num(v(r, "fin")), num(v(r, "susc")), num(v(r, "hg")), num(v(r, "hd"))]);
+    }
+    const ms = Object.keys(meses).sort(); if (!ms.length) throw new Error("Encontré los encabezados de 1816 pero ninguna fila con fondo.");
+    let clave = monF, auto = false;
+    if (!clave) {   // pesos o dólares: el total más parecido al de la base CAFCI del mismo mes
+      const ult = ms[ms.length - 1], tot = meses[ult].reduce((a, r) => a + r[6], 0);
+      const a = window.M && M.totalBase ? M.totalBase(ult, "ARS") : null, u = window.M && M.totalBase ? M.totalBase(ult, "USD") : null;
+      clave = a && u && tot > 0 ? (Math.abs(Math.log(tot / a)) <= Math.abs(Math.log(tot / u)) ? "ARS" : "USD") : (/usd|d[oó]lar/i.test(nombre) ? "USD" : "ARS");
+      auto = true;
+    }
+    return { tipo: "metricas_1816", clave, monAuto: auto, sinFecha: !conFecha, meses };
+  }
+
   // Pase: compra y venta opuestas del mismo fondo, especie, VN y agente con números de operación a menos de 5
   function marcarPases(filas) {
     const opu = { COMPRA: "VENTA", VENTA: "COMPRA" }, grp = new Map(), U = x => limpio(x.tipo_op).toUpperCase();
@@ -253,7 +293,9 @@
     cuotapartistas: { nombre: "Posición CP: cuotapartistas por fondo y tipo de inversor", cols: ["Fondo", "categoria_tipo_inversor", "importe_usd_mill", "cuotapartistas"], unidad: "USD" },
     fact_fondo_area: { nombre: "% de facturación por fondo de cada área (Power BI, slides 50 a 53)", cols: ["area", "fondo", "share"], unidad: "%" },
     ratings: { nombre: "Ratings crediticios de los FCI (slide 44)", cols: ["fondo", "calificadora", "nota", "nota_anterior", "perspectiva", "fecha"], unidad: "" },
-    acdis: { nombre: "AUM por ACDI (sale de la Posición CP, slide 41)", cols: ["acdi", "ars_mill", "usd_mill"], unidad: "ARS / USD" }
+    acdis: { nombre: "AUM por ACDI (sale de la Posición CP, slide 41)", cols: ["acdi", "ars_mill", "usd_mill"], unidad: "ARS / USD" },
+    metricas_1816: { nombre: "1816 · Métricas por Fondo (industria)", cols: ["Fondo", "Gerente", "Categoria", "Subcategoria", "AUM_promedio", "AUM_Inicial",
+      "AUM_Final", "Susc_Netas", "Facturacion_Gerente", "Facturacion_Depo"], unidad: "millones" }
   };
   /* Plantillas Excel (una hoja, encabezados en la primera fila). Las de AUM, clientes e inversores reemplazan a las
      consultas DAX y se guardan con el mismo formato. Columnas: nombre normalizado → posibles encabezados. */
@@ -388,6 +430,7 @@
 
   /* ---- detección y normalización: devuelve {tipo, meses: {AAAA-MM: [[...], ...]}, aviso} ---- */
   function procesar(tab, forzar, nombre) {
+    if (forzar === "metricas_1816" || (!forzar && cab1816(tab))) return metricas1816(tab, nombre);
     const h0 = limpio(tab[0] && tab[0][0]);
     // 1) matriz del Power BI "Rporte de Comision por Fondos v2" (Datos con diseño actual): meses en filas
     if ((h0 === "Unidad Negocio" || h0 === "Fondos") && limpio(tab[1] && tab[1][0]) === "AnoMesCorto") {
@@ -574,6 +617,9 @@
     if (cq.length && cq[cq.length - 1].mes >= mesBase) { const u = cq[cq.length - 1];
       I.cuotapartistas = { archivo: u.archivo, filas: u.filas.map(f => ({ Fondo: f[0], categoria_tipo_inversor: f[1], importe_usd_mill: f[2], cuotapartistas: f[3] })) };
     } else I.cuotapartistas = base.cuotapartistas;
+    // industria: los meses subidos de 1816 reemplazan a la base CAFCI (model.js)
+    if (M.aplicar1816) M.aplicar1816(datos("metricas_1816"));
+    if (window.APP && APP.meta) APP.meta();
     I.manual = {};
     for (const t of ORDEN) { const docs = datos(t); if (docs.length) I.manual[t] = docs; }
     try { if (window.D && D.build) D.build(); } catch (e) { console.error(e); }
@@ -584,11 +630,11 @@
   const mesTxt = m => { if (m === "fijo") return "sin mes"; const [y, mm] = m.split("-"); return ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"][+mm - 1] + "-" + y.slice(2); };
   const rango = ms => (ms.length ? mesTxt(ms[0]) + (ms.length > 1 ? " a " + mesTxt(ms[ms.length - 1]) : "") : "–");
   function total(tipo, filas) {
-    const c = { com_unidad: 1, com_fondo: 1, aum_unidad: 1, aum_unidad_fondo: 2, clientes: 2, inversores: 3, terceros: 2, emisiones: 2, cerrados: 2, compraventa: 19, cuotapartistas: 2, serie_facturacion: 1, fact_fondo_area: 2, acdis: 1 }[tipo];
+    const c = { com_unidad: 1, com_fondo: 1, aum_unidad: 1, aum_unidad_fondo: 2, clientes: 2, inversores: 3, terceros: 2, emisiones: 2, cerrados: 2, compraventa: 19, cuotapartistas: 2, serie_facturacion: 1, fact_fondo_area: 2, acdis: 1, metricas_1816: 6 }[tipo];
     return c == null ? filas.length : filas.reduce((a, r) => a + (+r[c] || 0), 0);
   }
   const queMide = t => ({ com_unidad: "Facturación USD", com_fondo: "Facturación USD", inversores: "AUM", clientes: "AUM USD",
-    terceros: "AUM ARS", emisiones: "Facturación USD", cerrados: "Facturación USD", exclusiones: "Clientes", textos: "Textos", compraventa: "Monto USD mill.", cuotapartistas: "AUM USD mill.", serie_facturacion: "Facturación USD", fact_fondo_area: "Suma de % (≈100)", acdis: "AUM en pesos (millones)", ratings: "Fondos calificados" })[t] || "AUM USD";
+    terceros: "AUM ARS", emisiones: "Facturación USD", cerrados: "Facturación USD", exclusiones: "Clientes", textos: "Textos", compraventa: "Monto USD mill.", cuotapartistas: "AUM USD mill.", serie_facturacion: "Facturación USD", fact_fondo_area: "Suma de % (≈100)", acdis: "AUM en pesos (millones)", ratings: "Fondos calificados", metricas_1816: "AUM final (millones)" })[t] || "AUM USD";
   const nuevoId = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 7);
   // partes de hasta ~180 KB (límite de 256 KB por documento)
   function partir(filas) {
@@ -606,6 +652,7 @@
       <p class="ci-intro">Subí acá lo que bajes del Power BI o de tus planillas. Se procesa en tu navegador y se guarda en el tablero: cada mes se suma al histórico,
       y todo lo que no depende de CAFCI se actualiza enseguida. Si un mes ya estaba cargado, vale el archivo más nuevo (el anterior queda guardado en el histórico).</p>
       <details class="ci-ayuda"><summary>Qué bajar y de dónde</summary><ol>
+        <li><b>Industria (1816 · Métricas por Fondo)</b>: el tablero va con 1816, como el Power BI. En app.1816.com.ar › Datos Patrimoniales › Snapshot Industria › pestaña <i>Métricas por Fondo</i>, con fecha inicial = último día del mes anterior y fecha final = último día del mes: <i>Descargar › Tabulación cruzada › snap_fci_fci › Excel</i>, una vez con <i>Moneda de cálculo = ARS</i> y otra con <i>USD</i>. También sirven los <i>fondos_para_looker_AAAA-MM-DD.csv</i> de las carpetas <i>PBI - Mati</i> (pesos) y <i>Fondos_1816_USD</i> (dólares). El archivo no trae la fecha: revisá el mes y la moneda antes de guardar. Cada mes subido reemplaza a la base CAFCI de ese mes y el tablero llega hasta el último mes subido; los meses sin subida siguen con CAFCI/CNV.</li>
         <li><b>Facturación</b>: Power BI Service › <i>Rporte de Comision por Fondos v2</i> › página <i>Fondos YTD</i>. En la matriz grande: <i>Más opciones › Exportar datos › Datos con diseño actual</i> (.xlsx), una vez con <i>Analisis por = Unidad Negocio</i> y otra con <i>Fondos</i>. También sirven los Excel mensuales de las carpetas (<i>comisiones_fci_*.xlsx</i>, <i>comisiones_fondo_*.xlsx</i>).</li>
         <li><b>AUM interno y clientes</b>: modelo <i>DS Fondos - AM - Comisiones - Volumen - CuotaPartes</i> (área SelfService_Fondos) › <i>Abrir en la vista de consulta DAX</i>. Corré las consultas 1 a 3 de <code>informe/comite/consultas_dax.dax</code> y copiá cada resultado con <i>Copia › Toda la tabla</i>: pegalo abajo o guardalo como .txt.</li>
         <li><b>Plantillas de Excel</b> (<a href="https://github.com/mfriedB/cafci/tree/main/informe/plantillas" target="_blank" rel="noopener">bajarlas del repo</a>; cada una tiene una hoja de instrucciones): AUM y flujo por área comercial y fondo, clientes, inversores PH/PJ, fondos de terceros, emisiones primarias (con monto adjudicado y total colocado por Balanz), fondos fuera de CAFCI, clientes excluidos (Ex Meli), textos del mes y ratings crediticios de los FCI.</li>
@@ -638,7 +685,7 @@
     // de facturación traen meses distintos que no se repiten en el archivo siguiente: se guardan enteros
     const TODOS = new Set(["compraventa", "serie_facturacion"]);
     const aGuardar = p => { const ms = Object.keys(p.meses).sort(); return soloUltimo && ms.length > 1 && !TODOS.has(p.tipo) ? ms.slice(-1) : ms; };
-    const cargadoDe = (tipo, mes) => datos(tipo).find(d => d.mes === mes);
+    const cargadoDe = (tipo, mes, clave) => datos(tipo).find(d => d.mes === mes && (!clave || (d.clave || "") === clave));
     const ultimoCargado = tipo => { const ms = C.docs.filter(d => d.tipo === tipo).map(d => d.mes).filter(m => m !== "fijo").sort(); return ms[ms.length - 1]; };
 
     function dibujarPrev() {
@@ -649,11 +696,11 @@
       pendientes.forEach((p, i) => {
         if (p.error) { h += `<tr class="err"><td>${esc(p.archivo)}</td><td colspan="4">${p.tab ? `<select data-i="${i}"><option value="">elegir tipo…</option>${ORDEN.map(t => `<option value="${t}">${TIPOS[t].nombre}</option>`).join("")}</select>` : ""}${p.ayuda ? alarmaHtml(p) : esc(p.error)}</td><td><button class="ci-x" data-i="${i}" type="button" aria-label="Quitar">✕</button></td></tr>`; return; }
         const ms = Object.keys(p.meses).sort(), ult = ms[ms.length - 1], g = aGuardar(p);
-        const reemp = g.filter(m => cargadoDe(p.tipo, m)), uc = ultimoCargado(p.tipo);
+        const reemp = g.filter(m => cargadoDe(p.tipo, m, p.clave)), uc = ultimoCargado(p.tipo);
         const nota = (reemp.length ? `<div class="ci-sub">reemplaza ${reemp.length === 1 ? mesTxt(reemp[0]) : reemp.length + " meses"} ya cargado${reemp.length === 1 ? "" : "s"}</div>` : "")
           + (uc && ult && ult !== "fijo" && ult < uc ? `<div class="mal">es anterior al último mes cargado (${mesTxt(uc)})</div>` : "");
         h += `<tr><td>${esc(p.archivo)}</td><td><select data-i="${i}">${ORDEN.map(t => `<option value="${t}"${t === p.tipo ? " selected" : ""}>${TIPOS[t].nombre}</option>`).join("")}</select></td>
-          <td>${p.sinFecha ? `<input type="month" class="ci-mes" data-i="${i}" value="${ult}" title="El archivo no trae fecha: elegí a qué mes corresponde">` : rango(ms)}</td><td>${rango(g)}${nota}${p.extra ? `<div class="ci-sub">también arma: ${TIPOS[p.extra.tipo].nombre}${p.extra2 ? " y " + TIPOS[p.extra2.tipo].nombre : ""}</div>` : ""}${p.hoja ? `<div class="ci-sub">hoja «${esc(p.hoja)}»</div>` : ""}${p.tipo === "com_unidad" ? `<div class="ci-sub">también completa la serie de facturación (total ${g.length === 1 ? mesTxt(g[0]) : rango(g)}${datos("serie_facturacion").some(d => g.includes(d.mes)) ? ", salvo los meses que ya trae la serie subida" : ""})</div>` : ""}${p.tc ? (p.tc.fuente === "BCRA"
+          <td>${p.sinFecha ? `<input type="month" class="ci-mes" data-i="${i}" value="${ult}" title="El archivo no trae fecha: elegí a qué mes corresponde">` : rango(ms)}</td><td>${rango(g)}${nota}${p.extra ? `<div class="ci-sub">también arma: ${TIPOS[p.extra.tipo].nombre}${p.extra2 ? " y " + TIPOS[p.extra2.tipo].nombre : ""}</div>` : ""}${p.hoja ? `<div class="ci-sub">hoja «${esc(p.hoja)}»</div>` : ""}${p.tipo === "metricas_1816" ? `<div class="ci-sub">moneda <select class="ci-mon" data-i="${i}"><option value="ARS"${p.clave === "ARS" ? " selected" : ""}>pesos (ARS)</option><option value="USD"${p.clave === "USD" ? " selected" : ""}>dólares (USD)</option></select>${p.monAuto ? " (reconocida por el total)" : ""} · reemplaza la base CAFCI de ese mes en ${p.clave === "USD" ? "dólares" : "pesos"}</div>` : ""}${p.tipo === "com_unidad" ? `<div class="ci-sub">también completa la serie de facturación (total ${g.length === 1 ? mesTxt(g[0]) : rango(g)}${datos("serie_facturacion").some(d => g.includes(d.mes)) ? ", salvo los meses que ya trae la serie subida" : ""})</div>` : ""}${p.tc ? (p.tc.fuente === "BCRA"
             ? `<div class="ci-sub">pesos a USD al dólar oficial vendedor BCRA del ${p.tc.fecha.split("-").reverse().join("/")}: ${fmt(p.tc.valor, 2)}</div>`
             : `<div class="mal">sin dólar oficial del BCRA para esa fecha: se usa ${fmt(p.tc.valor)}</div>`) : ""}</td>
           <td class="n">${ult ? queMide(p.tipo) + " " + mesTxt(ult) + ": " + fmt(total(p.tipo, p.meses[ult])) : ""}</td><td><button class="ci-x" data-i="${i}" type="button" aria-label="Quitar">✕</button></td></tr>`;
@@ -663,10 +710,13 @@
         ${C.db ? "" : `<span class="ci-sub"> ${C.estado === "cargando" ? "Conectando con la base del tablero…" : "La base del tablero no está disponible en esta vista: abrilo desde claude.ai con tu usuario."}</span>`}`;
       prev.innerHTML = h;
       prev.querySelector(".ci-ult").addEventListener("change", e => { soloUltimo = e.target.checked; dibujarPrev(); });
-      prev.querySelectorAll("select").forEach(s => s.addEventListener("change", () => { const p = pendientes[+s.dataset.i];
+      prev.querySelectorAll("select:not(.ci-mon)").forEach(s => s.addEventListener("change", () => { const p = pendientes[+s.dataset.i];
         try { Object.assign(p, { sinFecha: false, extra: null, extra2: null, tc: null, copia: null }, procesar(p.tab, s.value, p.archivo)); delete p.error; delete p.ayuda; } catch (e) { p.error = e.message; p.ayuda = e.ayuda; } dibujarPrev(); }));
       prev.querySelectorAll(".ci-mes").forEach(m => m.addEventListener("change", () => { const p = pendientes[+m.dataset.i]; if (!/^\d{4}-\d{2}$/.test(m.value)) return;
-        try { Object.assign(p, cuotapartistas(p.tab, p.archivo, m.value)); } catch (e) { p.error = e.message; p.ayuda = e.ayuda; } dibujarPrev(); }));
+        try { Object.assign(p, p.tipo === "metricas_1816" ? metricas1816(p.tab, p.archivo, m.value, p.clave) : cuotapartistas(p.tab, p.archivo, m.value)); } catch (e) { p.error = e.message; p.ayuda = e.ayuda; } dibujarPrev(); }));
+      prev.querySelectorAll(".ci-mon").forEach(x => x.addEventListener("change", () => { const p = pendientes[+x.dataset.i];
+        const mes = p.sinFecha ? Object.keys(p.meses)[0] : null;
+        try { Object.assign(p, metricas1816(p.tab, p.archivo, mes, x.value)); } catch (e) { p.error = e.message; p.ayuda = e.ayuda; } dibujarPrev(); }));
       prev.querySelectorAll(".ci-x").forEach(b => b.addEventListener("click", () => { pendientes.splice(+b.dataset.i, 1); dibujarPrev(); }));
       const g = prev.querySelector(".ci-guardar"); if (g) g.addEventListener("click", guardar);
     }
@@ -813,5 +863,5 @@
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
 
   window.CARGAS.conectar = conectar;
-  window.CARGAS.procesar = procesar; window.CARGAS.textoATabla = textoATabla; window.CARGAS.leerTabla = leerTabla;   // para pruebas
+  window.CARGAS.procesar = procesar; window.CARGAS.aplicar = aplicar; window.CARGAS.textoATabla = textoATabla; window.CARGAS.leerTabla = leerTabla;   // para pruebas
 })();
