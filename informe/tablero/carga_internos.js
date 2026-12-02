@@ -240,28 +240,34 @@
     }
     return null;
   }
+  /* El mes de cierre lo elige siempre el usuario antes de guardar (input obligatorio, vacío al subir): el archivo de 1816 no trae
+     la fecha. La fecha del archivo (columna Fecha de fondos_para_looker o rango del nombre) solo se muestra como referencia. */
   function metricas1816(tab, nombre, mesF, monF) {
     const c = cab1816(tab);
     if (!c) throw new Error("No encuentro las columnas de Métricas por Fondo de 1816 (-FCI-, -Gerente-, -Subtipo Fondo-, Patrimonio inicio período, Patrimonio fin período, Suscripciones netas).");
-    const { ix } = c, v = (r, k) => (ix[k] >= 0 ? r[ix[k]] : null), conFecha = ix.fecha >= 0, meses = {};
-    // sin columna Fecha: el mes de la fecha final si el nombre trae el rango (snap_fci_fci_2026-10-31_a_2026-11-30), si no el del nombre o el mes cerrado
-    const fs = String(nombre || "").match(/20\d{2}[-_.]\d{2}[-_.]\d{2}|\d{1,2}[-_.]\d{1,2}[-_.]20\d{2}/g);
-    const mesNom = fs && fs.length > 1 ? fechaDeNombre(fs[fs.length - 1]).slice(0, 7) : mesDeNombre(nombre);
+    const { ix } = c, v = (r, k) => (ix[k] >= 0 ? r[ix[k]] : null), conFecha = ix.fecha >= 0, filas = [];
     for (const r of tab.slice(c.fila + 1)) {
       const f = limpio(v(r, "fondo")); if (!r || !f || /^total$/i.test(f)) continue;
-      const mes = mesF || (conFecha ? aMes(v(r, "fecha")) : null) || mesNom; if (!mes) continue;
-      (meses[mes] = meses[mes] || []).push([f, limpio(v(r, "ger")), limpio(v(r, "cat")), limpio(v(r, "sub")),
-        num(v(r, "num")), num(v(r, "ini")), num(v(r, "fin")), num(v(r, "susc")), num(v(r, "hg")), num(v(r, "hd"))]);
+      filas.push({ m: conFecha ? aMes(v(r, "fecha")) : null, f: [f, limpio(v(r, "ger")), limpio(v(r, "cat")), limpio(v(r, "sub")),
+        num(v(r, "num")), num(v(r, "ini")), num(v(r, "fin")), num(v(r, "susc")), num(v(r, "hg")), num(v(r, "hd"))] });
     }
-    const ms = Object.keys(meses).sort(); if (!ms.length) throw new Error("Encontré los encabezados de 1816 pero ninguna fila con fondo.");
+    if (!filas.length) throw new Error("Encontré los encabezados de 1816 pero ninguna fila con fondo.");
+    // referencia: el mes que dice el archivo (columna Fecha o fecha final del rango en el nombre), si lo dice
+    const enArchivo = [...new Set(filas.map(x => x.m).filter(Boolean))].sort();
+    const fs = String(nombre || "").match(/20\d{2}[-_.]\d{2}[-_.]\d{2}|\d{1,2}[-_.]\d{1,2}[-_.]20\d{2}/g);
+    const ref = enArchivo.length ? enArchivo[enArchivo.length - 1] : fs ? fechaDeNombre(fs[fs.length - 1]).slice(0, 7) : null;
+    // si el archivo trae varios meses (columna Fecha), se toman las filas del mes elegido; si trae uno solo o ninguno, todas
+    const elegidas = mesF ? (enArchivo.length > 1 ? filas.filter(x => x.m === mesF) : filas).map(x => x.f) : [];
+    if (mesF && !elegidas.length) throw new Error(`El archivo no tiene filas de ${mesF} (trae ${enArchivo.join(", ")}).`);
     let clave = monF, auto = false;
-    if (!clave) {   // pesos o dólares: el total más parecido al de la base CAFCI del mismo mes
-      const ult = ms[ms.length - 1], tot = meses[ult].reduce((a, r) => a + r[6], 0);
-      const a = window.M && M.totalBase ? M.totalBase(ult, "ARS") : null, u = window.M && M.totalBase ? M.totalBase(ult, "USD") : null;
+    if (!clave) {   // pesos o dólares: el total más parecido al de la base CAFCI del mes (el elegido o, si todavía no hay, el del archivo)
+      const mesC = mesF || ref || mesDeNombre(nombre), fx = (mesF ? elegidas : filas.map(x => x.f)), tot = fx.reduce((a, r) => a + r[6], 0);
+      const a = window.M && M.totalBase ? M.totalBase(mesC, "ARS") : null, u = window.M && M.totalBase ? M.totalBase(mesC, "USD") : null;
       clave = a && u && tot > 0 ? (Math.abs(Math.log(tot / a)) <= Math.abs(Math.log(tot / u)) ? "ARS" : "USD") : (/usd|d[oó]lar/i.test(nombre) ? "USD" : "ARS");
       auto = true;
     }
-    return { tipo: "metricas_1816", clave, monAuto: auto, sinFecha: !conFecha, meses };
+    return { tipo: "metricas_1816", clave, monAuto: auto, sinFecha: true, pideMes: true, mesRef: ref, nFondos: filas.length,
+      meses: mesF ? { [mesF]: elegidas } : {} };
   }
 
   // Pase: compra y venta opuestas del mismo fondo, especie, VN y agente con números de operación a menos de 5
@@ -652,7 +658,7 @@
       <p class="ci-intro">Subí acá lo que bajes del Power BI o de tus planillas. Se procesa en tu navegador y se guarda en el tablero: cada mes se suma al histórico,
       y todo lo que no depende de CAFCI se actualiza enseguida. Si un mes ya estaba cargado, vale el archivo más nuevo (el anterior queda guardado en el histórico).</p>
       <details class="ci-ayuda"><summary>Qué bajar y de dónde</summary><ol>
-        <li><b>Industria (1816 · Métricas por Fondo)</b>: el tablero va con 1816, como el Power BI. En app.1816.com.ar › Datos Patrimoniales › Snapshot Industria › pestaña <i>Métricas por Fondo</i>, con fecha inicial = último día del mes anterior y fecha final = último día del mes: <i>Descargar › Tabulación cruzada › snap_fci_fci › Excel</i>, una vez con <i>Moneda de cálculo = ARS</i> y otra con <i>USD</i>. También sirven los <i>fondos_para_looker_AAAA-MM-DD.csv</i> de las carpetas <i>PBI - Mati</i> (pesos) y <i>Fondos_1816_USD</i> (dólares). El archivo no trae la fecha: revisá el mes y la moneda antes de guardar. Cada mes subido reemplaza a la base CAFCI de ese mes y el tablero llega hasta el último mes subido; los meses sin subida siguen con CAFCI/CNV.</li>
+        <li><b>Industria (1816 · Métricas por Fondo)</b>: el tablero va con 1816, como el Power BI. En app.1816.com.ar › Datos Patrimoniales › Snapshot Industria › pestaña <i>Métricas por Fondo</i>, con fecha inicial = último día del mes anterior y fecha final = último día del mes: <i>Descargar › Tabulación cruzada › snap_fci_fci › Excel</i>, una vez con <i>Moneda de cálculo = ARS</i> y otra con <i>USD</i>. También sirven los <i>fondos_para_looker_AAAA-MM-DD.csv</i> de las carpetas <i>PBI - Mati</i> (pesos) y <i>Fondos_1816_USD</i> (dólares). Al subirlo tenés que elegir el <b>mes de cierre</b> (no se guarda sin ese dato) y revisar la moneda. Cada mes subido reemplaza a la base CAFCI de ese mes y el tablero llega hasta el último mes subido; los meses sin subida siguen con CAFCI/CNV.</li>
         <li><b>Facturación</b>: Power BI Service › <i>Rporte de Comision por Fondos v2</i> › página <i>Fondos YTD</i>. En la matriz grande: <i>Más opciones › Exportar datos › Datos con diseño actual</i> (.xlsx), una vez con <i>Analisis por = Unidad Negocio</i> y otra con <i>Fondos</i>. También sirven los Excel mensuales de las carpetas (<i>comisiones_fci_*.xlsx</i>, <i>comisiones_fondo_*.xlsx</i>).</li>
         <li><b>AUM interno y clientes</b>: modelo <i>DS Fondos - AM - Comisiones - Volumen - CuotaPartes</i> (área SelfService_Fondos) › <i>Abrir en la vista de consulta DAX</i>. Corré las consultas 1 a 3 de <code>informe/comite/consultas_dax.dax</code> y copiá cada resultado con <i>Copia › Toda la tabla</i>: pegalo abajo o guardalo como .txt.</li>
         <li><b>Plantillas de Excel</b> (<a href="https://github.com/mfriedB/cafci/tree/main/informe/plantillas" target="_blank" rel="noopener">bajarlas del repo</a>; cada una tiene una hoja de instrucciones): AUM y flujo por área comercial y fondo, clientes, inversores PH/PJ, fondos de terceros, emisiones primarias (con monto adjudicado y total colocado por Balanz), fondos fuera de CAFCI, clientes excluidos (Ex Meli), textos del mes y ratings crediticios de los FCI.</li>
@@ -690,7 +696,7 @@
 
     function dibujarPrev() {
       if (!pendientes.length) { prev.innerHTML = ""; return; }
-      const ok = pendientes.filter(p => !p.error);
+      const ok = pendientes.filter(p => !p.error), sinMes = ok.filter(p => p.pideMes && !Object.keys(p.meses).length).length;
       let h = `<h3>Para guardar</h3><label class="ci-sub"><input type="checkbox" class="ci-ult"${soloUltimo ? " checked" : ""}> Guardar solo el último mes de cada archivo</label>
         <table class="ci-t"><thead><tr><th>Archivo</th><th>Tipo</th><th>Trae</th><th>Se guarda</th><th class="n">Total del último mes</th><th></th></tr></thead><tbody>`;
       pendientes.forEach((p, i) => {
@@ -700,20 +706,22 @@
         const nota = (reemp.length ? `<div class="ci-sub">reemplaza ${reemp.length === 1 ? mesTxt(reemp[0]) : reemp.length + " meses"} ya cargado${reemp.length === 1 ? "" : "s"}</div>` : "")
           + (uc && ult && ult !== "fijo" && ult < uc ? `<div class="mal">es anterior al último mes cargado (${mesTxt(uc)})</div>` : "");
         h += `<tr><td>${esc(p.archivo)}</td><td><select data-i="${i}">${ORDEN.map(t => `<option value="${t}"${t === p.tipo ? " selected" : ""}>${TIPOS[t].nombre}</option>`).join("")}</select></td>
-          <td>${p.sinFecha ? `<input type="month" class="ci-mes" data-i="${i}" value="${ult}" title="El archivo no trae fecha: elegí a qué mes corresponde">` : rango(ms)}</td><td>${rango(g)}${nota}${p.extra ? `<div class="ci-sub">también arma: ${TIPOS[p.extra.tipo].nombre}${p.extra2 ? " y " + TIPOS[p.extra2.tipo].nombre : ""}</div>` : ""}${p.hoja ? `<div class="ci-sub">hoja «${esc(p.hoja)}»</div>` : ""}${p.tipo === "metricas_1816" ? `<div class="ci-sub">moneda <select class="ci-mon" data-i="${i}"><option value="ARS"${p.clave === "ARS" ? " selected" : ""}>pesos (ARS)</option><option value="USD"${p.clave === "USD" ? " selected" : ""}>dólares (USD)</option></select>${p.monAuto ? " (reconocida por el total)" : ""} · reemplaza la base CAFCI de ese mes en ${p.clave === "USD" ? "dólares" : "pesos"}</div>` : ""}${p.tipo === "com_unidad" ? `<div class="ci-sub">también completa la serie de facturación (total ${g.length === 1 ? mesTxt(g[0]) : rango(g)}${datos("serie_facturacion").some(d => g.includes(d.mes)) ? ", salvo los meses que ya trae la serie subida" : ""})</div>` : ""}${p.tc ? (p.tc.fuente === "BCRA"
+          <td>${p.pideMes ? `<label class="ci-sub"><b>Mes de cierre</b> (obligatorio)<br><input type="month" class="ci-mes" data-i="${i}" value="${ult || ""}" required aria-required="true" title="Elegí el mes de cierre de esta bajada de 1816"></label>${p.mesRef ? `<div class="ci-sub">el archivo dice ${mesTxt(p.mesRef)}</div>` : ""}${ult && p.mesRef && ult !== p.mesRef ? `<div class="mal">no coincide con el mes del archivo</div>` : ""}${ult ? "" : `<div class="mal">elegí el mes para poder guardar</div>`}` : p.sinFecha ? `<input type="month" class="ci-mes" data-i="${i}" value="${ult}" title="El archivo no trae fecha: elegí a qué mes corresponde">` : rango(ms)}</td><td>${rango(g)}${nota}${p.extra ? `<div class="ci-sub">también arma: ${TIPOS[p.extra.tipo].nombre}${p.extra2 ? " y " + TIPOS[p.extra2.tipo].nombre : ""}</div>` : ""}${p.hoja ? `<div class="ci-sub">hoja «${esc(p.hoja)}»</div>` : ""}${p.tipo === "metricas_1816" ? `<div class="ci-sub">moneda <select class="ci-mon" data-i="${i}"><option value="ARS"${p.clave === "ARS" ? " selected" : ""}>pesos (ARS)</option><option value="USD"${p.clave === "USD" ? " selected" : ""}>dólares (USD)</option></select>${p.monAuto ? " (reconocida por el total)" : ""} · reemplaza la base CAFCI de ese mes en ${p.clave === "USD" ? "dólares" : "pesos"}</div>` : ""}${p.tipo === "com_unidad" ? `<div class="ci-sub">también completa la serie de facturación (total ${g.length === 1 ? mesTxt(g[0]) : rango(g)}${datos("serie_facturacion").some(d => g.includes(d.mes)) ? ", salvo los meses que ya trae la serie subida" : ""})</div>` : ""}${p.tc ? (p.tc.fuente === "BCRA"
             ? `<div class="ci-sub">pesos a USD al dólar oficial vendedor BCRA del ${p.tc.fecha.split("-").reverse().join("/")}: ${fmt(p.tc.valor, 2)}</div>`
             : `<div class="mal">sin dólar oficial del BCRA para esa fecha: se usa ${fmt(p.tc.valor)}</div>`) : ""}</td>
-          <td class="n">${ult ? queMide(p.tipo) + " " + mesTxt(ult) + ": " + fmt(total(p.tipo, p.meses[ult])) : ""}</td><td><button class="ci-x" data-i="${i}" type="button" aria-label="Quitar">✕</button></td></tr>`;
+          <td class="n">${ult ? queMide(p.tipo) + " " + mesTxt(ult) + ": " + fmt(total(p.tipo, p.meses[ult])) : p.pideMes ? fmt(p.nFondos) + " fondos" : ""}</td><td><button class="ci-x" data-i="${i}" type="button" aria-label="Quitar">✕</button></td></tr>`;
       });
       h += `</tbody></table><div class="ci-ctrl">${controles(ok)}</div>
-        <button class="ci-btn ci-guardar" type="button"${ok.length && C.db ? "" : " disabled"}>Guardar ${ok.length} archivo${ok.length === 1 ? "" : "s"} en el tablero</button>
+        <button class="ci-btn ci-guardar" type="button"${ok.length && C.db && !sinMes ? "" : " disabled"}>Guardar ${ok.length} archivo${ok.length === 1 ? "" : "s"} en el tablero</button>
+        ${sinMes ? `<span class="mal"> Falta elegir el mes de cierre de ${sinMes === 1 ? "1 archivo de 1816" : sinMes + " archivos de 1816"}.</span>` : ""}
         ${C.db ? "" : `<span class="ci-sub"> ${C.estado === "cargando" ? "Conectando con la base del tablero…" : "La base del tablero no está disponible en esta vista: abrilo desde claude.ai con tu usuario."}</span>`}`;
       prev.innerHTML = h;
       prev.querySelector(".ci-ult").addEventListener("change", e => { soloUltimo = e.target.checked; dibujarPrev(); });
       prev.querySelectorAll("select:not(.ci-mon)").forEach(s => s.addEventListener("change", () => { const p = pendientes[+s.dataset.i];
-        try { Object.assign(p, { sinFecha: false, extra: null, extra2: null, tc: null, copia: null }, procesar(p.tab, s.value, p.archivo)); delete p.error; delete p.ayuda; } catch (e) { p.error = e.message; p.ayuda = e.ayuda; } dibujarPrev(); }));
+        try { Object.assign(p, { sinFecha: false, pideMes: false, mesRef: null, extra: null, extra2: null, tc: null, copia: null }, procesar(p.tab, s.value, p.archivo)); delete p.error; delete p.ayuda; } catch (e) { p.error = e.message; p.ayuda = e.ayuda; } dibujarPrev(); }));
       prev.querySelectorAll(".ci-mes").forEach(m => m.addEventListener("change", () => { const p = pendientes[+m.dataset.i]; if (!/^\d{4}-\d{2}$/.test(m.value)) return;
-        try { Object.assign(p, p.tipo === "metricas_1816" ? metricas1816(p.tab, p.archivo, m.value, p.clave) : cuotapartistas(p.tab, p.archivo, m.value)); } catch (e) { p.error = e.message; p.ayuda = e.ayuda; } dibujarPrev(); }));
+        try { const auto = p.monAuto; Object.assign(p, p.tipo === "metricas_1816" ? metricas1816(p.tab, p.archivo, m.value, p.clave) : cuotapartistas(p.tab, p.archivo, m.value));
+          if (p.tipo === "metricas_1816") p.monAuto = auto; } catch (e) { p.error = e.message; p.ayuda = e.ayuda; } dibujarPrev(); }));
       prev.querySelectorAll(".ci-mon").forEach(x => x.addEventListener("change", () => { const p = pendientes[+x.dataset.i];
         const mes = p.sinFecha ? Object.keys(p.meses)[0] : null;
         try { Object.assign(p, metricas1816(p.tab, p.archivo, mes, x.value)); } catch (e) { p.error = e.message; p.ayuda = e.ayuda; } dibujarPrev(); }));
@@ -738,6 +746,7 @@
     async function guardar() {
       const g = prev.querySelector(".ci-guardar"); g.disabled = true; g.textContent = "Guardando…";
       const at = new Date().toISOString(); let n = 0, err = null, sinCopia = 0;
+      if (pendientes.some(p => !p.error && p.pideMes && !Object.keys(p.meses).length)) { g.disabled = false; g.textContent = "Guardar"; return; }
       for (const p of pendientes.filter(p => !p.error)) {
         const archivoId = nuevoId(), meses = aGuardar(p);
         const grupos = [[p.tipo, p.meses]].concat(p.extra ? [[p.extra.tipo, p.extra.meses]] : [], p.extra2 ? [[p.extra2.tipo, p.extra2.meses]] : []);
