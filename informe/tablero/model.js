@@ -5,8 +5,8 @@
   window.M = M;
 
   // Tipo_Gerente del Power BI (lista de gerentes bancarios del modelo; comparacion sin distinguir mayusculas como DAX)
-  const BANCARIOS = ["Galicia", "Santander", "BBVA", "HSBC", "ICBC", "MACRO", "Pellegrini", "BIND", "Provinfondos", "Patagonia",
-    "Proahorro", "Supervielle", "BACS", "Bancor", "Mariva", "Ciudad", "CMF", "SAM Arg", "Chaco"].map(s => s.toUpperCase());
+  const BANCARIOS = ["Galicia", "GGAL AM", "Santander", "BBVA", "HSBC", "ICBC", "Macro", "Pellegrini", "BIND", "Provinfondos", "Patagonia",
+    "Proahorro", "Supervielle", "BACS", "Bancor", "Mariva", "Ciudad", "CMF", "SAM Arg", "Chaco", "Comafi", "MegaQM", "Ualá"].map(s => s.toUpperCase());
   const COMERCIAL = {
     "Balanz Ahorro en Dolares": "Corporativo", "Balanz Capital Abierto Pymes FCI": "Pymes", "Balanz Capital Acciones Argentina": "Acciones",
     "Balanz Capital Ahorro": "Ahorro CP", "Balanz Capital Estrategia I USD": "Dólar CP", "Balanz Capital Estrategia II USD": "Estrategia II USD",
@@ -56,17 +56,18 @@
   function moneda(s) { const x = String(s || ""); return x.includes("Linked") ? "ARS" : x.includes("USD") ? "USD" : "ARS"; }
   function catOtros(c) { return ["Money Market", "Renta Fija", "T+1"].includes(c) ? c : "Otros"; }
 
+  function fila(mi, mes, fecha, c, s, fondo, g, aP, aI, aF, su, fg, fd) {
+    const r = { mi, mes, fecha, c, s, n: fondo, g, t: tipoGer(g), c2: cat2(c, s), c3: cat3(c, s), s2: sub2(c, s), co: catOtros(c),
+      mon: moneda(s), com: COMERCIAL[fondo] || fondo, aP, aI, aF, su, fg, fd };
+    r.re = r.aF - r.aI - r.su;
+    return r;
+  }
   function decode(block, dic, meses, fechas) {
     const n = block.m.length, out = new Array(n);
     for (let i = 0; i < n; i++) {
-      const c = dic.c[block.c[i]], s = dic.s[block.s[i]], g = dic.g[block.g[i]], fondo = dic.n[block.n[i]];
       const mi = block.m[i];
-      out[i] = {
-        mi, mes: meses[mi], fecha: fechas[mi], c, s, n: fondo, g, t: tipoGer(g), c2: cat2(c, s), c3: cat3(c, s), s2: sub2(c, s), co: catOtros(c),
-        mon: moneda(s), com: COMERCIAL[fondo] || fondo,
-        aP: block.aP[i], aI: block.aI[i], aF: block.aF[i], su: block.su[i], fg: block.fg[i], fd: block.fd[i]
-      };
-      out[i].re = out[i].aF - out[i].aI - out[i].su;
+      out[i] = fila(mi, meses[mi], fechas[mi], dic.c[block.c[i]], dic.s[block.s[i]], dic.n[block.n[i]], dic.g[block.g[i]],
+        block.aP[i], block.aI[i], block.aF[i], block.su[i], block.fg[i], block.fd[i]);
     }
     return out;
   }
@@ -81,11 +82,65 @@
     M.R = ind.rend_ytd || {};
     M.TC = (ind.tc_oficial || {}).serie || [];   // dólar oficial vendedor del BCRA, [[fecha, valor], ...]
     M.tcAl = f => { let v = null; for (const x of M.TC) { if (x[0] > f) break; v = x; } return v; };   // último dato hasta esa fecha
+    M.base = { meses: M.meses.slice(), fechas: M.fechas.slice(), ARS: M.ARS, USD: M.USD };
+    M.fuente = "CAFCI/CNV";
+    derivar();
+  };
+  function derivar() {
     M.lastMi = M.meses.length - 1;
     M.gerentes = [...new Set(M.ARS.filter(r => r.mi === M.lastMi).map(r => r.g))].sort((a, b) => a.localeCompare(b, "es"));
     M.gerentesAll = [...new Set(M.ARS.map(r => r.g))].sort((a, b) => a.localeCompare(b, "es"));
     M.subcats = [...new Set(M.ARS.filter(r => r.mi >= M.lastMi - 12).map(r => r.s))].filter(Boolean).sort();
     M.idx = mes => M.meses.indexOf(mes);
+  }
+
+  /* ---------- industria desde las subidas de 1816 ("Métricas por Fondo", carga_internos.js) ----------
+     El tablero va con 1816 como el Power BI: cada mes subido (en pesos y en dólares, por separado) reemplaza al de la base
+     CAFCI/CNV, y los meses posteriores al último mes subido no se muestran. Los meses que no se subieron siguen con CAFCI/CNV. */
+  const pad2 = n => String(n).padStart(2, "0");
+  const finMes = mes => { const [y, m] = mes.split("-").map(Number); return `${mes}-${pad2(new Date(Date.UTC(y, m, 0)).getUTCDate())}`; };
+  // tipo de fondo (Categoria) de un subtipo de 1816: el que tiene en la base; si es nuevo, por el prefijo
+  M.cat1816 = function (sub) {
+    const u = String(sub || "").trim();
+    if (!M._catSub) {
+      const cnt = new Map();
+      for (const r of M.base.ARS) { const k = r.s + "|" + r.c; cnt.set(k, (cnt.get(k) || 0) + 1); }
+      const best = new Map();
+      for (const [k, n] of cnt) { const [s, c] = k.split("|"); if (!best.has(s) || n > best.get(s)[1]) best.set(s, [c, n]); }
+      M._catSub = new Map([...best].map(([s, x]) => [s.toUpperCase(), x[0]]));
+    }
+    const c = M._catSub.get(u.toUpperCase()); if (c) return c;
+    const U = u.toUpperCase();
+    return U.startsWith("MM") ? "Money Market" : U.startsWith("RF") ? "Renta Fija" : U.startsWith("RV") ? "Renta Variable"
+      : U.startsWith("RM") ? "Renta Mixta" : U.startsWith("T+1") ? "T+1" : "Destino Esp.";
+  };
+  // AUM final total de un mes en la base CAFCI (o del último mes anterior que tenga): para reconocer si una subida está en pesos o en dólares
+  M.totalBase = function (mes, cur) {
+    const ms = M.base.meses.filter(m => m <= mes); if (!ms.length) return null;
+    const mi = M.base.meses.indexOf(ms[ms.length - 1]);
+    return (cur === "USD" ? M.base.USD : M.base.ARS).reduce((a, r) => a + (r.mi === mi ? r.aF : 0), 0);
+  };
+  // docs: [{mes, clave: "ARS"|"USD", filas: [[Fondo, Gerente, Categoria, Subcategoria, AUM_promedio, AUM_Inicial, AUM_Final, Susc_Netas, Fact_Gerente, Fact_Depo], ...]}]
+  M.aplicar1816 = function (docs) {
+    const B = M.base; docs = (docs || []).filter(d => d.mes && d.mes !== "fijo");
+    if (!docs.length) {
+      Object.assign(M, { meses: B.meses.slice(), fechas: B.fechas.slice(), ARS: B.ARS, USD: B.USD, fuente: "CAFCI/CNV", meses1816: [] });
+      derivar(); return;
+    }
+    const ult = docs.map(d => d.mes).sort().pop();
+    const meses = [...new Set(B.meses.filter(m => m <= ult).concat(docs.map(d => d.mes)))].sort();
+    const fechas = meses.map(m => { const i = B.meses.indexOf(m); return i >= 0 ? B.fechas[i] : finMes(m); });
+    const nuevo = new Map(meses.map((m, i) => [m, i]));
+    for (const cur of ["ARS", "USD"]) {
+      const ds = docs.filter(d => (d.clave || "ARS") === cur), rep = new Set(ds.map(d => d.mes));
+      const out = [];
+      for (const r of B[cur]) { if (r.mes > ult || rep.has(r.mes)) continue; const mi = nuevo.get(r.mes); out.push(Object.assign({}, r, { mi, fecha: fechas[mi] })); }
+      for (const d of ds) { const mi = nuevo.get(d.mes);
+        for (const f of d.filas) out.push(fila(mi, d.mes, fechas[mi], f[2] || M.cat1816(f[3]), f[3], f[0], f[1], +f[4] || 0, +f[5] || 0, +f[6] || 0, +f[7] || 0, +f[8] || 0, +f[9] || 0)); }
+      M[cur] = out;
+    }
+    M.meses = meses; M.fechas = fechas; M.fuente = "1816"; M.meses1816 = [...new Set(docs.map(d => d.mes))].sort();
+    derivar();
   };
 
   /* ---------- filtros de contexto (equivalente al contexto de filtro del Power BI) ----------

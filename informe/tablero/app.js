@@ -2,9 +2,14 @@
 (async function () {
   const main = document.getElementById("main"), gNav = document.getElementById("groups"), pNav = document.getElementById("pages");
   try { await M.load(); D.build(); } catch (e) { console.error(e); main.innerHTML = '<div class="load">No se pudieron cargar los datos del tablero.</div>'; return; }
-  const ult = M.fechas[M.lastMi].split("-").reverse().join("/");
-  const gen = M.generado ? new Date(M.generado).toLocaleDateString("es-AR") : "";
-  document.getElementById("meta").textContent = `Datos CAFCI/CNV al ${ult} · actualizado ${gen}`;
+  const meta = () => {
+    const ult = M.fechas[M.lastMi].split("-").reverse().join("/");
+    const gen = M.generado ? new Date(M.generado).toLocaleDateString("es-AR") : "";
+    document.getElementById("meta").textContent = M.fuente === "1816"
+      ? `Datos 1816 (Métricas por Fondo) al ${ult} · meses sin subida de 1816: CAFCI/CNV, actualizado ${gen}`
+      : `Datos CAFCI/CNV al ${ult} · actualizado ${gen}`;
+  };
+  meta();
   const GPBI = "Informe de Gestión (Power BI)";
   const pages = PBI.pages.map((p, i) => ({ id: "pbi-" + (i + 1), group: GPBI, name: p.name, spec: p }))
     .concat((window.P ? P.pages : []).map(p => Object.assign({}, p, { group: p.group === "Datos internos" ? p.group : "Call de Fondos · slides" })));
@@ -63,7 +68,7 @@
   }
   window.addEventListener("resize", () => { fit(); });
   // datos internos cargados a mano (carga_internos.js): se leen de la base del artifact y se vuelve a dibujar la hoja
-  window.APP = { rerender: () => requestAnimationFrame(render), fit: () => fit() };
+  window.APP = { rerender: () => { meta(); requestAnimationFrame(render); }, fit: () => fit(), meta };
   if (window.CARGAS && CARGAS.conectar) CARGAS.conectar();
 
   /* ---- Aviso: fondos con patrimonio que no estan en la tabla de 1816 y hay que clasificar ---- */
@@ -98,7 +103,8 @@
     ovl.appendChild(pop); document.body.appendChild(ovl); pop.querySelector(".ft button").focus();
   }
   function banner(parent) {
-    if (!PEND.length) return;
+    // con 1816 no se muestran los fondos que entraron a CAFCI después del último mes subido
+    if (!PEND.length || (M.fuente === "1816" && PEND.every(f => (f.alta || "").slice(0, 7) > M.meses[M.lastMi]))) return;
     const nuevos = PEND.filter(esNuevo).length;
     const a = U.el("div", "alerta");
     a.innerHTML = `<span>⚠ <b>${PEND.length} fondo${PEND.length === 1 ? "" : "s"} ${nuevos ? `(${nuevos} nuevo${nuevos === 1 ? "" : "s"}) ` : ""}sin clasificación de 1816</b> — ${PEND.length === 1 ? "necesita" : "necesitan"} ser clasificado${PEND.length === 1 ? "" : "s"}.</span>`;

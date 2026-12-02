@@ -57,11 +57,15 @@ EXTRA = {"PBI - Mati - Comisiones": "Claude outputs/comisiones_pbi/unidad",
 
 
 def leer(carpeta, patron="*.xlsx"):
-    # orden por fecha de modificacion: ante el mismo mes en dos archivos, gana el mas nuevo (ej. la bajada automatica del Power BI)
+    # orden: primero las bajadas automaticas del Power BI Service (EXTRA) y despues los archivos de la carpeta del Power BI Desktop,
+    # cada grupo por fecha de modificacion. Ante el mismo mes en dos archivos gana el ultimo leido: la carpeta de Matias le gana
+    # a la bajada automatica (asi el tablero da lo mismo que el .pbix) y la bajada solo completa los meses que la carpeta no tiene.
     base, nombre = os.path.dirname(carpeta), os.path.basename(carpeta)
-    dirs = [carpeta] + ([os.path.join(base, EXTRA[nombre])] if nombre in EXTRA else [])
-    fs = sorted([f for c in dirs for f in glob.glob(os.path.join(c, patron)) if not os.path.basename(f).startswith("~$")], key=os.path.getmtime)
-    return pd.concat([pd.read_excel(f).assign(**{"Source.Name": os.path.basename(f)}) for f in fs], ignore_index=True) if fs else pd.DataFrame()
+    dirs = ([os.path.join(base, EXTRA[nombre])] if nombre in EXTRA else []) + [carpeta]
+    fs = [f for i, c in enumerate(dirs) for f in sorted((g for g in glob.glob(os.path.join(c, patron)) if not os.path.basename(g).startswith("~$")), key=os.path.getmtime)]
+    extra = set(dirs[:-1])
+    return pd.concat([pd.read_excel(f).assign(**{"Source.Name": os.path.basename(f), "_extra": os.path.dirname(f) in extra}) for f in fs],
+                     ignore_index=True) if fs else pd.DataFrame()
 
 
 def limpio(s):
@@ -72,6 +76,8 @@ def comisiones(base, carpeta, col):
     d = leer(os.path.join(base, carpeta))
     if d.empty: return []
     d["FechaFinMes"] = pd.to_datetime(d.FechaFinMes).dt.date.astype(str)
+    # un mes que esta en la carpeta del Power BI Desktop se toma entero de ahi (la bajada automatica puede traer otras unidades)
+    d = d[~(d._extra & d.FechaFinMes.isin(set(d.FechaFinMes[~d._extra])))]
     d["u"] = d["Unidad Negocio"].map(limpio)
     d["k"] = d.u.map(UNIDAD).fillna(d.u) if col == "unidad" else d.u.map(FONDO_CORR).fillna(d.u)
     # si el mismo mes viene en dos archivos, vale el ultimo archivo leido (mas nuevo)
