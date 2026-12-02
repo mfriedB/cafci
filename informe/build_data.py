@@ -1,7 +1,9 @@
 """Arma los datos del tablero "Informe de Gestion FCI" (artifact) en formato compacto.
 
-Uso: python3 build_data.py SALIDA [CARPETA_INTERNOS]
-  - industria: procesado/informe/industria_ars.csv y industria_usd.csv del repo (los baja de GitHub si no estan local)
+Uso: python3 build_data.py SALIDA [CARPETA_INTERNOS] --1816 "CARPETA FCI - PBI - Fondos"
+  - industria (por defecto, con --1816): las bajadas de 1816 "Metricas por Fondo" que usa el Power BI, fondos_para_looker_AAAA-MM-DD.csv
+    de las carpetas "PBI - Mati" (pesos) y "Fondos_1816_USD" (dolares). Los meses que se suban en el tablero (Datos internos) las reemplazan.
+  - sin --1816 (version anterior): procesado/informe/industria_ars.csv y industria_usd.csv del repo (base CAFCI/CNV)
   - internos: los .json que genera internos.py (opcional)
 Salida: SALIDA/industria.json y SALIDA/internos.json
 """
@@ -96,10 +98,34 @@ def tc_oficial(desde="2019-01-01"):
     return [[k, out[k]] for k in sorted(out)]
 
 
+def leer_1816(base):
+    """Bajadas de 1816 (Metricas por Fondo) de las carpetas del Power BI: un fondos_para_looker_AAAA-MM-DD.csv por mes."""
+    import glob
+    out = []
+    for sub in ("PBI - Mati", "Fondos_1816_USD"):
+        fs = sorted(glob.glob(os.path.join(base, sub, "fondos_para_looker_*.csv")))
+        if not fs: raise SystemExit(f"no hay fondos_para_looker_*.csv en {os.path.join(base, sub)}")
+        d = pd.concat([pd.read_csv(f) for f in fs], ignore_index=True)
+        d["Fecha"] = pd.to_datetime(d.Fecha).dt.strftime("%Y-%m-%d")
+        print(sub, len(fs), "archivos,", d.Fecha.str[:7].min(), "-", d.Fecha.str[:7].max())
+        out.append(d)
+    return out
+
+
 def main():
-    salida = sys.argv[1]; internos = sys.argv[2] if len(sys.argv) > 2 else None
+    args = sys.argv[1:]; b1816 = None
+    if "--1816" in args: i = args.index("--1816"); b1816 = args[i + 1]; del args[i:i + 2]
+    salida = args[0]; internos = args[1] if len(args) > 1 else None
+    cafci = "--cafci" in args   # base CAFCI/CNV solo si se pide explicitamente (el tablero va con 1816)
+    if cafci: args.remove("--cafci"); internos = args[1] if len(args) > 1 else None
+    if not b1816 and not cafci:
+        # sin --1816: se busca "FCI - PBI - Fondos" arriba de la carpeta de internos (Claude outputs/informe_internos)
+        cand = os.path.dirname(os.path.dirname(os.path.abspath(internos))) if internos else ""
+        if cand and os.path.isdir(os.path.join(cand, "PBI - Mati")): b1816 = cand
+        else: raise SystemExit("ERROR: el tablero va con las bajadas de 1816. Pasar --1816 \"<carpeta FCI - PBI - Fondos>\" "
+                               "(o --cafci para la base CAFCI/CNV). No se genero industria.json: no publicar.")
     os.makedirs(salida, exist_ok=True)
-    A = leer("industria_ars.csv"); U = leer("industria_usd.csv")
+    A, U = leer_1816(b1816) if b1816 else (leer("industria_ars.csv"), leer("industria_usd.csv"))
     for d in (A, U): d["Fecha"] = d.Fecha.astype(str)
     meses = sorted(set(A.Fecha.str[:7]))
     fecha_mes = A.groupby(A.Fecha.str[:7]).Fecha.max().to_dict()
@@ -110,7 +136,8 @@ def main():
         listas[k] = vals; dic[k + "_idx"] = {v: i for i, v in enumerate(vals)}
     data = {"generado": pd.Timestamp.now(tz="America/Argentina/Buenos_Aires").isoformat(timespec="minutes"),
             "meses": meses, "fecha_mes": [fecha_mes[m] for m in meses], "dic": listas,
-            "ars": columnar(A, dic, dec=2), "usd": columnar(U, dic, desde="2024-12", dec=4), "pendientes": pendientes(A),
+            "fuente": "1816" if b1816 else "CAFCI/CNV",
+            "ars": columnar(A, dic, dec=2), "usd": columnar(U, dic, desde=None if b1816 else "2024-12", dec=4), "pendientes": [] if b1816 else pendientes(A),
             "rend_ytd": rend_ytd(meses)}
     try:
         tc = tc_oficial()
