@@ -5,8 +5,8 @@
   window.M = M;
 
   // Tipo_Gerente del Power BI (lista de gerentes bancarios del modelo; comparacion sin distinguir mayusculas como DAX)
-  const BANCARIOS = ["Galicia", "Santander", "BBVA", "HSBC", "ICBC", "MACRO", "Pellegrini", "BIND", "Provinfondos", "Patagonia",
-    "Proahorro", "Supervielle", "BACS", "Bancor", "Mariva", "Ciudad", "CMF", "SAM Arg", "Chaco"].map(s => s.toUpperCase());
+  const BANCARIOS = ["Galicia", "GGAL AM", "Santander", "BBVA", "HSBC", "ICBC", "Macro", "Pellegrini", "BIND", "Provinfondos", "Patagonia",
+    "Proahorro", "Supervielle", "BACS", "Bancor", "Mariva", "Ciudad", "CMF", "SAM Arg", "Chaco", "Comafi", "MegaQM", "Ualá"].map(s => s.toUpperCase());
   const COMERCIAL = {
     "Balanz Ahorro en Dolares": "Corporativo", "Balanz Capital Abierto Pymes FCI": "Pymes", "Balanz Capital Acciones Argentina": "Acciones",
     "Balanz Capital Ahorro": "Ahorro CP", "Balanz Capital Estrategia I USD": "Dólar CP", "Balanz Capital Estrategia II USD": "Estrategia II USD",

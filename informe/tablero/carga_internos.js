@@ -569,7 +569,9 @@
     } else I.contrapartes = base.contrapartes;
     const cq = datos("cuotapartistas");
     if (!base.cuotapartistas) base.cuotapartistas = I.cuotapartistas || { archivo: null, filas: [] };
-    if (cq.length) { const u = cq[cq.length - 1];
+    // la posición cargada a mano vale solo si es del mismo mes o posterior a la de la carpeta (data/internos.json)
+    const mesBase = String((base.cuotapartistas.tc && base.cuotapartistas.tc.fecha) || "").slice(0, 7);
+    if (cq.length && cq[cq.length - 1].mes >= mesBase) { const u = cq[cq.length - 1];
       I.cuotapartistas = { archivo: u.archivo, filas: u.filas.map(f => ({ Fondo: f[0], categoria_tipo_inversor: f[1], importe_usd_mill: f[2], cuotapartistas: f[3] })) };
     } else I.cuotapartistas = base.cuotapartistas;
     I.manual = {};
