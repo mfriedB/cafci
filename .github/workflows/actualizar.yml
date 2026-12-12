@@ -9,6 +9,8 @@ on:
     - cron: '47 15 * * 1-5'     # 12:47 hora Argentina, lunes a viernes
     - cron: '47 21 * * 1-5'     # 18:47 hora Argentina (la CNV suele publicar la planilla del dia anterior al mediodia)
     - cron: '17 23 1 * *'       # 20:17 hora Argentina del dia 1 de cada mes: corrida COMPLETA (toda la historia)
+    - cron: '47 15,21 * * 0'     # 12:47 y 18:47 hora Argentina del domingo: que el viernes este el lunes a la manana
+    - cron: '7 8 * * 1-5'        # 5:07 hora Argentina, lunes a viernes: dato del dia habil anterior a primera hora
   push:
     branches: [main]
     paths: ['scripts/**', 'mapeo/**', 'config.json', '.github/workflows/actualizar.yml']
