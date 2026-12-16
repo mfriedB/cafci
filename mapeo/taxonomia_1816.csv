@@ -23,7 +23,7 @@ Codigo_CNV,Fondo_1816,Tipo_1816,Subtipo_1816,Gerente_1816,Tipo_Gerente_1816
 108,1822 Raices Abierto Pymes,Destino Esp.,PYME,Provinfondos,Bancaria
 111,Alpha Ahorro,T+1,T+1,ICBC,Bancaria
 112,Alpha Renta Fija Serie 1,Renta Fija,RF MULT Disc,ICBC,Bancaria
-113,Alpha Planeamiento Conservador,Renta Fija,RF MULT Disc,ICBC,Bancaria
+113,Alpha Planeamiento Conservador,Renta Fija,RF ARS Disc,ICBC,Bancaria
 114,Alpha Renta Fija Serie 6,Renta Fija,RF ARS Lecap,ICBC,Bancaria
 120,Consultatio Balance Fund,Renta Fija,RF MULT Disc,Consultatio,Independiente
 121,Lombard Renta en Pesos,Money Market,MM ARS Clásico,Patagonia,Bancaria
@@ -139,7 +139,7 @@ Codigo_CNV,Fondo_1816,Tipo_1816,Subtipo_1816,Gerente_1816,Tipo_Gerente_1816
 541,Pionero Capital Plus,T+1,T+1,Macro,Bancaria
 542,Pionero Renta Ahorro,T+1,T+1,Macro,Bancaria
 550,Pionero FF,T+1,T+1,Macro,Bancaria
-551,Gainvest Renta Fija Dólares,Renta Fija,RF USD corp loc,StoneX,Independiente
+551,Stonex Renta Fija Dólares,Renta Fija,RF USD corp loc,StoneX,Independiente
 552,Lombard Capital,T+1,T+1,Patagonia,Bancaria
 556,FBA Bonos Globales,Renta Fija,RF ARS Disc,BBVA,Bancaria
 560,FBA Renta Fija Pesos Plus I,Renta Fija,RF ARS Disc,BBVA,Bancaria
@@ -319,7 +319,7 @@ Codigo_CNV,Fondo_1816,Tipo_1816,Subtipo_1816,Gerente_1816,Tipo_Gerente_1816
 753,SBS Renta Dólar Latam,Renta Fija,RF USD GL Inc ARG,SBS,Independiente
 754,MEGAQM Estrategia 4,Renta Mixta,RM y Otros ARS,MegaQM,Bancaria
 755,MEGAQM Acciones,Renta Variable,RV ARG Rofex 20,MegaQM,Bancaria
-756,MEGAQM Estrategia 5,Renta Fija,RF MULT Disc,Puente,Independiente
+756,MEGAQM Estrategia 5,Renta Fija,RF ARS Disc,Puente,Independiente
 757,Optimum Total Return,Renta Fija,RF USD Linked,Santander,Bancaria
 758,Chaco FCI Abierto Pymes,Destino Esp.,PYME,Chaco,Bancaria
 759,Chaco FCI Abierto Infraestructura,Destino Esp.,INFRA,Chaco,Bancaria
@@ -429,6 +429,7 @@ Codigo_CNV,Fondo_1816,Tipo_1816,Subtipo_1816,Gerente_1816,Tipo_Gerente_1816
 879,CMA Abierto Pymes,Destino Esp.,PYME,Capital Markets,Independiente
 881,Superfondo Renta Fija Dolares II,Renta Fija,RF USD GL Ex ARG,Santander,Bancaria
 883,Consultatio Liquidez Dólar,Money Market,MM USD Clásico,Consultatio,Independiente
+885,MAF Abierto Ley 27260,Renta Fija,RF USD CP,Mariva,Independiente
 888,Fima Renta Dolares II,Renta Fija,RF USD Disc,Galicia,Bancaria
 889,MEGAQM Corporativo Dólares,Renta Fija,RF USD corp loc,MegaQM,Bancaria
 890,Lombard Renta Fija en Dolares,Renta Fija,RF USD GL Ex ARG,Patagonia,Bancaria
@@ -449,7 +450,7 @@ Codigo_CNV,Fondo_1816,Tipo_1816,Subtipo_1816,Gerente_1816,Tipo_Gerente_1816
 914,IAM Renta Dolares,Renta Fija,RF USD corp loc,BIND,Bancaria
 915,First Renta Pesos,T+1,T+1,First Cap Mkts,Independiente
 916,First Renta Dolares,Renta Fija,RF USD Disc,First Cap Mkts,Independiente
-917,Stonex Estrategia I,Renta Fija,RF USD Disc,StoneX,Independiente
+917,Stonex Estrategia I,Renta Fija,RF USD GL Inc ARG,StoneX,Independiente
 918,Gainvest Estrategia II,Renta Fija,RF MULT Corp,StoneX,Independiente
 919,Gainvest Estrategia III,Renta Fija,RF USD Linked,StoneX,Independiente
 920,Stonex Global I,Renta Fija,RF USD GL Ex ARG,StoneX,Independiente
@@ -590,7 +591,7 @@ Codigo_CNV,Fondo_1816,Tipo_1816,Subtipo_1816,Gerente_1816,Tipo_Gerente_1816
 1089,Delta Gestion IX,Renta Fija,RF USD Linked,Delta,Independiente
 1090,Delta Gestion X,Renta Mixta,RM y Otros ARS,Delta,Independiente
 1092,Numancia Pesos,Renta Fija,RF MULT Disc,Zofingen Inv.,Independiente
-1094,Adcap Gestion Estrategica VIII,Renta Fija,RF ARS Disc,Adcap,Independiente
+1094,Adcap Gestion Estrategica VIII,Renta Mixta,RM y Otros ARS,Adcap,Independiente
 1095,SBS Patrimonio III,Renta Fija,RF ARS Disc,SBS,Independiente
 1096,SBS Renta Fija Total,Renta Fija,RF MULT Corp,SBS,Independiente
 1097,SBS Patrimonio II,Renta Fija,RF MULT Disc,SBS,Independiente
@@ -738,7 +739,7 @@ Codigo_CNV,Fondo_1816,Tipo_1816,Subtipo_1816,Gerente_1816,Tipo_Gerente_1816
 1270,1822 Raices Infraestructura,Destino Esp.,INFRA,Provinfondos,Bancaria
 1271,IAM Renta Global,Renta Fija,RF USD Disc,BIND,Bancaria
 1274,Stonex Balanceado IV,Renta Variable,RV Global,StoneX,Independiente
-1275,Gainvest Balanceado V,Renta Fija,RF MULT Disc,StoneX,Independiente
+1275,Stonex Balanceado V,Renta Mixta,RM y Otros ARS,StoneX,Independiente
 1276,Adcap Financiamiento 1,Renta Fija,RF ARS Disc,Adcap,Independiente
 1277,ConoSur Visus,Renta Mixta,RM y Otros ARS,Cono Sur,Independiente
 1279,CyC Liquidez,Money Market,MM ARS Clásico,CYC,Independiente
@@ -756,7 +757,7 @@ Codigo_CNV,Fondo_1816,Tipo_1816,Subtipo_1816,Gerente_1816,Tipo_Gerente_1816
 1292,Balanz Performance XII,Renta Fija,RF MULT Disc,Balanz,Independiente
 1293,Balanz Performance XIII,Renta Fija,RF ARS Disc,Balanz,Independiente
 1294,Balanz Crédito Privado,T+1,T+1,Balanz,Independiente
-1296,Allaria Dinamico II,Renta Fija,RF ARS Disc,Allaria,Independiente
+1296,Allaria Dinamico II,Renta Fija,RF MULT Disc,Allaria,Independiente
 1297,Allaria Dinámico III,Renta Fija,RF ARS Lecap,Allaria,Independiente
 1298,Allaria Dinámico IV,Renta Mixta,RM y Otros ARS,Allaria,Independiente
 1307,Zofingen Faro Fund,Renta Variable,RV ARG Otros,Zofingen Inv.,Independiente
@@ -768,7 +769,7 @@ Codigo_CNV,Fondo_1816,Tipo_1816,Subtipo_1816,Gerente_1816,Tipo_Gerente_1816
 1314,Superfondo Sustentable ASG,Destino Esp.,ASG,Santander,Bancaria
 1315,Ciclo Nova Multiestrategia II,Renta Fija,RF MULT Disc,Ciclo Nova,Independiente
 1316,Ciclo Nova Multiestrategia III,Renta Fija,RF MULT Disc,Ciclo Nova,Independiente
-1317,Ciclo Nova Multiestrategia IV,Renta Mixta,RM y Otros ARS,Ciclo Nova,Independiente
+1317,Ciclo Nova Multiestrategia IV,Renta Fija,RF ARS Disc,Ciclo Nova,Independiente
 1318,Ciclo Nova Multiestrategia V,Renta Fija,RF ARS Disc,Ciclo Nova,Independiente
 1319,Champaqui Fondo Inmediato Plus,Money Market,MM ARS Dinámico,Bancor,Bancaria
 1320,Adcap Desarrollo e Infraestructura,Destino Esp.,INFRA,Adcap,Independiente
@@ -798,14 +799,15 @@ Codigo_CNV,Fondo_1816,Tipo_1816,Subtipo_1816,Gerente_1816,Tipo_Gerente_1816
 1351,Galileo Multimercado V,Renta Fija,RF MULT Corp,Delta,Independiente
 1352,Galileo Multimercado VI,Renta Fija,RF MULT Disc,Delta,Independiente
 1356,Pionero Patrimonio I,Renta Fija,RF ARS Lecap,Macro,Bancaria
-1357,Pionero Moneda,Renta Fija,RF MULT Disc,Macro,Bancaria
+1357,Pionero Moneda,Renta Fija,RF ARS Disc,Macro,Bancaria
 1358,Pionero Crecimiento,Renta Fija,RF MULT Disc,Macro,Bancaria
 1359,Pionero Recovery,Renta Mixta,RM y Otros ARS,Macro,Bancaria
 1360,Gainvest Global VII,Renta Fija,RF ARS Disc,StoneX,Independiente
 1361,Stonex Global VIII,Renta Mixta,RM y Otros ARS,StoneX,Independiente
+1362,Stonex Global IX,Renta Mixta,RM y Otros ARS,StoneX,Independiente
 1363,Quiron Money Market,Money Market,MM ARS Clásico,Quiron,Independiente
 1365,GMC Money Market,Money Market,MM ARS Clásico,GMC,Independiente
-1366,Champaquí Renta Futura,Renta Fija,RF ARS Disc,Bancor,Bancaria
+1366,Champaquí Renta Futura,Renta Fija,RF MULT Disc,Bancor,Bancaria
 1367,Axis S&C Argentina Absolute Return,Renta Mixta,RM y Otros ARS,Axis,Independiente
 1368,Axis IMSA FCI Pymes,Destino Esp.,PYME,Axis,Independiente
 1369,Axis Brio Valores I,Renta Variable,RV ARG Otros,Axis,Independiente
@@ -886,7 +888,7 @@ Codigo_CNV,Fondo_1816,Tipo_1816,Subtipo_1816,Gerente_1816,Tipo_Gerente_1816
 1452,Fundcorp Performance Balanceado,Renta Fija,RF ARS Disc,CMF,Bancaria
 1453,Axis Estrategia 21,Renta Variable,RV ARG Rofex 20,Axis,Independiente
 1454,Axis Estrategia 22,Renta Fija,RF ARS Disc,Axis,Independiente
-1455,Axis Estrategia 23,Renta Mixta,RM y Otros ARS,Axis,Independiente
+1455,Arvor Financiamiento,Renta Mixta,RM y Otros ARS,Axis,Independiente
 1456,Axis Estrategia 24,Renta Mixta,RM y Otros ARS,Axis,Independiente
 1457,Axis Estrategia 25,Renta Mixta,RM y Otros ARS,Axis,Independiente
 1458,Axis Estrategia 26,Renta Mixta,RM y Otros ARS,Axis,Independiente
@@ -926,7 +928,7 @@ Codigo_CNV,Fondo_1816,Tipo_1816,Subtipo_1816,Gerente_1816,Tipo_Gerente_1816
 1496,Argentaria BAVSA Global,Renta Mixta,RM y Otros ARS,BAVSA,Independiente
 1505,Argenfunds Renta Fija II,Renta Fija,RF MULT Disc,Argenfunds,Independiente
 1507,Argenfunds Abierto Pymes II,Destino Esp.,PYME,Argenfunds,Independiente
-1508,Dracma Multiestrategia II,Renta Variable,RV ARG Otros,Dracma,Independiente
+1508,DXA PMKT Total Return,Renta Variable,RV ARG Otros,Dracma,Independiente
 1509,Insider Retorno Estratégico,Renta Mixta,RM y Otros ARS,Dracma,Independiente
 1510,Dracma Estrategia Dólar,Renta Fija,RF USD GL Inc ARG,Dracma,Independiente
 1511,Balanz Capital Estrategia V USD,Renta Fija,RF USD corp loc,Balanz,Independiente
@@ -941,8 +943,8 @@ Codigo_CNV,Fondo_1816,Tipo_1816,Subtipo_1816,Gerente_1816,Tipo_Gerente_1816
 1524,Allaria Dólar Retorno Total,Renta Mixta,RM y Otros USD,Allaria,Independiente
 1526,Balanz Crecimiento FCIA Infraestructura,Destino Esp.,INFRA,Balanz,Independiente
 1527,Ciclo Nova Estratégico,Renta Fija,RF USD corp loc,Ciclo Nova,Independiente
-1528,Schroder Crecimiento,Renta Fija,RF ARS Disc,Schroder,Independiente
-1529,Schroder Crecimiento Dos,Renta Fija,RF ARS Disc,Schroder,Independiente
+1528,Schroder Crecimiento,Renta Fija,RF MULT Disc,Schroder,Independiente
+1529,Schroder Crecimiento Dos,Renta Fija,RF MULT Disc,Schroder,Independiente
 1530,Schroder Crecimiento Tres,Renta Fija,RF ARS Lecap,Schroder,Independiente
 1532,1822 Raices Renta en Dolares,Renta Fija,RF USD corp loc,Provinfondos,Bancaria
 1534,1822 Raices Renta Fija Internacional,Renta Fija,RF USD GL Ex ARG,Provinfondos,Bancaria
@@ -993,7 +995,7 @@ Codigo_CNV,Fondo_1816,Tipo_1816,Subtipo_1816,Gerente_1816,Tipo_Gerente_1816
 1585,Parakeet Income,Renta Fija,RF USD corp loc,Parakeet,Independiente
 1586,Parakeet Global,Renta Fija,RF USD GL Inc ARG,Parakeet,Independiente
 1587,Bull Market Ahorro Dólares,Renta Fija,RF USD corp loc,Bull Market,Independiente
-1588,Bull Market Ahorro Pesos,Renta Fija,RF MULT Disc,Bull Market,Independiente
+1588,Bull Market Ahorro Balanceado,Renta Fija,RF MULT Disc,Bull Market,Independiente
 1589,Fundcorp Crecimiento,Renta Mixta,RM y Otros ARS,CMF,Bancaria
 1591,Desarrollo Arg III Infra,Destino Esp.,INFRA,Investis,Independiente
 1593,Valiant Renta Fija Balanceado 3,Renta Fija,RF MULT Disc,Valiant,Independiente
@@ -1016,7 +1018,7 @@ Codigo_CNV,Fondo_1816,Tipo_1816,Subtipo_1816,Gerente_1816,Tipo_Gerente_1816
 1621,Argenfunds Liquidez Dólares,Renta Fija,RF USD Disc,Argenfunds,Independiente
 1622,Ciclo Nova Corto Plazo Dólar,Money Market,MM USD Clásico,Ciclo Nova,Independiente
 1623,Avantia Multiestrategia,Renta Fija,RF ARS Disc,Axis,Independiente
-1624,Axis Estrategia 28,Renta Mixta,RM y Otros ARS,Axis,Independiente
+1624,Axis Estrategia 28,Renta Fija,RF ARS Disc,Axis,Independiente
 1625,Axis Estrategia 29,Renta Mixta,RM y Otros ARS,Axis,Independiente
 1626,Bursátil X Retorno Absoluto,Renta Mixta,RM y Otros ARS,Axis,Independiente
 1627,Axis Estrategia 31,Renta Fija,RF ARS Disc,Axis,Independiente
@@ -1063,6 +1065,7 @@ Codigo_CNV,Fondo_1816,Tipo_1816,Subtipo_1816,Gerente_1816,Tipo_Gerente_1816
 1683,Novus Renta Variable,Renta Variable,RV ARG Merval,Novus,Independiente
 1689,Axis Estrategia 32,Renta Mixta,RM y Otros ARS,Axis,Independiente
 1690,Axis Estrategia 33,Renta Mixta,RM y Otros ARS,Axis,Independiente
+1691,Axis Rosental Pesos Premium,Renta Mixta,RM y Otros ARS,Axis,Independiente
 1692,Axis Estrategia Dólar 5,Renta Fija,RF USD Disc,Axis,Independiente
 1693,Axis Estrategia Dólar 6,Renta Fija,RF USD Disc,Axis,Independiente
 1694,Schroder Liquidez Dólares,Money Market,MM USD Clásico,Schroder,Independiente
@@ -1071,7 +1074,7 @@ Codigo_CNV,Fondo_1816,Tipo_1816,Subtipo_1816,Gerente_1816,Tipo_Gerente_1816
 1697,BAVSA Estrategia Dolar,Renta Mixta,RM y Otros ARS,BAVSA,Independiente
 1698,Premier Corto Plazo en Dólares,Money Market,MM USD Clásico,Supervielle,Bancaria
 1699,Compass Renta Mixta III,Renta Fija,RF ARS Lecap,Investis,Independiente
-1700,Compass Renta Mixta IV,Renta Fija,RF MULT Disc,Investis,Independiente
+1700,Compass Renta Mixta IV,Renta Fija,RF ARS Disc,Investis,Independiente
 1701,Pellegrini Liquidez Pesos,Money Market,MM ARS Clásico,Pellegrini,Bancaria
 1702,Max Retorno Total,Renta Fija,RF MULT Disc,Max Capital,Independiente
 1705,BAVSA Multiestrategia I,Renta Mixta,RM y Otros ARS,BAVSA,Independiente
@@ -1118,7 +1121,7 @@ Codigo_CNV,Fondo_1816,Tipo_1816,Subtipo_1816,Gerente_1816,Tipo_Gerente_1816
 1781,BAVSA Deuda Privada Argentina USD,Renta Fija,RF USD Disc,BAVSA,Independiente
 1782,Bell BAVSA Renta Plus,Renta Fija,RF ARS Disc,BAVSA,Independiente
 1784,Wise Capital Focus II,Renta Mixta,RM y Otros ARS,Wise,Independiente
-1785,Bull Market Renta Fija Plus,Renta Fija,RF ARS Disc,Bull Market,Independiente
+1785,Bull Market Renta Fija Plus,Renta Fija,RF MULT Disc,Bull Market,Independiente
 1786,Bull Market Estrategia,Renta Fija,RF ARS Disc,Bull Market,Independiente
 1787,Bull Market Renta Fija Dólar,Renta Fija,RF USD Disc,Bull Market,Independiente
 1788,Bull Market Abierto Pymes,Destino Esp.,PYME,Bull Market,Independiente
@@ -1148,7 +1151,7 @@ Codigo_CNV,Fondo_1816,Tipo_1816,Subtipo_1816,Gerente_1816,Tipo_Gerente_1816
 1832,Consultatio Multimercado IX,Renta Fija,RF USD Disc,Consultatio,Independiente
 1833,Consultatio Multimercado X,Renta Fija,RF USD Disc,Consultatio,Independiente
 1834,Pionero Horizonte,Renta Fija,RF MULT Disc,Macro,Bancaria
-1843,Axis Gestión 2,Renta Fija,RF MULT Disc,Axis,Independiente
+1843,Axis Gestión 2,Renta Fija,RF ARS Disc,Axis,Independiente
 1844,Axis Gestión 3,Renta Mixta,RM y Otros ARS,Axis,Independiente
 1845,Axis Gestión 4,Renta Mixta,RM y Otros ARS,Axis,Independiente
 1847,Parakeet Gestion Activa,Renta Fija,RF MULT Disc,Parakeet,Independiente
@@ -1176,7 +1179,7 @@ Codigo_CNV,Fondo_1816,Tipo_1816,Subtipo_1816,Gerente_1816,Tipo_Gerente_1816
 1875,Allaria Dólar Renta Internacional,Renta Fija,RF USD GL Ex ARG,Allaria,Independiente
 1888,Argenfunds Estrategia III,Renta Fija,RF USD Disc,Argenfunds,Independiente
 1890,GMC Retorno Total V,Renta Fija,RF MULT Disc,GMC,Independiente
-1891,GMC Retorno Total VI,Renta Mixta,RM y Otros ARS,GMC,Independiente
+1891,GMC Retorno Total VI,Renta Fija,RF ARS Disc,GMC,Independiente
 1894,Wise Capital Foreign Equity,Renta Mixta,RM y Otros ARS,Wise,Independiente
 1898,Pellegrini Renta Dólares II,Renta Fija,RF USD Disc,Pellegrini,Bancaria
 1899,Pellegrini Renta Dólares III,Renta Fija,RF USD Disc,Pellegrini,Bancaria
@@ -1185,7 +1188,7 @@ Codigo_CNV,Fondo_1816,Tipo_1816,Subtipo_1816,Gerente_1816,Tipo_Gerente_1816
 1902,BAVSA Renta Balanceado Dólares IV,Renta Fija,RF USD Disc,BAVSA,Independiente
 1906,Wise Capital Dollar Money Market,Money Market,MM USD Clásico,Wise,Independiente
 1907,MAF Cash Dolares I,Money Market,MM USD Clásico,Mariva,Bancaria
-1908,Dracma Renta Fija,Renta Fija,RF ARS Disc,Dracma,Independiente
+1908,Dracma Lantia Pesos,Renta Fija,RF ARS Disc,Dracma,Independiente
 1909,Puente Liquidez Pesos,Money Market,MM ARS Clásico,Puente,Independiente
 1910,DXA Multicobertura,Renta Fija,RF MULT Disc,Dracma,Independiente
 1911,DXA Retorno Total,Renta Mixta,RM y Otros ARS,Dracma,Independiente
@@ -1237,18 +1240,23 @@ Codigo_CNV,Fondo_1816,Tipo_1816,Subtipo_1816,Gerente_1816,Tipo_Gerente_1816
 1984,GMC Multiestrategia,Renta Mixta,RM y Otros ARS,GMC,Independiente
 1985,GMC Multiestrategia II,Renta Mixta,RM y Otros ARS,GMC,Independiente
 1986,Quiron Pesos Estrategia,Renta Fija,RF ARS Disc,Quiron,Independiente
-1987,Puente Renta Fija Pesos I,Renta Fija,RF ARS Disc,Puente,Independiente
+1987,Puente Renta Fija Pesos I,Renta Fija,RF MULT Disc,Puente,Independiente
 1988,Puente Renta Fija Pesos II,Renta Fija,RF ARS Disc,Puente,Independiente
 1989,Puente Renta Fija Pesos III,Renta Fija,RF ARS Disc,Puente,Independiente
 1990,SBS Desarrollo Infraestructura II,Destino Esp.,INFRA,SBS,Independiente
 1992,Allaria Dólar Performance II,Renta Fija,RF USD Disc,Allaria,Independiente
-1993,Puente Renta Fija Pesos IV,Renta Fija,RF ARS Disc,Puente,Independiente
+1993,Puente Renta Fija Pesos IV,Renta Mixta,RM y Otros ARS,Puente,Independiente
+1995,Argenfunds Abierto Pymes V,Destino Esp.,PYME,Argenfunds,Independiente
 1997,Chimpay Ahorro en Dólares,Renta Fija,RF USD Disc,Chimpay,Independiente
+2004,Mills M1000 Balanceado II Pesos,Renta Fija,RF ARS Disc,Mills Capital,Independiente
 2008,Unico Liquidez Pesos,Money Market,MM ARS Clásico,Comafi,Bancaria
+2009,Unico Liquidez Dólares,Money Market,MM USD Clásico,Comafi,Bancaria
 2019,Tango Multiestrategia,Renta Fija,RF ARS Disc,Tango,Independiente
 2022,Quiron Plus,Renta Fija,RF ARS Disc,Quiron,Independiente
 2027,Conosur Financiamiento III,Renta Fija,RF ARS Disc,Cono Sur,Independiente
 2028,BAVSA MG Alfa Renta Dolares Balanceado,Renta Mixta,RM y Otros USD,BAVSA,Independiente
-2035,gForce MSCI MERVAL FCIA ETF,Renta Variable,RV ARG Merval,Galicia,Bancaria
-2031,Bull Market Ahorro Plus,Renta Fija,RF USD Disc,Bull Market,Independiente
+2031,Bull Market Ahorro Plus,Renta Fija,RF ARS Disc,Bull Market,Independiente
 2032,Bull Market Tactico,Renta Mixta,RM y Otros ARS,Bull Market,Independiente
+2035,gForce MSCI MERVAL FCIA ETF,Renta Variable,RV ARG Merval,Galicia,Bancaria
+2038,Bull Market Dinamico,Renta Fija,RF ARS Disc,Bull Market,Independiente
+2042,Allaria Calificado III,Renta Mixta,RM y Otros ARS,Allaria,Independiente
