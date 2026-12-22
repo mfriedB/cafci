@@ -11,7 +11,7 @@ const INFO = {
     "fuentes oficiales: la Planilla Diaria de CAFCI archivada por la CNV y los Informes Mensuales de CAFCI. Mismo formato y " +
     "clasificación que 1816 (categoría, subcategoría, gerente). Se actualiza sola de lunes a viernes. Sin usuario ni clave.",
   fuente: "Planilla Diaria CAFCI archivada por la CNV + Informes Mensuales CAFCI",
-  actualizacion: "Lunes a viernes a las 12:47 y 18:47 (hora Argentina). La CNV publica la planilla de cada día hábil al día siguiente, " +
+  actualizacion: "Lunes a viernes a las 10:00, 12:47 y 18:47 (hora Argentina). La CNV publica la planilla de cada día hábil al día siguiente, " +
     "así que el último dato suele ser del día hábil anterior.",
   codigo: "https://github.com/mfriedB/cafci",
 };
@@ -405,7 +405,7 @@ Pasarle el link [${SITIO}/llms.txt](/llms.txt) (esta guía en texto) y pedirle l
 Validación contra 1816 (ene–oct 2026): AUM total ±0,2 %, flujo ex Money Market de Balanz igual todos los meses, rendimientos por cuota idénticos en el 99,5% de los casos. Las diferencias que quedan son en su mayoría errores puntuales de 1816 (dato viejo a fin de mes, altas tardías, bajas transitorias).` },
 
   { id: "actualizacion", titulo: "Actualización", md: `
-- La base se actualiza sola **de lunes a viernes a las 12:47 y 18:47** (hora Argentina) con GitHub Actions.
+- La base se actualiza sola **de lunes a viernes a las 10:00, 12:47 y 18:47** (hora Argentina) con GitHub Actions.
 - La CNV publica la planilla de cada día hábil al día siguiente: el último dato suele ser del día hábil anterior.
 - [/api/estado](/api/estado) muestra la última planilla, la hora de la última corrida y si la base está al día. Todas las respuestas traen \`actualizado\` (y el encabezado HTTP \`X-Datos-Actualizado\`).
 - Las respuestas quedan en caché hasta 30 minutos: después de una actualización puede tardar ese tiempo en verse.
