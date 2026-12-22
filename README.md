@@ -121,6 +121,7 @@ detalle diario por clase, más una serie diaria liviana por fondo (`procesado/fo
 | `fees` | fee efectivo de gerente por subcategoría y gerente vs. mercado, share de AUM y de facturación (último mes completo) |
 | `concentracion` | por gerente y mes: suscripción bruta diaria, % que entró en los 3 mejores días, días con entradas |
 | `cambios` | cambios de honorarios, comisiones, mínimo, plazo, calificación y depositaria que se sostienen ≥ 5 planillas, y altas/bajas de clases (13 meses) |
+| `faltantes` | fondos que no figuran en la planilla de un día: en `fondos_diario` se arrastra su último patrimonio (hasta 7 días, como en el AUM mensual y el snapshot) con flujo 0 y la fecha original en `arrastrado_de`. `clases_diario` queda tal como lo publicó la CNV |
 
 Endpoints: `/api/insights?tipo=alertas&gerente=balanz&solo_alertas=1`, `/api/diario?desde=2026-10-01&por=categoria`.
 

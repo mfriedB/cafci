@@ -1,9 +1,9 @@
-// GET /api/insights?tipo=alertas|liquidez|estacionalidad|sensibilidad|fees|concentracion|cambios|resumen
+// GET /api/insights?tipo=alertas|liquidez|estacionalidad|sensibilidad|fees|concentracion|cambios|faltantes|resumen
 // Indicadores precalculados por scripts/insights.py (procesado/insights/). Filtros de texto: gerente, fondo, categoria,
 // subcategoria, campo; codigo (Codigo CNV); solo_alertas=1 (alertas); confirmados=1 (cambios: sin provisorios);
 // desde/hasta (cambios: fecha, concentracion: mes); grupo, eje (estacionalidad); top=N; formato=csv
 const { bajar, parseCSV, contiene, responder, manejar } = require("../_lib");
-const TIPOS = ["alertas", "liquidez", "estacionalidad", "sensibilidad", "fees", "concentracion", "cambios"];
+const TIPOS = ["alertas", "liquidez", "estacionalidad", "sensibilidad", "fees", "concentracion", "cambios", "faltantes"];
 module.exports = manejar(async (req, res) => {
   const q = req.query, tipo = (q.tipo || "resumen").toLowerCase();
   if (tipo === "resumen") return responder(req, res, { ...JSON.parse(await bajar("insights/resumen.json")), tipos: TIPOS });

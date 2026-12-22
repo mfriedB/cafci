@@ -1,5 +1,5 @@
 // GET /api/estado -> hasta que fecha hay datos, cuando fue la ultima corrida y si la base esta al dia
-const { indice, bajar, responder, manejar } = require("../_lib");
+const { indice, bajar, parseCSV, responder, manejar } = require("../_lib");
 const HORARIO = "lunes a viernes 10:00, 12:47 y 18:47 (hora Argentina)";
 module.exports = manejar(async (req, res) => {
   const idx = await indice();
@@ -15,6 +15,12 @@ module.exports = manejar(async (req, res) => {
   const extra = {};
   try { extra.insights_fecha_corte = JSON.parse(await bajar("insights/resumen.json")).fecha_corte; } catch (_) {}
   try { const c = JSON.parse(await bajar("dashboard/corte.json")); extra.ranking_semana = c[0] ? `${c[0].semana_desde} a ${c[0].semana_hasta}` : null; } catch (_) {}
+  // fondos que no figuran en la ultima planilla: se arrastra su ultimo dato (procesado/insights/faltantes.csv)
+  try {
+    const x = parseCSV(await bajar("insights/faltantes.csv")).filter(f => f.fecha === ult);
+    extra.fondos_sin_dato = { cantidad: x.length, patrimonio: Math.round(x.reduce((s, f) => s + (f.patrimonio || 0), 0)),
+      principales: x.slice(0, 5).map(f => ({ codigo_cnv: f.Codigo_CNV, fondo: f.fondo, gerente: f.gerente, patrimonio: Math.round(f.patrimonio), dato_del: f.arrastrado_de })) };
+  } catch (_) {}
   responder(req, res, {
     estado: habiles <= 1 ? "ok" : "revisar",
     detalle: habiles <= 1 ? "La base tiene la última planilla esperable." :
