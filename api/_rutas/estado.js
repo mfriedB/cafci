@@ -1,6 +1,6 @@
 // GET /api/estado -> hasta que fecha hay datos, cuando fue la ultima corrida y si la base esta al dia
 const { indice, bajar, responder, manejar } = require("../_lib");
-const HORARIO = "lunes a viernes 12:47 y 18:47 (hora Argentina)";
+const HORARIO = "lunes a viernes 10:00, 12:47 y 18:47 (hora Argentina)";
 module.exports = manejar(async (req, res) => {
   const idx = await indice();
   const ult = idx.fechas_planilla[idx.fechas_planilla.length - 1];

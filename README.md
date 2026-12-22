@@ -53,7 +53,7 @@ Base: `https://raw.githubusercontent.com/mfriedB/cafci/datos/procesado/`
   viceversa) difieren en la variación del dólar: 1816 usa una serie propia que no coincide con ninguna oficial.
 
 ## Corridas: diarias incrementales y completa mensual
-- **Diaria** (lunes a viernes 12:47 y 18:47): `MESES_PROCESAR=4`. Reprocesa solo los últimos 4 meses, más un mes previo de
+- **Diaria** (lunes a viernes 10:00, 12:47 y 18:47): `MESES_PROCESAR=4`. Reprocesa solo los últimos 4 meses, más un mes previo de
   arrastre que no se publica (da el patrimonio inicial, las altas y las migraciones del primer mes). El resto de la
   historia (clases_diario, fondos_cafci, fechas del índice y clasificación de fondos que ya no informan) queda como
   estaba publicado. Probado contra la corrida completa (abr–nov 2026): mismos `fondos_cafci`, índice y taxonomía;
