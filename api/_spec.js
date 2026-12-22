@@ -102,7 +102,8 @@ const ENDPOINTS = [
     descripcion: "Fecha del último dato, última actualización, meses disponibles y si la base está al día. Útil para mostrar \"datos al ...\" en un tablero.",
     parametros: [], ejemplos: [{ url: "/api/estado" }],
     columnas: { estado: "ok o revisar (más de un día hábil sin planilla nueva; puede ser un feriado).", ultima_planilla: "Fecha del último dato diario.",
-      actualizado: "Momento de la última corrida (UTC).", primer_mes: "Primer mes con datos.", ultimo_mes: "Último mes (puede ser parcial)." } },
+      actualizado: "Momento de la última corrida (UTC).", primer_mes: "Primer mes con datos.", ultimo_mes: "Último mes (puede ser parcial).",
+      fondos_sin_dato: "Fondos que no figuran en la última planilla y para los que se usa el último dato disponible: cantidad, patrimonio (millones de ARS) y los 5 principales." } },
   { ruta: "catalogo", grupo: "Empezar", titulo: "Buscador de fondos y clases",
     descripcion: "Lista de fondos (o clases) vigentes con sus códigos CNV y CAFCI, clasificación, moneda, honorarios y patrimonio. Es el punto de partida para encontrar el código de un fondo.",
     parametros: [
@@ -195,7 +196,10 @@ const ENDPOINTS = [
     columnas: { fecha: "Fecha.", codigo_cnv: "Código CNV.", fondo: "Fondo (1816).", gerente: "Gerente.", tipo_gerente: "Bancaria / Independiente.",
       categoria: "Tipo 1816.", subcategoria: "Subtipo 1816.", moneda_fondo: "Moneda del fondo.", fondos: "Cantidad de fondos (agregados).",
       patrimonio: "Patrimonio del día, millones de ARS.", flujo: "Suscripciones netas del día, millones de ARS.",
-      flujo_pct: "Flujo / patrimonio del día anterior (decimal)." }, unidad: "millones de ARS" },
+      flujo_pct: "Flujo / patrimonio del día anterior (decimal).",
+      arrastrado_de: "Vacío si el fondo informó ese día. Si no figura en la planilla, fecha del último dato, que es el patrimonio que se muestra (hasta 7 días, flujo 0).",
+      fondos_arrastrados: "Fondos con dato arrastrado (agregados).", patrimonio_arrastrado: "Patrimonio de esos fondos, incluido en patrimonio (agregados)." },
+    unidad: "millones de ARS", notas: ["El flujo de un fondo que faltó un día entra completo el día en que vuelve a informar."] },
   { ruta: "clases", grupo: "Diario", titulo: "Detalle diario por clase (planilla completa)",
     descripcion: "Todas las columnas de la planilla diaria CAFCI por clase: valor de cuotaparte, cuotapartes, patrimonio, flujo, honorarios, comisiones, mínimo, plazo, calificación, depositaria. Un mes por consulta.",
     parametros: [{ n: "mes", d: "AAAA-MM (obligatorio).", ej: "2026-11", oblig: true }, { n: "codigo", d: "Código CNV (uno o varios).", ej: "876" },
@@ -238,7 +242,7 @@ const ENDPOINTS = [
   // ---- indicadores
   { ruta: "insights", grupo: "Indicadores", titulo: "Indicadores que 1816 no muestra",
     descripcion: "Alertas de flujo, liquidez, estacionalidad, sensibilidad flujo-rendimiento, fees vs. mercado, concentración de suscripciones y cambios de condiciones (honorarios, mínimos, plazos, calificación). Tablero web: /insights.",
-    parametros: [{ n: "tipo", d: "Indicador (default resumen).", valores: ["resumen", "alertas", "liquidez", "estacionalidad", "sensibilidad", "fees", "concentracion", "cambios"], ej: "alertas" },
+    parametros: [{ n: "tipo", d: "Indicador (default resumen).", valores: ["resumen", "alertas", "liquidez", "estacionalidad", "sensibilidad", "fees", "concentracion", "cambios", "faltantes"], ej: "alertas" },
       { n: "gerente", d: "Texto en el gerente." }, { n: "fondo", d: "Texto en el fondo." }, { n: "categoria", d: "Texto en la categoría." },
       { n: "subcategoria", d: "Texto en la subcategoría." }, { n: "codigo", d: "Código CNV." }, { n: "campo", d: "cambios: campo que cambió (hon_sg, minimo_inversion...)." },
       { n: "solo_alertas", d: "alertas: 1 = solo fondos con alerta.", valores: ["1"] }, { n: "confirmados", d: "cambios: 1 = sin cambios provisorios.", valores: ["1"] },
@@ -431,6 +435,10 @@ Validación contra 1816 (ene–oct 2026): AUM total ±0,2 %, flujo ex Money Mark
 ];
 
 const CAMBIOS = [
+  { fecha: "2026-12-22", cambios: [
+    "/api/diario: si un fondo no figura en la planilla de un día se usa su último patrimonio (hasta 7 días) y queda marcado en arrastrado_de. Antes ese día el fondo no sumaba.",
+    "/api/estado muestra los fondos sin dato en la última planilla (fondos_sin_dato). Lista completa en /api/insights?tipo=faltantes.",
+  ] },
   { fecha: "2026-11-18", cambios: [
     "Guía dentro de la API: /docs (página con constructor de consultas), /api/docs, /api/guia y /llms.txt, /api/openapi y /openapi.json.",
     "Nuevos endpoints: /api/estado, /api/catalogo, /api/cuotapartistas y /api/archivos.",

@@ -3,6 +3,9 @@
 Salidas (montos en millones de ARS, flujos en % del patrimonio del dia anterior):
   fondos_diario/AAAA-MM.csv.gz   fondo x dia: patrimonio, suscripciones netas y flujo % (base liviana para series diarias)
   parquet/fondos_diario.parquet  lo mismo, toda la historia en un archivo (para DuckDB / pandas por HTTP)
+                                 Si un fondo no figura en la planilla de un dia se arrastra su ultimo patrimonio (hasta
+                                 ARRASTRE_DIAS) con flujo 0 y la fecha original en la columna arrastrado_de
+  insights/faltantes.csv         los fondos arrastrados de los ultimos meses: fecha, fondo, patrimonio y fecha del dato usado
   insights/alertas.csv           por fondo a la ultima fecha: racha de dias con rescates netos, flujo del dia y de 5 dias,
                                  percentil del flujo del dia contra su propio ultimo año, y la alerta resultante
   insights/liquidez.csv          por fondo, ultimos 250 dias habiles: peor dia de rescate, percentiles 1 y 5, volatilidad de
@@ -31,6 +34,7 @@ UMBRAL_AUM = 1000.0          # millones de ARS: fondos mas chicos no entran en a
 LIQUIDEZ = {"Money Market", "T+1"}
 CAMPOS_CAMBIO = ["hon_sg", "hon_sd", "comision_ingreso", "comision_rescate", "minimo_inversion", "plazo_liq", "calificacion", "depositaria"]
 MIN_RACHA = 5                # un valor nuevo tiene que mantenerse 5 planillas para contar como cambio (la planilla tiene idas y vueltas)
+ARRASTRE_DIAS = 7            # igual que el AUM mensual (procesar.py) y /api/snapshot: hasta 7 dias corridos sin dato
 cambios = 0
 
 
@@ -57,12 +61,36 @@ COLS = ["fecha", "codigo_cafci", "codigo_cnv", "fondo_clase", "fondo", "fondo_18
         "categoria_1816", "subcategoria_1816", "moneda", "moneda_fondo", "patrimonio", "patrimonio_ars", "flujo_ars", "decreto_596"] + CAMPOS_CAMBIO
 
 
+CAMPOS_FONDO = ["codigo_cnv", "fondo", "gerente", "tipo_gerente", "categoria", "subcategoria", "moneda_fondo", "patrimonio"]
+
+
+def arrastrar(g, ultimo):
+    """Agrega a g (fondo x dia de un mes) los fondos enteros que no figuran en la planilla de un dia, con su ultimo patrimonio.
+
+    ultimo: {codigo_cnv: (fecha, fila)} con el ultimo dato real de cada fondo; viene del mes anterior y queda actualizado.
+    El flujo va en 0 (no se conoce): la variacion entra el dia en que el fondo vuelve a informar. Un fondo dado de baja
+    tiene patrimonio 0 en su ultimo dato y no se arrastra. Tampoco se completan fechas en las que informo menos de la mitad
+    de los fondos que se arrastrarian (dias sin planilla, con datos sueltos de fondos que informan con otro calendario)."""
+    nuevas = []
+    for fecha, dia in g.groupby("fecha", sort=True):
+        f = pd.Timestamp(fecha); hay = set(dia.codigo_cnv)
+        faltan = [(f0, r) for c, (f0, r) in ultimo.items()
+                  if c not in hay and r["patrimonio"] > 0 and (f - pd.Timestamp(f0)).days <= ARRASTRE_DIAS]
+        if len(faltan) < len(hay):
+            nuevas += [{**r, "fecha": fecha, "flujo": 0.0, "flujo_pct": np.nan, "arrastrado_de": f0} for f0, r in faltan]
+        for r in dia[CAMPOS_FONDO].to_dict("records"): ultimo[r["codigo_cnv"]] = (fecha, r)
+    g = g.assign(arrastrado_de=None)
+    return pd.concat([g, pd.DataFrame(nuevas)[list(g.columns)]], ignore_index=True).sort_values(["codigo_cnv", "fecha"]) if nuevas else g
+
+
 def fondos_diario():
-    """Agrega clases a fondos, dia por dia, para toda la historia. Devuelve (fondo-dia de los ultimos meses, clases de los ultimos meses)."""
+    """Agrega clases a fondos, dia por dia, para toda la historia. Devuelve (fondo-dia informado de los
+    ultimos meses, clases de los ultimos meses, fondos arrastrados de los ultimos meses)."""
     archivos = sorted(glob.glob(os.path.join(PROC, "clases_diario", "*.csv.gz")))
     recientes = set(os.path.basename(f)[:7] for f in archivos[-MESES_INSIGHTS:])
     previo = {}                       # ultimo patrimonio de cada fondo (para el flujo % del primer dia de cada mes)
-    todo, F, C = [], [], []
+    ultimo = {}                       # ultimo dato real de cada fondo (para arrastrarlo si falta en una planilla)
+    todo, F, C, X = [], [], [], []
     for f in archivos:
         mes = os.path.basename(f)[:7]
         d = pd.read_csv(f, usecols=lambda c: c in COLS, low_memory=False)
@@ -80,15 +108,16 @@ def fondos_diario():
         ant = ant.fillna(g.codigo_cnv.map(previo))
         g["flujo_pct"] = np.where(ant > 0, g.flujo / ant, np.nan)
         previo.update(g.groupby("codigo_cnv").patrimonio.last().to_dict())
-        csv_gz(g, os.path.join(DIA, f"{mes}.csv.gz"))
-        todo.append(g.assign(mes=mes))
+        ga = arrastrar(g, ultimo)     # lo publicado lleva los arrastres; los indicadores usan solo datos informados
+        csv_gz(ga, os.path.join(DIA, f"{mes}.csv.gz"))
+        todo.append(ga.assign(mes=mes))
         if mes in recientes:
-            F.append(g); C.append(d)
+            F.append(g); C.append(d); X.append(ga[ga.arrastrado_de.notna()])
     T = pd.concat(todo, ignore_index=True)
     try:
         import pyarrow as pa, pyarrow.parquet as pq
         T2 = T.copy(); T2["fecha"] = pd.to_datetime(T2.fecha).dt.date
-        for c in ["fondo", "gerente", "tipo_gerente", "categoria", "subcategoria", "moneda_fondo", "mes"]:
+        for c in ["fondo", "gerente", "tipo_gerente", "categoria", "subcategoria", "moneda_fondo", "mes", "arrastrado_de"]:
             T2[c] = T2[c].astype("string")
         T2["codigo_cnv"] = pd.to_numeric(T2.codigo_cnv, errors="coerce").astype("Int64")
         tabla = pa.Table.from_pandas(T2, preserve_index=False).replace_schema_metadata(None)
@@ -97,7 +126,9 @@ def fondos_diario():
         _escribir(os.path.join(PROC, "parquet", "fondos_diario.parquet"), buf.getvalue())
     except Exception as e:                # el parquet es un extra: si falla, los indicadores igual se publican
         print("fondos_diario.parquet: no se pudo escribir", repr(e))
-    return pd.concat(F, ignore_index=True), pd.concat(C, ignore_index=True)
+    X = pd.concat(X, ignore_index=True).sort_values(["fecha", "patrimonio"], ascending=[False, False])
+    X = X[["fecha"] + CAMPOS_FONDO + ["arrastrado_de"]].rename(columns={"codigo_cnv": "Codigo_CNV"})
+    return pd.concat(F, ignore_index=True), pd.concat(C, ignore_index=True), X
 
 
 # ------------------------------------------------------------------ indicadores
@@ -265,7 +296,7 @@ def cambios_condiciones(C, hoy):
 
 
 def main():
-    F, C = fondos_diario()
+    F, C, X = fondos_diario()
     F["fecha"] = F.fecha.astype(str); C["fecha"] = C.fecha.astype(str)
     idx = json.load(open(os.path.join(PROC, "index.json")))
     planillas = set(idx.get("fechas_planilla", []))
@@ -273,9 +304,13 @@ def main():
     res = {"fecha_corte": hoy, "archivos": {}}
     for nombre, fn in [("alertas", lambda: alertas(F, hoy)), ("liquidez", lambda: liquidez(F)),
                        ("estacionalidad", lambda: estacionalidad(F, planillas)), ("sensibilidad", sensibilidad),
-                       ("fees", fees), ("concentracion", lambda: concentracion(F)), ("cambios", lambda: cambios_condiciones(C, hoy))]:
+                       ("fees", fees), ("concentracion", lambda: concentracion(F)), ("cambios", lambda: cambios_condiciones(C, hoy)),
+                       ("faltantes", lambda: X)]:
         df = fn(); csv(df, f"{nombre}.csv"); res["archivos"][nombre] = len(df)
         print(f"{nombre}: {len(df)} filas")
+    u = X[X.fecha.astype(str) == hoy]
+    if len(u): print(f"fondos sin dato el {hoy} (se arrastra el ultimo): {len(u)}, {u.patrimonio.sum():,.0f} millones de ARS")
+    for r in u.head(5).itertuples(): print(f"  {r.fondo} ({r.gerente}): {r.patrimonio:,.0f} del {r.arrastrado_de}")
     _escribir(os.path.join(OUT, "resumen.json"), json.dumps(res, ensure_ascii=False, indent=1).encode())
     print("insights:", cambios, "archivos actualizados")
 
