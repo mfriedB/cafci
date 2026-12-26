@@ -1,0 +1,13 @@
+{
+ "fecha_corte": "2026-12-23",
+ "archivos": {
+  "alertas": 1006,
+  "liquidez": 980,
+  "estacionalidad": 280,
+  "sensibilidad": 22,
+  "fees": 615,
+  "concentracion": 2026,
+  "cambios": 5286,
+  "faltantes": 1088
+ }
+}

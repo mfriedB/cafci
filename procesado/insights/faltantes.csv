@@ -1,0 +1,1089 @@
+fecha,Codigo_CNV,fondo,gerente,tipo_gerente,categoria,subcategoria,moneda_fondo,patrimonio,arrastrado_de
+2026-12-23,956,Mercado Fondo,Mercado Pago,Independiente,Money Market,MM ARS Clásico,ARS,1.09495e+07,2026-12-22
+2026-12-23,1389,Toronto Trust Balanceado,Investis,Independiente,Renta Fija,RF ARS Disc,ARS,33552.5,2026-12-21
+2026-12-23,1233,Quiron Pymes Capital Plus,Quiron,Independiente,Destino Esp.,ASG,ARS,1.6e-06,2026-12-18
+2026-12-22,1389,Toronto Trust Balanceado,Investis,Independiente,Renta Fija,RF ARS Disc,ARS,33552.5,2026-12-21
+2026-12-22,2020,Allaria Renta Mixta Dolares II,Allaria,Independiente,Renta Mixta,RM y Otros USD,USD,0.17175,2026-12-21
+2026-12-22,2042,Allaria Calificado III,Allaria,Independiente,Renta Mixta,RM y Otros ARS,ARS,0.01,2026-12-15
+2026-12-22,1233,Quiron Pymes Capital Plus,Quiron,Independiente,Destino Esp.,ASG,ARS,1.6e-06,2026-12-18
+2026-12-21,1897,Mercadolibre Cerrado De Créditos,Balanz,Independiente,,Sin clasificar,ARS,492198,2026-12-18
+2026-12-21,2042,Allaria Calificado III,Allaria,Independiente,Renta Mixta,RM y Otros ARS,ARS,0.01,2026-12-15
+2026-12-21,1233,Quiron Pymes Capital Plus,Quiron,Independiente,Destino Esp.,ASG,ARS,1.6e-06,2026-12-18
+2026-12-18,2042,Allaria Calificado III,Allaria,Independiente,Renta Mixta,RM y Otros ARS,ARS,0.01,2026-12-15
+2026-12-17,2042,Allaria Calificado III,Allaria,Independiente,Renta Mixta,RM y Otros ARS,ARS,0.01,2026-12-15
+2026-12-16,2042,Allaria Calificado III,Allaria,Independiente,Renta Mixta,RM y Otros ARS,ARS,0.01,2026-12-15
+2026-12-11,1724,Valiant Money Market Dolares,Valiant,Independiente,Money Market,MM USD Clásico,USD,10375,2026-12-10
+2026-12-04,590,Schroder Desarrollo y Crecimiento PyMEs,Schroder,Independiente,Destino Esp.,PYME,ARS,191140,2026-12-03
+2026-12-02,1897,Mercadolibre Cerrado De Créditos,Balanz,Independiente,,Sin clasificar,ARS,485571,2026-12-01
+2026-11-27,926,FCIC Inmobiliario Al Rio Ley 27260,Cohen,Independiente,,Sin clasificar,USD,16083.9,2026-11-20
+2026-11-27,740,Cohen Cobertura,Cohen,Independiente,,RF ARS Disc,ARS,0.113033,2026-11-20
+2026-11-26,865,SBS Dolar Plus Ley 27260,SBS,Independiente,Renta Fija,RF USD CP,USD,311159,2026-11-25
+2026-11-26,750,SBS Renta Dólar Argentina,SBS,Independiente,Renta Fija,RF USD corp loc,USD,139641,2026-11-25
+2026-11-26,944,Adcap Renta Dolar,Adcap,Independiente,Renta Fija,RF USD GL Inc ARG,USD,67459.4,2026-11-25
+2026-11-26,938,Pionero Renta Dolares,Macro,Bancaria,Renta Fija,RF USD GL Ex ARG,USD,58670.1,2026-11-25
+2026-11-26,753,SBS Renta Dólar Latam,SBS,Independiente,Renta Fija,RF USD GL Inc ARG,USD,45152.1,2026-11-25
+2026-11-26,1544,SBS Renta Mixta V,SBS,Independiente,Renta Fija,RF USD Disc,USD,34684,2026-11-25
+2026-11-26,906,MEGAQM Renta Fija LATAM,MegaQM,Bancaria,Renta Fija,RF USD GL Ex ARG,USD,32341,2026-11-25
+2026-11-26,802,Fima Mix I,Galicia,Bancaria,Renta Mixta,RM y Otros ARS,ARS,24152.6,2026-11-25
+2026-11-26,1252,SBS Renta Mixta III,SBS,Independiente,Renta Fija,RF USD GL Inc ARG,USD,16399.5,2026-11-25
+2026-11-26,926,FCIC Inmobiliario Al Rio Ley 27260,Cohen,Independiente,,Sin clasificar,USD,16083.9,2026-11-20
+2026-11-26,1084,MEGAQM Latam Corporativo,MegaQM,Bancaria,Renta Fija,RF USD GL Ex ARG,USD,13751.4,2026-11-25
+2026-11-26,1268,Fima Mix II,Galicia,Bancaria,Renta Mixta,RM y Otros ARS,ARS,7871.7,2026-11-25
+2026-11-26,1065,Fima Renta Fija Internacional,Galicia,Bancaria,Renta Fija,RF USD GL Ex ARG,USD,3986.8,2026-11-25
+2026-11-26,1849,Pionero Internacional,Macro,Bancaria,Renta Fija,RF USD GL Ex ARG,USD,3435.43,2026-11-25
+2026-11-26,1064,Fima Acciones Latinoamerica,Galicia,Bancaria,Renta Variable,RV Global,USD,747.528,2026-11-25
+2026-11-26,740,Cohen Cobertura,Cohen,Independiente,,RF ARS Disc,ARS,0.113033,2026-11-20
+2026-11-25,926,FCIC Inmobiliario Al Rio Ley 27260,Cohen,Independiente,,Sin clasificar,USD,16083.9,2026-11-20
+2026-11-25,740,Cohen Cobertura,Cohen,Independiente,,RF ARS Disc,ARS,0.113033,2026-11-20
+2026-11-24,926,FCIC Inmobiliario Al Rio Ley 27260,Cohen,Independiente,,Sin clasificar,USD,16083.9,2026-11-20
+2026-11-24,740,Cohen Cobertura,Cohen,Independiente,,RF ARS Disc,ARS,0.113033,2026-11-20
+2026-11-20,1021,First Renta Mixta II,First Cap Mkts,Independiente,Renta Variable,RV ARG Rofex 20,ARS,1610.69,2026-11-19
+2026-11-13,1897,Mercadolibre Cerrado De Créditos,Balanz,Independiente,,Sin clasificar,ARS,478268,2026-11-12
+2026-11-11,865,SBS Dolar Plus Ley 27260,SBS,Independiente,Renta Fija,RF USD CP,USD,292761,2026-11-05
+2026-11-11,750,SBS Renta Dólar Argentina,SBS,Independiente,Renta Fija,RF USD corp loc,USD,136879,2026-11-05
+2026-11-11,944,Adcap Renta Dolar,Adcap,Independiente,Renta Fija,RF USD GL Inc ARG,USD,66171,2026-11-05
+2026-11-11,938,Pionero Renta Dolares,Macro,Bancaria,Renta Fija,RF USD GL Ex ARG,USD,55281.7,2026-11-05
+2026-11-11,753,SBS Renta Dólar Latam,SBS,Independiente,Renta Fija,RF USD GL Inc ARG,USD,43789.3,2026-11-05
+2026-11-11,1544,SBS Renta Mixta V,SBS,Independiente,Renta Fija,RF USD Disc,USD,33058.4,2026-11-05
+2026-11-11,906,MEGAQM Renta Fija LATAM,MegaQM,Bancaria,Renta Fija,RF USD GL Ex ARG,USD,30603.4,2026-11-05
+2026-11-11,802,Fima Mix I,Galicia,Bancaria,Renta Mixta,RM y Otros ARS,ARS,23982.9,2026-11-05
+2026-11-11,1252,SBS Renta Mixta III,SBS,Independiente,Renta Fija,RF USD GL Inc ARG,USD,15427.1,2026-11-05
+2026-11-11,1084,MEGAQM Latam Corporativo,MegaQM,Bancaria,Renta Fija,RF USD GL Ex ARG,USD,13158.2,2026-11-05
+2026-11-11,1268,Fima Mix II,Galicia,Bancaria,Renta Mixta,RM y Otros ARS,ARS,8312.4,2026-11-05
+2026-11-11,1065,Fima Renta Fija Internacional,Galicia,Bancaria,Renta Fija,RF USD GL Ex ARG,USD,3762.25,2026-11-05
+2026-11-11,1849,Pionero Internacional,Macro,Bancaria,Renta Fija,RF USD GL Ex ARG,USD,3242.29,2026-11-05
+2026-11-11,1973,ConoSur Financiamiento II,Cono Sur,Independiente,Renta Fija,RF MULT Disc,ARS,1419.02,2026-11-04
+2026-11-11,1064,Fima Acciones Latinoamerica,Galicia,Bancaria,Renta Variable,RV Global,USD,755.38,2026-11-05
+2026-11-05,1919,Toronto Trust Dinamico,Investis,Independiente,Renta Fija,RF MULT Disc,ARS,77570.2,2026-11-04
+2026-11-05,983,Fundcorp Performance Plus,CMF,Bancaria,Renta Fija,RF USD Disc,USD,4909.52,2026-11-04
+2026-11-05,1973,ConoSur Financiamiento II,Cono Sur,Independiente,Renta Fija,RF MULT Disc,ARS,1419.02,2026-11-04
+2026-11-02,1034,First Ahorro Pesos,First Cap Mkts,Independiente,Renta Fija,RF ARS Disc,ARS,4479.58,2026-10-30
+2026-11-02,1065,Fima Renta Fija Internacional,Galicia,Bancaria,Renta Fija,RF USD GL Ex ARG,USD,3735.78,2026-10-30
+2026-11-02,1064,Fima Acciones Latinoamerica,Galicia,Bancaria,Renta Variable,RV Global,USD,763.365,2026-10-30
+2026-11-02,1017,Potencia Pyme,Zofingen Inv.,Independiente,Destino Esp.,PYME,ARS,2.25742,2026-10-30
+2026-10-29,2024,Balanz FCIC Inmobiliario Simon Hotel,Balanz,Independiente,,Sin clasificar,ARS,49176.6,2026-10-22
+2026-10-28,2024,Balanz FCIC Inmobiliario Simon Hotel,Balanz,Independiente,,Sin clasificar,ARS,49176.6,2026-10-22
+2026-10-27,2024,Balanz FCIC Inmobiliario Simon Hotel,Balanz,Independiente,,Sin clasificar,ARS,49176.6,2026-10-22
+2026-10-26,2024,Balanz FCIC Inmobiliario Simon Hotel,Balanz,Independiente,,Sin clasificar,ARS,49176.6,2026-10-22
+2026-10-23,2024,Balanz FCIC Inmobiliario Simon Hotel,Balanz,Independiente,,Sin clasificar,ARS,49176.6,2026-10-22
+2026-10-23,1674,ConoSur Renta Fija Corporativa,Cono Sur,Independiente,Renta Fija,RF USD corp loc,USD,43432.9,2026-10-22
+2026-10-23,1672,ConoSur Ahorro,Cono Sur,Independiente,T+1,T+1,ARS,24224.5,2026-10-22
+2026-10-23,1671,ConoSur Liquidez,Cono Sur,Independiente,Money Market,MM ARS Clásico,ARS,13036.3,2026-10-22
+2026-10-23,1277,ConoSur Visus,Cono Sur,Independiente,Renta Mixta,RM y Otros ARS,ARS,8591.21,2026-10-22
+2026-10-23,70,ConoSur Ahorro Dólar,Cono Sur,Independiente,Renta Fija,RF USD CP,USD,7089.68,2026-10-22
+2026-10-23,1673,ConoSur Financiamiento,Cono Sur,Independiente,Renta Fija,RF MULT Disc,ARS,4076.78,2026-10-22
+2026-10-23,1973,ConoSur Financiamiento II,Cono Sur,Independiente,Renta Fija,RF MULT Disc,ARS,1398.99,2026-10-22
+2026-10-21,590,Schroder Desarrollo y Crecimiento PyMEs,Schroder,Independiente,Destino Esp.,PYME,ARS,197517,2026-10-20
+2026-10-21,1529,Schroder Crecimiento Dos,Schroder,Independiente,Renta Fija,RF MULT Disc,ARS,75974.2,2026-10-20
+2026-10-21,1694,Schroder Liquidez Dólares,Schroder,Independiente,Money Market,MM USD Clásico,USB,69074.2,2026-10-20
+2026-10-21,1530,Schroder Crecimiento Tres,Schroder,Independiente,Renta Fija,RF ARS Lecap,ARS,17915.8,2026-10-20
+2026-10-20,1365,GMC Money Market,GMC,Independiente,Money Market,MM ARS Clásico,ARS,32107.4,2026-10-19
+2026-10-06,186,Lombard Renta Fija,Patagonia,Bancaria,Renta Fija,RF USD Linked,ARS,32814.7,2026-10-05
+2026-10-05,1781,BAVSA Deuda Privada Argentina USD,BAVSA,Independiente,Renta Fija,RF USD Disc,USD,54642.2,2026-10-02
+2026-09-28,1970,BAVSA Fiel,BAVSA,Independiente,Renta Fija,RF ARS Disc,ARS,0.499957,2026-09-25
+2026-09-25,916,First Renta Dolares,First Cap Mkts,Independiente,Renta Fija,RF USD Disc,USD,9845.28,2026-09-24
+2026-09-21,1743,GMC Retorno Total IV,GMC,Independiente,Renta Mixta,RM y Otros ARS,ARS,4209.36,2026-09-18
+2026-09-21,1973,ConoSur Financiamiento II,Cono Sur,Independiente,Renta Fija,RF MULT Disc,ARS,1165.65,2026-09-18
+2026-09-14,1032,JA Roca Val. Negociables,Tutelar,Independiente,Renta Variable,RV ARG Otros,ARS,4895.93,2026-09-11
+2026-09-07,865,SBS Dolar Plus Ley 27260,SBS,Independiente,Renta Fija,RF USD CP,USD,278437,2026-09-04
+2026-09-07,831,Schroder Retorno Total,Schroder,Independiente,Renta Fija,RF USD corp loc,USD,171145,2026-09-04
+2026-09-07,750,SBS Renta Dólar Argentina,SBS,Independiente,Renta Fija,RF USD corp loc,USD,133316,2026-09-04
+2026-09-07,944,Adcap Renta Dolar,Adcap,Independiente,Renta Fija,RF USD GL Inc ARG,USD,63704.9,2026-09-04
+2026-09-07,753,SBS Renta Dólar Latam,SBS,Independiente,Renta Fija,RF USD GL Inc ARG,USD,38489.4,2026-09-04
+2026-09-07,906,MEGAQM Renta Fija LATAM,MegaQM,Bancaria,Renta Fija,RF USD GL Ex ARG,USD,34070.5,2026-09-04
+2026-09-07,1544,SBS Renta Mixta V,SBS,Independiente,Renta Fija,RF USD Disc,USD,31341,2026-09-04
+2026-09-07,802,Fima Mix I,Galicia,Bancaria,Renta Mixta,RM y Otros ARS,ARS,25035.5,2026-09-04
+2026-09-07,1252,SBS Renta Mixta III,SBS,Independiente,Renta Fija,RF USD GL Inc ARG,USD,14720.7,2026-09-04
+2026-09-07,849,Delta Renta Dolares,Delta,Independiente,Renta Fija,RF USD Disc,USD,14307.1,2026-09-04
+2026-09-07,1084,MEGAQM Latam Corporativo,MegaQM,Bancaria,Renta Fija,RF USD GL Ex ARG,USD,13600.7,2026-09-04
+2026-09-07,1268,Fima Mix II,Galicia,Bancaria,Renta Mixta,RM y Otros ARS,ARS,9077.08,2026-09-04
+2026-09-07,997,Delta Renta Dolares Plus,Delta,Independiente,Renta Fija,RF USD corp loc,USD,8486.79,2026-09-04
+2026-09-07,896,SBS Renta Patrimonio,SBS,Independiente,Renta Fija,RF USD corp loc,USD,5062.02,2026-09-04
+2026-09-07,1065,Fima Renta Fija Internacional,Galicia,Bancaria,Renta Fija,RF USD GL Ex ARG,USD,3593.34,2026-09-04
+2026-09-07,1025,Cohen Renta Fija Dolares,Delta,Independiente,Renta Fija,RF USD GL Ex ARG,USD,3319.32,2026-09-04
+2026-09-07,1064,Fima Acciones Latinoamerica,Galicia,Bancaria,Renta Variable,RV Global,USD,874.031,2026-09-04
+2026-09-03,1090,Delta Gestion X,Delta,Independiente,Renta Mixta,RM y Otros ARS,ARS,6805.22,2026-09-02
+2026-09-03,1228,Delta Gestion XI,Delta,Independiente,Renta Fija,RF MULT Corp,ARS,6357.53,2026-09-02
+2026-09-03,1089,Delta Gestion IX,Delta,Independiente,Renta Fija,RF USD Linked,ARS,5797.13,2026-09-02
+2026-09-03,1328,Delta Ahorro Dólares,Delta,Independiente,Renta Fija,RF USD CP,USB,5780.74,2026-09-02
+2026-09-03,998,Delta Multimercado II,Delta,Independiente,Renta Fija,RF ARS Disc,ARS,4265.16,2026-09-02
+2026-09-03,1025,Cohen Renta Fija Dolares,Delta,Independiente,Renta Fija,RF USD GL Ex ARG,USD,3321.25,2026-09-02
+2026-09-03,1646,CYC Dólares Liquidez,CYC,Independiente,Money Market,MM USD Clásico,USD,1793.93,2026-09-02
+2026-09-03,1232,Delta Sustentable ASG,Delta,Independiente,Destino Esp.,ASG,ARS,657.376,2026-09-02
+2026-09-03,1229,Delta Gestion XII,Delta,Independiente,Renta Mixta,RM y Otros ARS,ARS,0.001,2026-09-02
+2026-08-31,1890,GMC Retorno Total V,GMC,Independiente,Renta Fija,RF MULT Disc,ARS,44098.3,2026-08-28
+2026-08-31,1365,GMC Money Market,GMC,Independiente,Money Market,MM ARS Clásico,ARS,28169.7,2026-08-28
+2026-08-31,1742,GMC Retorno Total III,GMC,Independiente,Renta Mixta,RM y Otros ARS,ARS,14044.7,2026-08-28
+2026-08-31,1537,Apolo Dólares,GMC,Independiente,Renta Fija,RF USD Disc,USD,11349.4,2026-08-28
+2026-08-31,1379,GMC Retorno Total II,GMC,Independiente,Renta Fija,RF ARS Disc,ARS,9413.16,2026-08-28
+2026-08-31,989,GMC Retorno Total,GMC,Independiente,Renta Mixta,RM y Otros ARS,ARS,4989.13,2026-08-28
+2026-08-31,1743,GMC Retorno Total IV,GMC,Independiente,Renta Mixta,RM y Otros ARS,ARS,2172.42,2026-08-28
+2026-08-31,1891,GMC Retorno Total VI,GMC,Independiente,Renta Fija,RF ARS Disc,ARS,931.801,2026-08-28
+2026-08-21,1214,Julio A. Roca Abierto Pymes,Tutelar,Independiente,Destino Esp.,PYME,ARS,956.041,2026-08-14
+2026-08-20,1214,Julio A. Roca Abierto Pymes,Tutelar,Independiente,Destino Esp.,PYME,ARS,956.041,2026-08-14
+2026-08-19,1214,Julio A. Roca Abierto Pymes,Tutelar,Independiente,Destino Esp.,PYME,ARS,956.041,2026-08-14
+2026-08-18,1214,Julio A. Roca Abierto Pymes,Tutelar,Independiente,Destino Esp.,PYME,ARS,956.041,2026-08-14
+2026-08-10,1214,Julio A. Roca Abierto Pymes,Tutelar,Independiente,Destino Esp.,PYME,ARS,960.048,2026-08-07
+2026-08-05,1214,Julio A. Roca Abierto Pymes,Tutelar,Independiente,Destino Esp.,PYME,ARS,957.413,2026-08-04
+2026-07-31,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9663.69,2026-07-24
+2026-07-30,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9663.69,2026-07-24
+2026-07-29,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9663.69,2026-07-24
+2026-07-29,1379,GMC Retorno Total II,GMC,Independiente,Renta Fija,RF ARS Disc,ARS,9063.3,2026-07-28
+2026-07-29,1537,Apolo Dólares,GMC,Independiente,Renta Fija,RF USD Disc,USD,5603.09,2026-07-24
+2026-07-28,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9663.69,2026-07-24
+2026-07-28,1537,Apolo Dólares,GMC,Independiente,Renta Fija,RF USD Disc,USD,5603.09,2026-07-24
+2026-07-27,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9663.69,2026-07-24
+2026-07-27,1537,Apolo Dólares,GMC,Independiente,Renta Fija,RF USD Disc,USD,5603.09,2026-07-24
+2026-07-23,1890,GMC Retorno Total V,GMC,Independiente,Renta Fija,RF MULT Disc,ARS,44890.9,2026-07-22
+2026-07-22,1214,Julio A. Roca Abierto Pymes,Tutelar,Independiente,Destino Esp.,PYME,ARS,934.159,2026-07-15
+2026-07-21,1214,Julio A. Roca Abierto Pymes,Tutelar,Independiente,Destino Esp.,PYME,ARS,934.159,2026-07-15
+2026-07-20,1214,Julio A. Roca Abierto Pymes,Tutelar,Independiente,Destino Esp.,PYME,ARS,934.159,2026-07-15
+2026-07-17,1214,Julio A. Roca Abierto Pymes,Tutelar,Independiente,Destino Esp.,PYME,ARS,934.159,2026-07-15
+2026-07-16,1065,Fima Renta Fija Internacional,Galicia,Bancaria,Renta Fija,RF USD GL Ex ARG,USD,3551.62,2026-07-15
+2026-07-16,1214,Julio A. Roca Abierto Pymes,Tutelar,Independiente,Destino Esp.,PYME,ARS,934.159,2026-07-15
+2026-07-16,1064,Fima Acciones Latinoamerica,Galicia,Bancaria,Renta Variable,RV Global,USD,832.099,2026-07-15
+2026-07-15,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9663.69,2026-07-08
+2026-07-14,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9663.69,2026-07-08
+2026-07-13,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9663.69,2026-07-08
+2026-07-13,1581,Wise Capital Global Markets,Wise,Independiente,Renta Fija,RF USD GL Inc ARG,USD,7996.76,2026-07-08
+2026-07-13,1214,Julio A. Roca Abierto Pymes,Tutelar,Independiente,Destino Esp.,PYME,ARS,933.679,2026-07-08
+2026-07-08,1932,GMC Renta Fija Dolares,GMC,Independiente,Renta Fija,RF USD Disc,USD,5200.3,2026-07-06
+2026-07-07,1932,GMC Renta Fija Dolares,GMC,Independiente,Renta Fija,RF USD Disc,USD,5200.3,2026-07-06
+2026-07-03,865,SBS Dolar Plus Ley 27260,SBS,Independiente,Renta Fija,RF USD CP,USD,277597,2026-07-02
+2026-07-03,750,SBS Renta Dólar Argentina,SBS,Independiente,Renta Fija,RF USD corp loc,USD,118760,2026-07-02
+2026-07-03,753,SBS Renta Dólar Latam,SBS,Independiente,Renta Fija,RF USD GL Inc ARG,USD,35263.4,2026-07-02
+2026-07-03,1544,SBS Renta Mixta V,SBS,Independiente,Renta Fija,RF USD Disc,USD,25437.7,2026-07-02
+2026-07-03,802,Fima Mix I,Galicia,Bancaria,Renta Mixta,RM y Otros ARS,ARS,24696.4,2026-07-02
+2026-07-03,739,Lombard Pesos Plus,Patagonia,Bancaria,Renta Mixta,RM y Otros ARS,ARS,21602.1,2026-07-02
+2026-07-03,1252,SBS Renta Mixta III,SBS,Independiente,Renta Fija,RF USD GL Inc ARG,USD,14635.9,2026-07-02
+2026-07-03,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9663.69,2026-06-26
+2026-07-03,1268,Fima Mix II,Galicia,Bancaria,Renta Mixta,RM y Otros ARS,ARS,8747.63,2026-07-02
+2026-07-03,896,SBS Renta Patrimonio,SBS,Independiente,Renta Fija,RF USD corp loc,USD,5055.16,2026-07-02
+2026-07-03,1065,Fima Renta Fija Internacional,Galicia,Bancaria,Renta Fija,RF USD GL Ex ARG,USD,3580.33,2026-07-02
+2026-07-03,1064,Fima Acciones Latinoamerica,Galicia,Bancaria,Renta Variable,RV Global,USD,810.25,2026-07-02
+2026-07-02,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9663.69,2026-06-26
+2026-07-01,1187,First Renta Mixta VIII,First Cap Mkts,Independiente,Renta Fija,RF MULT Disc,ARS,24280,2026-06-30
+2026-07-01,1154,First Abierto Pymes II,First Cap Mkts,Independiente,Destino Esp.,PYME,ARS,12615.5,2026-06-30
+2026-07-01,1061,MAF Gestion Activa II,Mariva,Bancaria,T+1,T+1,ARS,11836.9,2026-06-30
+2026-07-01,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9663.69,2026-06-26
+2026-07-01,1186,First Renta Mixta VII,First Cap Mkts,Independiente,Renta Fija,RF MULT Disc,ARS,592.008,2026-06-30
+2026-06-30,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9663.69,2026-06-26
+2026-06-29,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9663.69,2026-06-26
+2026-06-29,1065,Fima Renta Fija Internacional,Galicia,Bancaria,Renta Fija,RF USD GL Ex ARG,USD,3505.82,2026-06-26
+2026-06-29,1064,Fima Acciones Latinoamerica,Galicia,Bancaria,Renta Variable,RV Global,USD,797.254,2026-06-26
+2026-06-26,1010,Compass Best Ideas,Investis,Independiente,Renta Fija,RF USD corp loc,USD,97275.4,2026-06-25
+2026-06-25,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9663.69,2026-06-19
+2026-06-24,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9663.69,2026-06-19
+2026-06-23,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9663.69,2026-06-19
+2026-06-22,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9663.69,2026-06-19
+2026-06-19,865,SBS Dolar Plus Ley 27260,SBS,Independiente,Renta Fija,RF USD CP,USD,265630,2026-06-18
+2026-06-19,1427,Fima Mix Dólares,Galicia,Bancaria,Renta Fija,RF USD Disc,USD,211184,2026-06-18
+2026-06-19,750,SBS Renta Dólar Argentina,SBS,Independiente,Renta Fija,RF USD corp loc,USD,113311,2026-06-18
+2026-06-19,944,Adcap Renta Dolar,Adcap,Independiente,Renta Fija,RF USD GL Inc ARG,USD,57903.7,2026-06-18
+2026-06-19,753,SBS Renta Dólar Latam,SBS,Independiente,Renta Fija,RF USD GL Inc ARG,USD,33207.8,2026-06-18
+2026-06-19,906,MEGAQM Renta Fija LATAM,MegaQM,Bancaria,Renta Fija,RF USD GL Ex ARG,USD,32925.2,2026-06-18
+2026-06-19,1544,SBS Renta Mixta V,SBS,Independiente,Renta Fija,RF USD Disc,USD,24367.4,2026-06-18
+2026-06-19,802,Fima Mix I,Galicia,Bancaria,Renta Mixta,RM y Otros ARS,ARS,22879.2,2026-06-18
+2026-06-19,849,Delta Renta Dolares,Delta,Independiente,Renta Fija,RF USD Disc,USD,15918.1,2026-06-18
+2026-06-19,1252,SBS Renta Mixta III,SBS,Independiente,Renta Fija,RF USD GL Inc ARG,USD,14005,2026-06-18
+2026-06-19,1084,MEGAQM Latam Corporativo,MegaQM,Bancaria,Renta Fija,RF USD GL Ex ARG,USD,10862.9,2026-06-18
+2026-06-19,1268,Fima Mix II,Galicia,Bancaria,Renta Mixta,RM y Otros ARS,ARS,8285.56,2026-06-18
+2026-06-19,997,Delta Renta Dolares Plus,Delta,Independiente,Renta Fija,RF USD corp loc,USD,7604.02,2026-06-18
+2026-06-19,896,SBS Renta Patrimonio,SBS,Independiente,Renta Fija,RF USD corp loc,USD,4855.87,2026-06-18
+2026-06-19,1065,Fima Renta Fija Internacional,Galicia,Bancaria,Renta Fija,RF USD GL Ex ARG,USD,3439.11,2026-06-18
+2026-06-19,1025,Cohen Renta Fija Dolares,Delta,Independiente,Renta Fija,RF USD GL Ex ARG,USD,3102.24,2026-06-18
+2026-06-19,1214,Julio A. Roca Abierto Pymes,Tutelar,Independiente,Destino Esp.,PYME,ARS,903.738,2026-06-18
+2026-06-19,1064,Fima Acciones Latinoamerica,Galicia,Bancaria,Renta Variable,RV Global,USD,777.831,2026-06-18
+2026-06-18,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9663.69,2026-06-12
+2026-06-17,1942,FCIC Inmobiliario Reit Ciclo Nova,IEB,Independiente,,Sin clasificar,ARS,66327.3,2026-06-10
+2026-06-17,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9663.69,2026-06-12
+2026-06-17,1100,Valiant Renta Fija Dolares,Valiant,Independiente,Renta Fija,RF USD GL Inc ARG,USD,2925.1,2026-06-16
+2026-06-17,1214,Julio A. Roca Abierto Pymes,Tutelar,Independiente,Destino Esp.,PYME,ARS,910.147,2026-06-16
+2026-06-16,1942,FCIC Inmobiliario Reit Ciclo Nova,IEB,Independiente,,Sin clasificar,ARS,66327.3,2026-06-10
+2026-06-16,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9663.69,2026-06-12
+2026-06-12,1942,FCIC Inmobiliario Reit Ciclo Nova,IEB,Independiente,,Sin clasificar,ARS,66327.3,2026-06-10
+2026-06-12,1214,Julio A. Roca Abierto Pymes,Tutelar,Independiente,Destino Esp.,PYME,ARS,901.063,2026-06-11
+2026-06-11,1942,FCIC Inmobiliario Reit Ciclo Nova,IEB,Independiente,,Sin clasificar,ARS,66327.3,2026-06-10
+2026-06-11,1154,First Abierto Pymes II,First Cap Mkts,Independiente,Destino Esp.,PYME,ARS,11906,2026-06-10
+2026-06-11,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9663.69,2026-06-05
+2026-06-11,1186,First Renta Mixta VII,First Cap Mkts,Independiente,Renta Fija,RF MULT Disc,ARS,302.555,2026-06-10
+2026-06-10,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9663.69,2026-06-05
+2026-06-09,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9663.69,2026-06-05
+2026-06-09,1214,Julio A. Roca Abierto Pymes,Tutelar,Independiente,Destino Esp.,PYME,ARS,899.116,2026-06-08
+2026-06-08,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9663.69,2026-06-05
+2026-06-04,1439,Chaco FCI Money Market,Chaco,Bancaria,Money Market,MM ARS Clásico,ARS,76274.6,2026-06-03
+2026-06-04,1639,Chaco FCI Renta Fija Dólares,Chaco,Bancaria,Renta Fija,RF USD corp loc,USD,23724.4,2026-06-03
+2026-06-04,1029,Zofingen Pesos 24,Zofingen Inv.,Independiente,T+1,T+1,ARS,20140.2,2026-06-03
+2026-06-04,697,Chaco Abierto Ahorro,Chaco,Bancaria,T+1,T+1,ARS,18853.2,2026-06-03
+2026-06-04,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9663.69,2026-05-29
+2026-06-04,758,Chaco FCI Abierto Pymes,Chaco,Bancaria,Destino Esp.,PYME,ARS,4562.84,2026-06-03
+2026-06-04,1065,Fima Renta Fija Internacional,Galicia,Bancaria,Renta Fija,RF USD GL Ex ARG,USD,3576.52,2026-06-03
+2026-06-04,759,Chaco FCI Abierto Infraestructura,Chaco,Bancaria,Destino Esp.,INFRA,ARS,2216.05,2026-06-03
+2026-06-04,696,Chaco Fondos Renta Fija I,Chaco,Bancaria,Renta Fija,RF MULT Disc,ARS,2062.1,2026-06-03
+2026-06-04,1064,Fima Acciones Latinoamerica,Galicia,Bancaria,Renta Variable,RV Global,USD,787.135,2026-06-03
+2026-06-04,52,Blacktoro Ahorro,BlackToro,Independiente,T+1,T+1,ARS,92.5157,2026-06-03
+2026-06-03,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9663.69,2026-05-29
+2026-06-02,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9663.69,2026-05-29
+2026-06-02,1214,Julio A. Roca Abierto Pymes,Tutelar,Independiente,Destino Esp.,PYME,ARS,895.023,2026-06-01
+2026-06-02,1033,JA Roca Ahorro Pesos,Tutelar,Independiente,Renta Mixta,RM y Otros ARS,ARS,157.631,2026-06-01
+2026-06-02,1275,Stonex Balanceado V,StoneX,Independiente,Renta Mixta,RM y Otros ARS,ARS,5.69327,2026-06-01
+2026-06-01,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9663.69,2026-05-29
+2026-05-29,1032,JA Roca Val. Negociables,Tutelar,Independiente,Renta Variable,RV ARG Otros,ARS,4651.17,2026-05-26
+2026-05-29,1214,Julio A. Roca Abierto Pymes,Tutelar,Independiente,Destino Esp.,PYME,ARS,893.248,2026-05-26
+2026-05-29,1033,JA Roca Ahorro Pesos,Tutelar,Independiente,Renta Mixta,RM y Otros ARS,ARS,156.417,2026-05-26
+2026-05-29,52,Blacktoro Ahorro,BlackToro,Independiente,T+1,T+1,ARS,91.4635,2026-05-28
+2026-05-28,590,Schroder Desarrollo y Crecimiento PyMEs,Schroder,Independiente,Destino Esp.,PYME,ARS,181299,2026-05-27
+2026-05-28,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9663.69,2026-05-22
+2026-05-28,1032,JA Roca Val. Negociables,Tutelar,Independiente,Renta Variable,RV ARG Otros,ARS,4651.17,2026-05-26
+2026-05-28,1214,Julio A. Roca Abierto Pymes,Tutelar,Independiente,Destino Esp.,PYME,ARS,893.248,2026-05-26
+2026-05-28,1033,JA Roca Ahorro Pesos,Tutelar,Independiente,Renta Mixta,RM y Otros ARS,ARS,156.417,2026-05-26
+2026-05-27,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9663.69,2026-05-22
+2026-05-27,1032,JA Roca Val. Negociables,Tutelar,Independiente,Renta Variable,RV ARG Otros,ARS,4651.17,2026-05-26
+2026-05-27,1214,Julio A. Roca Abierto Pymes,Tutelar,Independiente,Destino Esp.,PYME,ARS,893.248,2026-05-26
+2026-05-27,1033,JA Roca Ahorro Pesos,Tutelar,Independiente,Renta Mixta,RM y Otros ARS,ARS,156.417,2026-05-26
+2026-05-26,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9663.69,2026-05-22
+2026-05-22,1214,Julio A. Roca Abierto Pymes,Tutelar,Independiente,Destino Esp.,PYME,ARS,887.487,2026-05-21
+2026-05-21,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9663.69,2026-05-15
+2026-05-21,1065,Fima Renta Fija Internacional,Galicia,Bancaria,Renta Fija,RF USD GL Ex ARG,USD,3507.8,2026-05-20
+2026-05-21,1064,Fima Acciones Latinoamerica,Galicia,Bancaria,Renta Variable,RV Global,USD,808.663,2026-05-20
+2026-05-20,1019,First Crecimiento,First Cap Mkts,Independiente,Renta Fija,RF ARS Disc,ARS,25718.6,2026-05-19
+2026-05-20,1020,First Renta Mixta I,First Cap Mkts,Independiente,Renta Fija,RF USD Linked,ARS,19021.4,2026-05-19
+2026-05-20,894,First Abierto Pymes,First Cap Mkts,Independiente,Destino Esp.,PYME,ARS,17881.8,2026-05-19
+2026-05-20,1634,Parakeet MM Investments Fund,Parakeet,Independiente,Renta Mixta,RM y Otros USD,USD,16636.9,2026-05-19
+2026-05-20,1154,First Abierto Pymes II,First Cap Mkts,Independiente,Destino Esp.,PYME,ARS,11700.8,2026-05-19
+2026-05-20,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9663.69,2026-05-15
+2026-05-20,1149,First Renta Mixta IV,First Cap Mkts,Independiente,Renta Fija,RF MULT Disc,ARS,8872.1,2026-05-19
+2026-05-20,916,First Renta Dolares,First Cap Mkts,Independiente,Renta Fija,RF USD Disc,USD,7243.8,2026-05-19
+2026-05-20,1034,First Ahorro Pesos,First Cap Mkts,Independiente,Renta Fija,RF ARS Disc,ARS,3054.51,2026-05-18
+2026-05-20,1148,First Renta Mixta III,First Cap Mkts,Independiente,Renta Fija,RF MULT Disc,ARS,2110.71,2026-05-19
+2026-05-19,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9663.69,2026-05-15
+2026-05-19,1034,First Ahorro Pesos,First Cap Mkts,Independiente,Renta Fija,RF ARS Disc,ARS,3054.51,2026-05-18
+2026-05-18,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9663.69,2026-05-15
+2026-05-14,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9383.67,2026-05-08
+2026-05-13,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9383.67,2026-05-08
+2026-05-12,1380,Schroder Retorno Total Cuatro,Schroder,Independiente,Renta Fija,RF USD CP,USD,156567,2026-05-11
+2026-05-12,1342,Schroder Patrimonio Dos,Schroder,Independiente,Renta Fija,RF MULT Disc,ARS,110145,2026-05-11
+2026-05-12,1341,ACA Valores Retorno Total,Schroder,Independiente,Renta Fija,RF MULT Disc,ARS,79007.7,2026-05-11
+2026-05-12,1528,Schroder Crecimiento,Schroder,Independiente,Renta Fija,RF MULT Disc,ARS,54371.1,2026-05-11
+2026-05-12,1107,Schroder Renta Performance,Schroder,Independiente,Renta Fija,RF ARS CER,ARS,51367.8,2026-05-11
+2026-05-12,1530,Schroder Crecimiento Tres,Schroder,Independiente,Renta Fija,RF ARS Lecap,ARS,30172.9,2026-05-11
+2026-05-12,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9383.67,2026-05-08
+2026-05-12,1529,Schroder Crecimiento Dos,Schroder,Independiente,Renta Fija,RF MULT Disc,ARS,0.00309021,2026-05-11
+2026-05-11,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9383.67,2026-05-08
+2026-05-07,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9383.67,2026-05-04
+2026-05-06,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9383.67,2026-05-04
+2026-05-06,1123,Balanz Performance V,Balanz,Independiente,Renta Fija,RF USD Linked,ARS,0.335348,2026-04-29
+2026-05-05,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9383.67,2026-05-04
+2026-05-05,1123,Balanz Performance V,Balanz,Independiente,Renta Fija,RF USD Linked,ARS,0.335348,2026-04-29
+2026-05-04,1189,CYC Pesos Renta Fija,CYC,Independiente,Renta Fija,RF ARS Disc,ARS,18149.4,2026-04-30
+2026-05-04,1123,Balanz Performance V,Balanz,Independiente,Renta Fija,RF USD Linked,ARS,0.335348,2026-04-29
+2026-04-30,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9383.67,2026-04-24
+2026-04-30,1123,Balanz Performance V,Balanz,Independiente,Renta Fija,RF USD Linked,ARS,0.335348,2026-04-29
+2026-04-29,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9383.67,2026-04-24
+2026-04-28,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9383.67,2026-04-24
+2026-04-27,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9383.67,2026-04-24
+2026-04-24,1279,CyC Liquidez,CYC,Independiente,Money Market,MM ARS Clásico,ARS,12699.1,2026-04-23
+2026-04-23,1100,Valiant Renta Fija Dolares,Valiant,Independiente,Renta Fija,RF USD GL Inc ARG,USD,2580.91,2026-04-22
+2026-04-21,1189,CYC Pesos Renta Fija,CYC,Independiente,Renta Fija,RF ARS Disc,ARS,15284.7,2026-04-20
+2026-04-21,1065,Fima Renta Fija Internacional,Galicia,Bancaria,Renta Fija,RF USD GL Ex ARG,USD,3558.03,2026-04-20
+2026-04-21,1064,Fima Acciones Latinoamerica,Galicia,Bancaria,Renta Variable,RV Global,USD,866.96,2026-04-20
+2026-04-17,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9383.67,2026-04-10
+2026-04-16,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9383.67,2026-04-10
+2026-04-15,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9383.67,2026-04-10
+2026-04-14,1099,Valiant Abierto Pymes,Valiant,Independiente,Destino Esp.,PYME,ARS,14285.6,2026-04-13
+2026-04-14,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9383.67,2026-04-10
+2026-04-13,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9383.67,2026-04-10
+2026-04-09,1751,Argentaria BAVSA Renta Fija Dólares,BAVSA,Independiente,Renta Fija,RF USD Disc,USD,1876.36,2026-04-07
+2026-04-08,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9383.67,2026-04-01
+2026-04-08,1751,Argentaria BAVSA Renta Fija Dólares,BAVSA,Independiente,Renta Fija,RF USD Disc,USD,1876.36,2026-04-07
+2026-04-07,911,Allaria Argencons Pto. M. FCIC Ley 27260,Allaria,Independiente,,Sin clasificar,USD,120595,2026-03-31
+2026-04-07,1082,Allaria Residencial I FCIC,Allaria,Independiente,,Sin clasificar,ARS,84491.5,2026-03-31
+2026-04-07,1403,FCIC Inmobiliario Puerto Nizuc,IEB,Independiente,,Sin clasificar,ARS,61240.1,2026-03-31
+2026-04-07,880,Allaria Rdcial. Casasarg FCIC Ley 27260,Allaria,Independiente,,Sin clasificar,USD,45013.7,2026-03-31
+2026-04-07,1224,GSS Inmobiliario I FCIC,Grupo SS,Independiente,,Sin clasificar,ARS,17829.6,2026-03-31
+2026-04-07,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9383.67,2026-04-01
+2026-04-07,1161,Allaria Nomada Renta Corporativa FCIC,Allaria,Independiente,,Sin clasificar,ARS,5256.33,2026-03-31
+2026-04-07,1706,Allaria Lendar Creditos,Allaria,Independiente,,Sin clasificar,USD,4617.45,2026-03-31
+2026-04-07,924,Quinquela Predial FCIC Ley 27260,MegaQM,Bancaria,,Sin clasificar,USD,3209.3,2026-03-31
+2026-04-06,911,Allaria Argencons Pto. M. FCIC Ley 27260,Allaria,Independiente,,Sin clasificar,USD,120595,2026-03-31
+2026-04-06,1082,Allaria Residencial I FCIC,Allaria,Independiente,,Sin clasificar,ARS,84491.5,2026-03-31
+2026-04-06,1403,FCIC Inmobiliario Puerto Nizuc,IEB,Independiente,,Sin clasificar,ARS,61240.1,2026-03-31
+2026-04-06,880,Allaria Rdcial. Casasarg FCIC Ley 27260,Allaria,Independiente,,Sin clasificar,USD,45013.7,2026-03-31
+2026-04-06,1224,GSS Inmobiliario I FCIC,Grupo SS,Independiente,,Sin clasificar,ARS,17829.6,2026-03-31
+2026-04-06,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9383.67,2026-04-01
+2026-04-06,1161,Allaria Nomada Renta Corporativa FCIC,Allaria,Independiente,,Sin clasificar,ARS,5256.33,2026-03-31
+2026-04-06,1706,Allaria Lendar Creditos,Allaria,Independiente,,Sin clasificar,USD,4617.45,2026-03-31
+2026-04-06,924,Quinquela Predial FCIC Ley 27260,MegaQM,Bancaria,,Sin clasificar,USD,3209.3,2026-03-31
+2026-04-01,911,Allaria Argencons Pto. M. FCIC Ley 27260,Allaria,Independiente,,Sin clasificar,USD,120595,2026-03-31
+2026-04-01,1082,Allaria Residencial I FCIC,Allaria,Independiente,,Sin clasificar,ARS,84491.5,2026-03-31
+2026-04-01,1403,FCIC Inmobiliario Puerto Nizuc,IEB,Independiente,,Sin clasificar,ARS,61240.1,2026-03-31
+2026-04-01,880,Allaria Rdcial. Casasarg FCIC Ley 27260,Allaria,Independiente,,Sin clasificar,USD,45013.7,2026-03-31
+2026-04-01,1224,GSS Inmobiliario I FCIC,Grupo SS,Independiente,,Sin clasificar,ARS,17829.6,2026-03-31
+2026-04-01,1161,Allaria Nomada Renta Corporativa FCIC,Allaria,Independiente,,Sin clasificar,ARS,5256.33,2026-03-31
+2026-04-01,1706,Allaria Lendar Creditos,Allaria,Independiente,,Sin clasificar,USD,4617.45,2026-03-31
+2026-04-01,924,Quinquela Predial FCIC Ley 27260,MegaQM,Bancaria,,Sin clasificar,USD,3209.3,2026-03-31
+2026-03-31,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9383.67,2026-03-27
+2026-03-31,1605,Allaria Dólar Performance,Allaria,Independiente,Renta Fija,RF USD GL Inc ARG,USD,0.14609,2026-03-30
+2026-03-30,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9383.67,2026-03-27
+2026-03-26,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9383.67,2026-03-20
+2026-03-26,1875,Allaria Dólar Renta Internacional,Allaria,Independiente,Renta Fija,RF USD GL Ex ARG,USD,0.71555,2026-03-25
+2026-03-25,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9383.67,2026-03-20
+2026-03-25,1862,BAVSA Renta Balanceado VII,BAVSA,Independiente,Renta Mixta,RM y Otros ARS,ARS,1,2026-03-20
+2026-03-19,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9383.67,2026-03-13
+2026-03-18,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9383.67,2026-03-13
+2026-03-17,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9383.67,2026-03-13
+2026-03-16,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9383.67,2026-03-13
+2026-03-12,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,8989.34,2026-03-06
+2026-03-11,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,8989.34,2026-03-06
+2026-03-10,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,8989.34,2026-03-06
+2026-03-09,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,8989.34,2026-03-06
+2026-03-06,1751,Argentaria BAVSA Renta Fija Dólares,BAVSA,Independiente,Renta Fija,RF USD Disc,USD,1621.68,2026-02-27
+2026-03-05,1724,Valiant Money Market Dolares,Valiant,Independiente,Money Market,MM USD Clásico,USD,13132,2026-03-04
+2026-03-05,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,8989.34,2026-02-27
+2026-03-05,1751,Argentaria BAVSA Renta Fija Dólares,BAVSA,Independiente,Renta Fija,RF USD Disc,USD,1621.68,2026-02-27
+2026-03-04,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,8989.34,2026-02-27
+2026-03-04,1751,Argentaria BAVSA Renta Fija Dólares,BAVSA,Independiente,Renta Fija,RF USD Disc,USD,1621.68,2026-02-27
+2026-03-04,1594,Valiant Renta Fija Balanceado IV,Valiant,Independiente,Renta Fija,RF ARS Disc,ARS,669.809,2026-03-03
+2026-03-04,1462,Toronto Trust Ahorro Dólar,Investis,Independiente,Renta Fija,RF USD CP,USD,72.2525,2026-02-27
+2026-03-03,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,8989.34,2026-02-27
+2026-03-03,1751,Argentaria BAVSA Renta Fija Dólares,BAVSA,Independiente,Renta Fija,RF USD Disc,USD,1621.68,2026-02-27
+2026-03-03,1462,Toronto Trust Ahorro Dólar,Investis,Independiente,Renta Fija,RF USD CP,USD,72.2525,2026-02-27
+2026-03-02,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,8989.34,2026-02-27
+2026-03-02,1751,Argentaria BAVSA Renta Fija Dólares,BAVSA,Independiente,Renta Fija,RF USD Disc,USD,1621.68,2026-02-27
+2026-03-02,1462,Toronto Trust Ahorro Dólar,Investis,Independiente,Renta Fija,RF USD CP,USD,72.2525,2026-02-27
+2026-02-26,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,8989.34,2026-02-20
+2026-02-25,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,8989.34,2026-02-20
+2026-02-24,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,8989.34,2026-02-20
+2026-02-23,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,8989.34,2026-02-20
+2026-02-20,1628,Axis Estrategia Dólar 3,Axis,Independiente,Renta Fija,RF USD Disc,USD,268.436,2026-02-19
+2026-02-19,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,8989.34,2026-02-13
+2026-02-19,52,Blacktoro Ahorro,BlackToro,Independiente,T+1,T+1,ARS,456.325,2026-02-18
+2026-02-18,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,8989.34,2026-02-13
+2026-02-18,585,Toronto Trust Special Opportunities,Investis,Independiente,Renta Fija,RF MULT Disc,ARS,0.232762,2026-02-13
+2026-02-13,1751,Argentaria BAVSA Renta Fija Dólares,BAVSA,Independiente,Renta Fija,RF USD Disc,USD,1419.9,2026-02-09
+2026-02-12,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,8989.34,2026-02-06
+2026-02-12,1751,Argentaria BAVSA Renta Fija Dólares,BAVSA,Independiente,Renta Fija,RF USD Disc,USD,1419.9,2026-02-09
+2026-02-11,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,8989.34,2026-02-06
+2026-02-11,1032,JA Roca Val. Negociables,Tutelar,Independiente,Renta Variable,RV ARG Otros,ARS,5122.09,2026-02-10
+2026-02-11,1751,Argentaria BAVSA Renta Fija Dólares,BAVSA,Independiente,Renta Fija,RF USD Disc,USD,1419.9,2026-02-09
+2026-02-11,1214,Julio A. Roca Abierto Pymes,Tutelar,Independiente,Destino Esp.,PYME,ARS,856.358,2026-02-10
+2026-02-11,1033,JA Roca Ahorro Pesos,Tutelar,Independiente,Renta Mixta,RM y Otros ARS,ARS,143.145,2026-02-10
+2026-02-10,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,8989.34,2026-02-06
+2026-02-10,1751,Argentaria BAVSA Renta Fija Dólares,BAVSA,Independiente,Renta Fija,RF USD Disc,USD,1419.9,2026-02-09
+2026-02-09,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,8989.34,2026-02-06
+2026-02-05,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,8989.34,2026-01-30
+2026-02-04,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,8989.34,2026-01-30
+2026-02-03,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,8989.34,2026-01-30
+2026-02-02,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,8989.34,2026-01-30
+2026-02-02,1751,Argentaria BAVSA Renta Fija Dólares,BAVSA,Independiente,Renta Fija,RF USD Disc,USD,25.9917,2026-01-26
+2026-01-30,1751,Argentaria BAVSA Renta Fija Dólares,BAVSA,Independiente,Renta Fija,RF USD Disc,USD,25.9917,2026-01-26
+2026-01-29,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,8989.34,2026-01-23
+2026-01-29,1751,Argentaria BAVSA Renta Fija Dólares,BAVSA,Independiente,Renta Fija,RF USD Disc,USD,25.9917,2026-01-26
+2026-01-28,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,8989.34,2026-01-23
+2026-01-28,1751,Argentaria BAVSA Renta Fija Dólares,BAVSA,Independiente,Renta Fija,RF USD Disc,USD,25.9917,2026-01-26
+2026-01-27,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,8989.34,2026-01-23
+2026-01-27,1751,Argentaria BAVSA Renta Fija Dólares,BAVSA,Independiente,Renta Fija,RF USD Disc,USD,25.9917,2026-01-26
+2026-01-26,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,8989.34,2026-01-23
+2026-01-22,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,8989.34,2026-01-16
+2026-01-21,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,8989.34,2026-01-16
+2026-01-20,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,8989.34,2026-01-16
+2026-01-19,865,SBS Dolar Plus Ley 27260,SBS,Independiente,Renta Fija,RF USD CP,USD,264941,2026-01-16
+2026-01-19,750,SBS Renta Dólar Argentina,SBS,Independiente,Renta Fija,RF USD corp loc,USD,83334.5,2026-01-16
+2026-01-19,753,SBS Renta Dólar Latam,SBS,Independiente,Renta Fija,RF USD GL Inc ARG,USD,36894,2026-01-16
+2026-01-19,1544,SBS Renta Mixta V,SBS,Independiente,Renta Fija,RF USD Disc,USD,15263.5,2026-01-16
+2026-01-19,1252,SBS Renta Mixta III,SBS,Independiente,Renta Fija,RF USD GL Inc ARG,USD,13212.8,2026-01-16
+2026-01-19,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,8989.34,2026-01-16
+2026-01-19,896,SBS Renta Patrimonio,SBS,Independiente,Renta Fija,RF USD corp loc,USD,4679.59,2026-01-16
+2026-01-15,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,8989.34,2026-01-09
+2026-01-14,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,8989.34,2026-01-09
+2026-01-13,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,8989.34,2026-01-09
+2026-01-12,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,8989.34,2026-01-09
+2026-01-08,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,8989.34,2026-01-02
+2026-01-07,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,8989.34,2026-01-02
+2026-01-07,1122,Balanz Performance IV,Balanz,Independiente,Renta Fija,RF MULT Disc,ARS,322.18,2026-01-02
+2026-01-06,1224,GSS Inmobiliario I FCIC,Grupo SS,Independiente,,Sin clasificar,ARS,16994.3,2025-12-30
+2026-01-06,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,8989.34,2026-01-02
+2026-01-06,1122,Balanz Performance IV,Balanz,Independiente,Renta Fija,RF MULT Disc,ARS,322.18,2026-01-02
+2026-01-05,1224,GSS Inmobiliario I FCIC,Grupo SS,Independiente,,Sin clasificar,ARS,16994.3,2025-12-30
+2026-01-05,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,8989.34,2026-01-02
+2026-01-05,1122,Balanz Performance IV,Balanz,Independiente,Renta Fija,RF MULT Disc,ARS,322.18,2026-01-02
+2026-01-02,1224,GSS Inmobiliario I FCIC,Grupo SS,Independiente,,Sin clasificar,ARS,16994.3,2025-12-30
+2026-01-02,1154,First Abierto Pymes II,First Cap Mkts,Independiente,Destino Esp.,PYME,ARS,11161,2025-12-30
+2025-12-26,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,8989.34,2025-12-19
+2025-12-23,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,8989.34,2025-12-19
+2025-12-22,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,8989.34,2025-12-19
+2025-12-18,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,8989.34,2025-12-12
+2025-12-17,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,8989.34,2025-12-12
+2025-12-16,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,8989.34,2025-12-12
+2025-12-15,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,8989.34,2025-12-12
+2025-12-11,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,8989.34,2025-12-05
+2025-12-10,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,8989.34,2025-12-05
+2025-12-09,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,8989.34,2025-12-05
+2025-12-05,1144,ADBlick Ganaderia FCIC,Supervielle,Bancaria,,Sin clasificar,ARS,2205.15,2025-11-28
+2025-12-04,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,8989.34,2025-11-28
+2025-12-04,1144,ADBlick Ganaderia FCIC,Supervielle,Bancaria,,Sin clasificar,ARS,2205.15,2025-11-28
+2025-12-03,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,8989.34,2025-11-28
+2025-12-03,1144,ADBlick Ganaderia FCIC,Supervielle,Bancaria,,Sin clasificar,ARS,2205.15,2025-11-28
+2025-12-02,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,8989.34,2025-11-28
+2025-12-02,1032,JA Roca Val. Negociables,Tutelar,Independiente,Renta Variable,RV ARG Otros,ARS,5224.2,2025-12-01
+2025-12-02,1144,ADBlick Ganaderia FCIC,Supervielle,Bancaria,,Sin clasificar,ARS,2205.15,2025-11-28
+2025-12-01,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,8989.34,2025-11-28
+2025-12-01,1144,ADBlick Ganaderia FCIC,Supervielle,Bancaria,,Sin clasificar,ARS,2205.15,2025-11-28
+2025-11-27,750,SBS Renta Dólar Argentina,SBS,Independiente,Renta Fija,RF USD corp loc,USD,80573.7,2025-11-26
+2025-11-27,944,Adcap Renta Dolar,Adcap,Independiente,Renta Fija,RF USD GL Inc ARG,USD,39607.7,2025-11-26
+2025-11-27,753,SBS Renta Dólar Latam,SBS,Independiente,Renta Fija,RF USD GL Inc ARG,USD,37376.7,2025-11-26
+2025-11-27,1544,SBS Renta Mixta V,SBS,Independiente,Renta Fija,RF USD Disc,USD,15202.8,2025-11-26
+2025-11-27,1252,SBS Renta Mixta III,SBS,Independiente,Renta Fija,RF USD GL Inc ARG,USD,13284.5,2025-11-26
+2025-11-27,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,8989.34,2025-11-20
+2025-11-27,896,SBS Renta Patrimonio,SBS,Independiente,Renta Fija,RF USD corp loc,USD,4673.91,2025-11-26
+2025-11-26,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,8989.34,2025-11-20
+2025-11-25,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,8989.34,2025-11-20
+2025-11-20,926,FCIC Inmobiliario Al Rio Ley 27260,Cohen,Independiente,,Sin clasificar,USD,13330.3,2025-11-14
+2025-11-20,740,Cohen Cobertura,Cohen,Independiente,,RF ARS Disc,ARS,0.113033,2025-11-14
+2025-11-19,926,FCIC Inmobiliario Al Rio Ley 27260,Cohen,Independiente,,Sin clasificar,USD,13330.3,2025-11-14
+2025-11-19,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,8989.34,2025-11-14
+2025-11-19,740,Cohen Cobertura,Cohen,Independiente,,RF ARS Disc,ARS,0.113033,2025-11-14
+2025-11-18,926,FCIC Inmobiliario Al Rio Ley 27260,Cohen,Independiente,,Sin clasificar,USD,13330.3,2025-11-14
+2025-11-18,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,8989.34,2025-11-14
+2025-11-18,740,Cohen Cobertura,Cohen,Independiente,,RF ARS Disc,ARS,0.113033,2025-11-14
+2025-11-17,926,FCIC Inmobiliario Al Rio Ley 27260,Cohen,Independiente,,Sin clasificar,USD,13330.3,2025-11-14
+2025-11-17,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,8989.34,2025-11-14
+2025-11-17,740,Cohen Cobertura,Cohen,Independiente,,RF ARS Disc,ARS,0.113033,2025-11-14
+2025-11-14,1007,CYC Renta Mixta,CYC,Independiente,Renta Variable,RV ARG Otros,ARS,20030.3,2025-11-13
+2025-11-14,1189,CYC Pesos Renta Fija,CYC,Independiente,Renta Fija,RF ARS Disc,ARS,10777.1,2025-11-13
+2025-11-14,1006,CYC Renta Fija Dolares,CYC,Independiente,Renta Fija,RF MULT Disc,ARS,430.472,2025-11-13
+2025-11-13,1197,Consultatio Multimercado III,Consultatio,Independiente,Renta Fija,RF USD corp loc,USB,52855.7,2025-11-12
+2025-11-13,468,Optimum Global Investment Grade,SAM Arg,Bancaria,Renta Mixta,RM y Otros ARS,ARS,47442.2,2025-11-12
+2025-11-13,1199,Consultatio Multimercado V,Consultatio,Independiente,Renta Fija,RF USD Disc,USB,20228.6,2025-11-12
+2025-11-13,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,8989.34,2025-11-07
+2025-11-12,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,8989.34,2025-11-07
+2025-11-11,944,Adcap Renta Dolar,Adcap,Independiente,Renta Fija,RF USD GL Inc ARG,USD,38316.3,2025-11-10
+2025-11-11,906,MEGAQM Renta Fija LATAM,MegaQM,Bancaria,Renta Fija,RF USD GL Ex ARG,USD,30874.2,2025-11-10
+2025-11-11,1084,MEGAQM Latam Corporativo,MegaQM,Bancaria,Renta Fija,RF USD GL Ex ARG,USD,10885.9,2025-11-10
+2025-11-11,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,8989.34,2025-11-07
+2025-11-10,1657,IOL Portafolio Potenciado,Adcap,Independiente,Renta Mixta,RM y Otros ARS,ARS,12218,2025-11-07
+2025-11-10,1208,Adcap Balanceado XI,Adcap,Independiente,Renta Fija,RF ARS Disc,ARS,12155.2,2025-11-07
+2025-11-10,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,8989.34,2025-11-07
+2025-11-05,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,8989.34,2025-11-04
+2025-11-03,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,8989.34,2025-10-28
+2025-10-31,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,8989.34,2025-10-28
+2025-10-30,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,8989.34,2025-10-28
+2025-10-29,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,8989.34,2025-10-28
+2025-10-27,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9350.16,2025-10-20
+2025-10-24,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9350.16,2025-10-20
+2025-10-23,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9350.16,2025-10-20
+2025-10-22,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9350.16,2025-10-20
+2025-10-21,1007,CYC Renta Mixta,CYC,Independiente,Renta Variable,RV ARG Otros,ARS,14590.6,2025-10-20
+2025-10-21,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9350.16,2025-10-20
+2025-10-17,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9350.16,2025-10-14
+2025-10-16,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9350.16,2025-10-14
+2025-10-15,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9350.16,2025-10-14
+2025-10-14,1023,Zofingen Dollar Linked,Zofingen Inv.,Independiente,Renta Fija,RF MULT Disc,ARS,1923.84,2025-10-13
+2025-10-13,944,Adcap Renta Dolar,Adcap,Independiente,Renta Fija,RF USD GL Inc ARG,USD,38144.5,2025-10-09
+2025-10-13,906,MEGAQM Renta Fija LATAM,MegaQM,Bancaria,Renta Fija,RF USD GL Ex ARG,USD,29899.5,2025-10-09
+2025-10-13,849,Delta Renta Dolares,Delta,Independiente,Renta Fija,RF USD Disc,USD,14244.3,2025-10-09
+2025-10-13,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9350.16,2025-10-06
+2025-10-13,1084,MEGAQM Latam Corporativo,MegaQM,Bancaria,Renta Fija,RF USD GL Ex ARG,USD,8863.83,2025-10-09
+2025-10-13,997,Delta Renta Dolares Plus,Delta,Independiente,Renta Fija,RF USD corp loc,USD,2767.31,2025-10-09
+2025-10-13,1025,Cohen Renta Fija Dolares,Delta,Independiente,Renta Fija,RF USD GL Ex ARG,USD,2307.83,2025-10-09
+2025-10-09,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9350.16,2025-10-06
+2025-10-08,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9350.16,2025-10-06
+2025-10-07,1190,Pellegrini I FCIC,Pellegrini,Bancaria,,Sin clasificar,ARS,21198.2,2025-09-30
+2025-10-07,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9350.16,2025-10-06
+2025-10-06,1190,Pellegrini I FCIC,Pellegrini,Bancaria,,Sin clasificar,ARS,21198.2,2025-09-30
+2025-10-06,1722,Alpha Renta Fija Corporativa Dólar,ICBC,Bancaria,Renta Fija,RF USD corp loc,USB,2566.6,2025-10-03
+2025-10-03,1190,Pellegrini I FCIC,Pellegrini,Bancaria,,Sin clasificar,ARS,21198.2,2025-09-30
+2025-10-03,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9350.16,2025-09-26
+2025-10-02,1190,Pellegrini I FCIC,Pellegrini,Bancaria,,Sin clasificar,ARS,21198.2,2025-09-30
+2025-10-02,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9350.16,2025-09-26
+2025-10-01,1190,Pellegrini I FCIC,Pellegrini,Bancaria,,Sin clasificar,ARS,21198.2,2025-09-30
+2025-10-01,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9350.16,2025-09-26
+2025-09-30,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9350.16,2025-09-26
+2025-09-29,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9350.16,2025-09-26
+2025-09-26,590,Schroder Desarrollo y Crecimiento PyMEs,Schroder,Independiente,Destino Esp.,PYME,ARS,148152,2025-09-25
+2025-09-25,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9350.16,2025-09-22
+2025-09-24,1339,Adcap Balanceado X,Adcap,Independiente,Renta Fija,RF ARS Disc,ARS,11635.4,2025-09-23
+2025-09-24,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9350.16,2025-09-22
+2025-09-24,1697,BAVSA Estrategia Dolar,BAVSA,Independiente,Renta Mixta,RM y Otros ARS,ARS,4680.36,2025-09-23
+2025-09-23,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9350.16,2025-09-22
+2025-09-19,1065,Fima Renta Fija Internacional,Galicia,Bancaria,Renta Fija,RF USD GL Ex ARG,USD,4366.5,2025-09-17
+2025-09-18,1065,Fima Renta Fija Internacional,Galicia,Bancaria,Renta Fija,RF USD GL Ex ARG,USD,4366.5,2025-09-17
+2025-09-18,1064,Fima Acciones Latinoamerica,Galicia,Bancaria,Renta Variable,RV Global,USD,708.746,2025-09-17
+2025-09-16,1489,Tandem Dólares Retorno Total,Tandem Capital,Independiente,Renta Fija,RF USD Disc,USD,2909.38,2025-09-15
+2025-09-15,1463,Toronto Trust Renta Dolar,Investis,Independiente,Renta Fija,RF USD corp loc,USD,11995.4,2025-09-12
+2025-09-12,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9350.16,2025-09-05
+2025-09-11,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9350.16,2025-09-05
+2025-09-10,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9350.16,2025-09-05
+2025-09-09,1439,Chaco FCI Money Market,Chaco,Bancaria,Money Market,MM ARS Clásico,ARS,42135.7,2025-09-05
+2025-09-09,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9350.16,2025-09-05
+2025-09-09,697,Chaco Abierto Ahorro,Chaco,Bancaria,T+1,T+1,ARS,8572.2,2025-09-05
+2025-09-09,1639,Chaco FCI Renta Fija Dólares,Chaco,Bancaria,Renta Fija,RF USD corp loc,USD,5923.41,2025-09-05
+2025-09-09,758,Chaco FCI Abierto Pymes,Chaco,Bancaria,Destino Esp.,PYME,ARS,3381.74,2025-09-05
+2025-09-09,759,Chaco FCI Abierto Infraestructura,Chaco,Bancaria,Destino Esp.,INFRA,ARS,1722.65,2025-09-05
+2025-09-09,696,Chaco Fondos Renta Fija I,Chaco,Bancaria,Renta Fija,RF MULT Disc,ARS,595.157,2025-09-05
+2025-09-08,1439,Chaco FCI Money Market,Chaco,Bancaria,Money Market,MM ARS Clásico,ARS,42135.7,2025-09-05
+2025-09-08,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9350.16,2025-09-05
+2025-09-08,697,Chaco Abierto Ahorro,Chaco,Bancaria,T+1,T+1,ARS,8572.2,2025-09-05
+2025-09-08,1597,IAM Dinámico FCI Abierto Pymes,BIND,Bancaria,Destino Esp.,PYME,ARS,7648.2,2025-09-05
+2025-09-08,1639,Chaco FCI Renta Fija Dólares,Chaco,Bancaria,Renta Fija,RF USD corp loc,USD,5923.41,2025-09-05
+2025-09-08,758,Chaco FCI Abierto Pymes,Chaco,Bancaria,Destino Esp.,PYME,ARS,3381.74,2025-09-05
+2025-09-08,759,Chaco FCI Abierto Infraestructura,Chaco,Bancaria,Destino Esp.,INFRA,ARS,1722.65,2025-09-05
+2025-09-08,696,Chaco Fondos Renta Fija I,Chaco,Bancaria,Renta Fija,RF MULT Disc,ARS,595.157,2025-09-05
+2025-09-05,1144,ADBlick Ganaderia FCIC,Supervielle,Bancaria,,Sin clasificar,ARS,1754.57,2025-08-29
+2025-09-04,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9350.16,2025-08-29
+2025-09-04,1144,ADBlick Ganaderia FCIC,Supervielle,Bancaria,,Sin clasificar,ARS,1754.57,2025-08-29
+2025-09-04,1736,Ciclo Nova Estratégico II,Ciclo Nova,Independiente,Renta Mixta,RM y Otros ARS,USD,0.136285,2025-08-29
+2025-09-03,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9350.16,2025-08-29
+2025-09-03,1144,ADBlick Ganaderia FCIC,Supervielle,Bancaria,,Sin clasificar,ARS,1754.57,2025-08-29
+2025-09-03,1736,Ciclo Nova Estratégico II,Ciclo Nova,Independiente,Renta Mixta,RM y Otros ARS,USD,0.136285,2025-08-29
+2025-09-02,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9350.16,2025-08-29
+2025-09-02,1144,ADBlick Ganaderia FCIC,Supervielle,Bancaria,,Sin clasificar,ARS,1754.57,2025-08-29
+2025-09-02,1736,Ciclo Nova Estratégico II,Ciclo Nova,Independiente,Renta Mixta,RM y Otros ARS,USD,0.136285,2025-08-29
+2025-09-01,1427,Fima Mix Dólares,Galicia,Bancaria,Renta Fija,RF USD Disc,USD,136470,2025-08-29
+2025-09-01,750,SBS Renta Dólar Argentina,SBS,Independiente,Renta Fija,RF USD corp loc,USD,75164,2025-08-29
+2025-09-01,944,Adcap Renta Dolar,Adcap,Independiente,Renta Fija,RF USD GL Inc ARG,USD,34178.8,2025-08-29
+2025-09-01,753,SBS Renta Dólar Latam,SBS,Independiente,Renta Fija,RF USD GL Inc ARG,USD,30818.6,2025-08-29
+2025-09-01,906,MEGAQM Renta Fija LATAM,MegaQM,Bancaria,Renta Fija,RF USD GL Ex ARG,USD,28651.5,2025-08-29
+2025-09-01,1544,SBS Renta Mixta V,SBS,Independiente,Renta Fija,RF USD Disc,USD,13529.2,2025-08-29
+2025-09-01,1252,SBS Renta Mixta III,SBS,Independiente,Renta Fija,RF USD GL Inc ARG,USD,11830.2,2025-08-29
+2025-09-01,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9350.16,2025-08-29
+2025-09-01,1084,MEGAQM Latam Corporativo,MegaQM,Bancaria,Renta Fija,RF USD GL Ex ARG,USD,7967.86,2025-08-29
+2025-09-01,903,Argenfunds Renta Capital,Argenfunds,Independiente,Renta Fija,RF USD GL Inc ARG,USD,6537.6,2025-08-29
+2025-09-01,896,SBS Renta Patrimonio,SBS,Independiente,Renta Fija,RF USD corp loc,USD,4180.57,2025-08-29
+2025-09-01,1065,Fima Renta Fija Internacional,Galicia,Bancaria,Renta Fija,RF USD GL Ex ARG,USD,3962.97,2025-08-29
+2025-09-01,1144,ADBlick Ganaderia FCIC,Supervielle,Bancaria,,Sin clasificar,ARS,1754.57,2025-08-29
+2025-09-01,1736,Ciclo Nova Estratégico II,Ciclo Nova,Independiente,Renta Mixta,RM y Otros ARS,USD,0.136285,2025-08-29
+2025-08-28,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9350.16,2025-08-22
+2025-08-27,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9350.16,2025-08-22
+2025-08-27,1247,Adcap Balanceado V,Adcap,Independiente,Renta Fija,RF ARS Disc,ARS,2.14751,2025-08-26
+2025-08-27,1336,Adcap Patrimonio IV,Adcap,Independiente,Renta Mixta,RM y Otros ARS,ARS,0.00127563,2025-08-26
+2025-08-26,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9350.16,2025-08-22
+2025-08-25,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9350.16,2025-08-22
+2025-08-21,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,10567.8,2025-08-18
+2025-08-21,1557,Adcap Gestión Estratégica II,Adcap,Independiente,Renta Fija,RF MULT Disc,ARS,1160.18,2025-08-20
+2025-08-20,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,10567.8,2025-08-18
+2025-08-19,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,10567.8,2025-08-18
+2025-08-19,1712,Parakeet Dinámico II,Parakeet,Independiente,Renta Mixta,RM y Otros ARS,ARS,976.096,2025-08-14
+2025-08-18,1712,Parakeet Dinámico II,Parakeet,Independiente,Renta Mixta,RM y Otros ARS,ARS,976.096,2025-08-14
+2025-08-14,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,10567.8,2025-08-08
+2025-08-13,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,10567.8,2025-08-08
+2025-08-13,1247,Adcap Balanceado V,Adcap,Independiente,Renta Fija,RF ARS Disc,ARS,3992.23,2025-08-12
+2025-08-12,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,10567.8,2025-08-08
+2025-08-12,1154,First Abierto Pymes II,First Cap Mkts,Independiente,Destino Esp.,PYME,ARS,8416.48,2025-08-11
+2025-08-11,665,Pionero Pesos Plus,Macro,Bancaria,Money Market,MM ARS Clásico,ARS,1.91114e+06,2025-08-08
+2025-08-11,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,10567.8,2025-08-08
+2025-08-08,590,Schroder Desarrollo y Crecimiento PyMEs,Schroder,Independiente,Destino Esp.,PYME,ARS,146977,2025-08-07
+2025-08-07,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,10567.8,2025-08-01
+2025-08-06,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,10567.8,2025-08-01
+2025-08-06,1154,First Abierto Pymes II,First Cap Mkts,Independiente,Destino Esp.,PYME,ARS,8377.88,2025-08-05
+2025-08-05,665,Pionero Pesos Plus,Macro,Bancaria,Money Market,MM ARS Clásico,ARS,1.90971e+06,2025-08-04
+2025-08-05,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,10567.8,2025-08-01
+2025-08-04,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,10567.8,2025-08-01
+2025-08-01,1650,MP Ahorro,Mercado Pago,Independiente,T+1,T+1,ARS,107.396,2025-07-31
+2025-07-31,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,10567.8,2025-07-25
+2025-07-31,1041,Ciclo Nova Ahorro Plus,Ciclo Nova,Independiente,T+1,T+1,ARS,7550.72,2025-07-30
+2025-07-30,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,10567.8,2025-07-25
+2025-07-29,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,10567.8,2025-07-25
+2025-07-29,1059,Alamerica Renta Fija Dolar Latam,Allaria,Independiente,Renta Fija,RF USD GL Ex ARG,USD,8995.12,2025-07-28
+2025-07-28,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,10567.8,2025-07-25
+2025-07-28,1336,Adcap Patrimonio IV,Adcap,Independiente,Renta Mixta,RM y Otros ARS,ARS,0.00813004,2025-07-25
+2025-07-25,1154,First Abierto Pymes II,First Cap Mkts,Independiente,Destino Esp.,PYME,ARS,8306.48,2025-07-24
+2025-07-24,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,10567.8,2025-07-18
+2025-07-24,693,Adcap Cima Renta Fija Arg Plus,Adcap,Independiente,Renta Fija,RF MULT Disc,ARS,0.598004,2025-07-23
+2025-07-23,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,10567.8,2025-07-18
+2025-07-22,841,HF Desarrollo Abierto Pymes,Galicia,Bancaria,Destino Esp.,PYME,ARS,33704,2025-07-21
+2025-07-22,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,10567.8,2025-07-18
+2025-07-21,665,Pionero Pesos Plus,Macro,Bancaria,Money Market,MM ARS Clásico,ARS,1.93589e+06,2025-07-18
+2025-07-21,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,10567.8,2025-07-18
+2025-07-17,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,10567.8,2025-07-11
+2025-07-16,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,10567.8,2025-07-11
+2025-07-16,1065,Fima Renta Fija Internacional,Galicia,Bancaria,Renta Fija,RF USD GL Ex ARG,USD,4189.44,2025-07-15
+2025-07-16,52,Blacktoro Ahorro,BlackToro,Independiente,T+1,T+1,ARS,732.056,2025-07-14
+2025-07-15,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,10567.8,2025-07-11
+2025-07-15,52,Blacktoro Ahorro,BlackToro,Independiente,T+1,T+1,ARS,732.056,2025-07-14
+2025-07-14,467,Pionero Pesos,Macro,Bancaria,Money Market,MM ARS Clásico,ARS,486104,2025-07-11
+2025-07-14,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,10567.8,2025-07-11
+2025-07-11,1032,JA Roca Val. Negociables,Tutelar,Independiente,Renta Variable,RV ARG Otros,ARS,3517.28,2025-07-10
+2025-07-11,1214,Julio A. Roca Abierto Pymes,Tutelar,Independiente,Destino Esp.,PYME,ARS,468.301,2025-07-10
+2025-07-10,926,FCIC Inmobiliario Al Rio Ley 27260,Cohen,Independiente,,Sin clasificar,USD,11416.3,2025-07-08
+2025-07-10,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,10567.8,2025-07-04
+2025-07-10,52,Blacktoro Ahorro,BlackToro,Independiente,T+1,T+1,ARS,728.52,2025-07-08
+2025-07-10,740,Cohen Cobertura,Cohen,Independiente,,RF ARS Disc,ARS,0.113033,2025-07-08
+2025-07-08,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,10567.8,2025-07-04
+2025-07-07,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,10567.8,2025-07-04
+2025-07-07,1650,MP Ahorro,Mercado Pago,Independiente,T+1,T+1,ARS,181.899,2025-07-04
+2025-07-04,750,SBS Renta Dólar Argentina,SBS,Independiente,Renta Fija,RF USD corp loc,USD,61533.7,2025-07-03
+2025-07-04,753,SBS Renta Dólar Latam,SBS,Independiente,Renta Fija,RF USD GL Inc ARG,USD,27552.9,2025-07-03
+2025-07-04,944,Adcap Renta Dolar,Adcap,Independiente,Renta Fija,RF USD GL Inc ARG,USD,26855.9,2025-07-03
+2025-07-04,849,Delta Renta Dolares,Delta,Independiente,Renta Fija,RF USD Disc,USD,19223.6,2025-07-03
+2025-07-04,1252,SBS Renta Mixta III,SBS,Independiente,Renta Fija,RF USD GL Inc ARG,USD,10688.6,2025-07-03
+2025-07-04,896,SBS Renta Patrimonio,SBS,Independiente,Renta Fija,RF USD corp loc,USD,8682.88,2025-07-03
+2025-07-04,1065,Fima Renta Fija Internacional,Galicia,Bancaria,Renta Fija,RF USD GL Ex ARG,USD,4041.26,2025-07-03
+2025-07-04,997,Delta Renta Dolares Plus,Delta,Independiente,Renta Fija,RF USD corp loc,USD,2591.23,2025-07-03
+2025-07-04,1025,Cohen Renta Fija Dolares,Delta,Independiente,Renta Fija,RF USD GL Ex ARG,USD,2222.42,2025-07-03
+2025-07-03,1092,Numancia Pesos,Zofingen Inv.,Independiente,Renta Fija,RF MULT Disc,ARS,53546.4,2025-07-02
+2025-07-03,1029,Zofingen Pesos 24,Zofingen Inv.,Independiente,T+1,T+1,ARS,19356.2,2025-07-02
+2025-07-03,1223,Abierto Momentum Pymes,Zofingen Inv.,Independiente,Destino Esp.,PYME,ARS,15133.7,2025-07-02
+2025-07-03,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,10567.8,2025-06-27
+2025-07-03,1385,Zofingen Infraestructura,Zofingen Inv.,Independiente,Destino Esp.,INFRA,ARS,8021.11,2025-07-02
+2025-07-03,1200,Abierto Pymes Veta,Zofingen Inv.,Independiente,Destino Esp.,PYME,ARS,7327.31,2025-07-02
+2025-07-03,1024,Zofingen Renta Fija Dólar,Zofingen Inv.,Independiente,Renta Fija,RF USD CP,USD,5525.58,2025-07-02
+2025-07-03,1307,Zofingen Faro Fund,Zofingen Inv.,Independiente,Renta Variable,RV ARG Otros,ARS,342.553,2025-07-02
+2025-07-03,1017,Potencia Pyme,Zofingen Inv.,Independiente,Destino Esp.,PYME,ARS,12.9946,2025-07-02
+2025-07-03,1023,Zofingen Dollar Linked,Zofingen Inv.,Independiente,Renta Fija,RF MULT Disc,ARS,1.41458,2025-07-02
+2025-07-02,841,HF Desarrollo Abierto Pymes,Galicia,Bancaria,Destino Esp.,PYME,ARS,33156.3,2025-07-01
+2025-07-02,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,10567.8,2025-06-27
+2025-07-01,1595,Fima Premium Dólares,Galicia,Bancaria,Money Market,MM USD Clásico,USD,902614,2025-06-30
+2025-07-01,221,Fima Ahorro Pesos,Galicia,Bancaria,T+1,T+1,ARS,396123,2025-06-30
+2025-07-01,641,Fima Ahorro Plus,Galicia,Bancaria,T+1,T+1,ARS,374404,2025-06-30
+2025-07-01,461,HF Pesos,Galicia,Bancaria,Money Market,MM ARS Clásico,ARS,353471,2025-06-30
+2025-07-01,1427,Fima Mix Dólares,Galicia,Bancaria,Renta Fija,RF USD Disc,USD,132101,2025-06-30
+2025-07-01,69,Fima Renta Pesos,Galicia,Bancaria,Renta Fija,RF ARS CER,ARS,121814,2025-06-30
+2025-07-01,674,Fima Capital Plus,Galicia,Bancaria,Renta Fija,RF USD Linked,ARS,107681,2025-06-30
+2025-07-01,540,HF Pesos Plus,Galicia,Bancaria,T+1,T+1,ARS,102848,2025-06-30
+2025-07-01,1426,Fima Renta Fija Dólares,Galicia,Bancaria,Renta Fija,RF USD corp loc,USD,97795.3,2025-06-30
+2025-07-01,103,Fima Renta Plus,Galicia,Bancaria,Renta Fija,RF ARS CER,ARS,88286.2,2025-06-30
+2025-07-01,1124,Fima Infraestructura I,Galicia,Bancaria,Destino Esp.,INFRA,USD,71021.1,2025-06-30
+2025-07-01,105,Fima PB Acciones,Galicia,Bancaria,Renta Variable,RV ARG Merval,ARS,47298.8,2025-06-30
+2025-07-01,839,HF Renta Fija Estrategica,Galicia,Bancaria,Renta Fija,RF USD Disc,USD,30867.4,2025-06-30
+2025-07-01,838,Fima Retorno Total,Galicia,Bancaria,Renta Fija,RF ARS Disc,ARS,28295.8,2025-06-30
+2025-07-01,802,Fima Mix I,Galicia,Bancaria,Renta Mixta,RM y Otros ARS,ARS,26320.8,2025-06-30
+2025-07-01,2,HF Acciones Lideres,Galicia,Bancaria,Renta Variable,RV ARG Merval,ARS,25366.8,2025-06-30
+2025-07-01,1188,CYC Dolares Renta Fija,CYC,Independiente,Renta Fija,RF USD Disc,USD,24850.7,2025-06-30
+2025-07-01,698,Fima FCI Abierto Pymes,Galicia,Bancaria,Destino Esp.,PYME,ARS,23005.3,2025-06-30
+2025-07-01,212,Fima Balanceado,Galicia,Bancaria,Renta Fija,RF MULT Disc,ARS,18573.9,2025-06-30
+2025-07-01,484,HF Pesos Renta Fija,Galicia,Bancaria,Renta Fija,RF ARS CER,ARS,17343.9,2025-06-30
+2025-07-01,62,Toronto Trust,Investis,Independiente,Renta Fija,RF MULT Disc,ARS,16986.9,2025-06-30
+2025-07-01,214,HF Renta Fija Argentina,Galicia,Bancaria,Renta Fija,RF USD Linked,ARS,15540.9,2025-06-30
+2025-07-01,211,HF Acciones Argentinas,Galicia,Bancaria,Renta Variable,RV ARG Rofex 20,ARS,13596.6,2025-06-30
+2025-07-01,1007,CYC Renta Mixta,CYC,Independiente,Renta Variable,RV ARG Otros,ARS,12713.7,2025-06-30
+2025-07-01,1279,CyC Liquidez,CYC,Independiente,Money Market,MM ARS Clásico,ARS,10921.7,2025-06-30
+2025-07-01,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,10567.8,2025-06-27
+2025-07-01,1268,Fima Mix II,Galicia,Bancaria,Renta Mixta,RM y Otros ARS,ARS,9601.4,2025-06-30
+2025-07-01,1325,Fima Infraestructura II,Galicia,Bancaria,Destino Esp.,INFRA,ARS,8922.17,2025-06-30
+2025-07-01,1189,CYC Pesos Renta Fija,CYC,Independiente,Renta Fija,RF ARS Disc,ARS,8836.86,2025-06-30
+2025-07-01,892,HF Renta Dolares,Galicia,Bancaria,Renta Fija,RF USD Disc,USD,8278.25,2025-06-30
+2025-07-01,1267,Fima Sustentable ASG,Galicia,Bancaria,Destino Esp.,ASG,ARS,5147.4,2025-06-30
+2025-07-01,1065,Fima Renta Fija Internacional,Galicia,Bancaria,Renta Fija,RF USD GL Ex ARG,USD,4002.54,2025-06-30
+2025-07-01,1006,CYC Renta Fija Dolares,CYC,Independiente,Renta Fija,RF MULT Disc,ARS,356.058,2025-06-30
+2025-07-01,1064,Fima Acciones Latinoamerica,Galicia,Bancaria,Renta Variable,RV Global,USD,238.37,2025-06-30
+2025-06-30,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,10567.8,2025-06-27
+2025-06-26,1419,Adcap Verde y Sustentable ASG,Adcap,Independiente,Destino Esp.,ASG,ARS,3272.08,2025-06-25
+2025-06-26,52,Blacktoro Ahorro,BlackToro,Independiente,T+1,T+1,ARS,718.673,2025-06-24
+2025-06-25,445,Fima Premium,Galicia,Bancaria,Money Market,MM ARS Clásico,ARS,6.9672e+06,2025-06-24
+2025-06-25,52,Blacktoro Ahorro,BlackToro,Independiente,T+1,T+1,ARS,718.673,2025-06-24
+2025-06-23,445,Fima Premium,Galicia,Bancaria,Money Market,MM ARS Clásico,ARS,7.01631e+06,2025-06-19
+2025-06-19,1356,Pionero Patrimonio I,Macro,Bancaria,Renta Fija,RF ARS Lecap,ARS,163911,2025-06-18
+2025-06-19,1568,Pionero Ahorro Dólar Plus,Macro,Bancaria,Renta Mixta,RM y Otros USD,USD,118634,2025-06-18
+2025-06-19,1234,Pionero Desarrollo,Macro,Bancaria,Renta Fija,RF MULT Disc,ARS,116851,2025-06-18
+2025-06-19,1162,Pionero Gestion,Macro,Bancaria,Renta Fija,RF MULT Disc,ARS,72097.9,2025-06-18
+2025-06-19,1124,Fima Infraestructura I,Galicia,Bancaria,Destino Esp.,INFRA,USD,68821.9,2025-06-18
+2025-06-19,1182,Pionero Renta Balanceado,Macro,Bancaria,Renta Fija,RF ARS CER,ARS,65409.6,2025-06-18
+2025-06-19,750,SBS Renta Dólar Argentina,SBS,Independiente,Renta Fija,RF USD corp loc,USD,54961.6,2025-06-18
+2025-06-19,1647,Pionero Dólar Dinámico,Macro,Bancaria,Renta Fija,RF USD Disc,USD,36737.9,2025-06-18
+2025-06-19,841,HF Desarrollo Abierto Pymes,Galicia,Bancaria,Destino Esp.,PYME,ARS,32600.9,2025-06-18
+2025-06-19,839,HF Renta Fija Estrategica,Galicia,Bancaria,Renta Fija,RF USD Disc,USD,32271.1,2025-06-18
+2025-06-19,838,Fima Retorno Total,Galicia,Bancaria,Renta Fija,RF ARS Disc,ARS,28068.8,2025-06-18
+2025-06-19,2,HF Acciones Lideres,Galicia,Bancaria,Renta Variable,RV ARG Merval,ARS,26750.5,2025-06-18
+2025-06-19,753,SBS Renta Dólar Latam,SBS,Independiente,Renta Fija,RF USD GL Inc ARG,USD,26003.9,2025-06-18
+2025-06-19,944,Adcap Renta Dolar,Adcap,Independiente,Renta Fija,RF USD GL Inc ARG,USD,25065.2,2025-06-18
+2025-06-19,1183,Pionero Capital,Macro,Bancaria,T+1,T+1,ARS,23992,2025-06-18
+2025-06-19,1358,Pionero Crecimiento,Macro,Bancaria,Renta Fija,RF MULT Disc,ARS,20188.4,2025-06-18
+2025-06-19,484,HF Pesos Renta Fija,Galicia,Bancaria,Renta Fija,RF ARS CER,ARS,18870,2025-06-18
+2025-06-19,212,Fima Balanceado,Galicia,Bancaria,Renta Fija,RF MULT Disc,ARS,18718.5,2025-06-18
+2025-06-19,1321,Pionero Renta Dolar Estrategia,Macro,Bancaria,Renta Fija,RF USD GL Inc ARG,USD,15778.3,2025-06-18
+2025-06-19,214,HF Renta Fija Argentina,Galicia,Bancaria,Renta Fija,RF USD Linked,ARS,15218,2025-06-18
+2025-06-19,211,HF Acciones Argentinas,Galicia,Bancaria,Renta Variable,RV ARG Rofex 20,ARS,14824,2025-06-18
+2025-06-19,1569,Pionero Inversión Dólar,Macro,Bancaria,Renta Fija,RF USD GL Inc ARG,USD,13682.9,2025-06-18
+2025-06-19,1235,Pionero Retorno,Macro,Bancaria,Renta Mixta,RM y Otros ARS,ARS,12538.9,2025-06-18
+2025-06-19,1151,Pionero Renta Dólares Plus,Macro,Bancaria,Renta Fija,RF USD Disc,USD,12531.4,2025-06-18
+2025-06-19,1252,SBS Renta Mixta III,SBS,Independiente,Renta Fija,RF USD GL Inc ARG,USD,10074.3,2025-06-18
+2025-06-19,1325,Fima Infraestructura II,Galicia,Bancaria,Destino Esp.,INFRA,ARS,8751.69,2025-06-18
+2025-06-19,892,HF Renta Dolares,Galicia,Bancaria,Renta Fija,RF USD Disc,USD,8633.7,2025-06-18
+2025-06-19,896,SBS Renta Patrimonio,SBS,Independiente,Renta Fija,RF USD corp loc,USD,8206.16,2025-06-18
+2025-06-19,1357,Pionero Moneda,Macro,Bancaria,Renta Fija,RF ARS Disc,ARS,7607.01,2025-06-18
+2025-06-19,1359,Pionero Recovery,Macro,Bancaria,Renta Mixta,RM y Otros ARS,ARS,7391.71,2025-06-18
+2025-06-19,1065,Fima Renta Fija Internacional,Galicia,Bancaria,Renta Fija,RF USD GL Ex ARG,USD,3863.63,2025-06-18
+2025-06-19,1178,Pionero Infraestructura,Macro,Bancaria,Destino Esp.,INFRA,ARS,3509.6,2025-06-18
+2025-06-19,52,Blacktoro Ahorro,BlackToro,Independiente,T+1,T+1,ARS,705.031,2025-06-18
+2025-06-19,827,Pionero Performance III,Macro,Bancaria,Renta Fija,RF MULT Disc,ARS,3.01847,2025-06-18
+2025-06-13,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,10567.8,2025-06-06
+2025-06-13,52,Blacktoro Ahorro,BlackToro,Independiente,T+1,T+1,ARS,707.833,2025-06-12
+2025-06-12,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,10567.8,2025-06-06
+2025-06-11,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,10567.8,2025-06-06
+2025-06-11,618,Compass Renta Plus,Investis,Independiente,Renta Mixta,RM y Otros ARS,ARS,9053.94,2025-06-10
+2025-06-10,445,Fima Premium,Galicia,Bancaria,Money Market,MM ARS Clásico,ARS,6.59315e+06,2025-06-09
+2025-06-10,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,10567.8,2025-06-06
+2025-06-10,52,Blacktoro Ahorro,BlackToro,Independiente,T+1,T+1,ARS,704.831,2025-06-09
+2025-06-09,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,10567.8,2025-06-06
+2025-06-05,1363,Quiron Money Market,Quiron,Independiente,Money Market,MM ARS Clásico,ARS,4592.82,2025-06-04
+2025-06-05,52,Blacktoro Ahorro,BlackToro,Independiente,T+1,T+1,ARS,702.218,2025-06-04
+2025-06-03,552,Lombard Capital,Patagonia,Bancaria,T+1,T+1,ARS,132924,2025-06-02
+2025-06-03,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,10567.8,2025-05-27
+2025-06-02,663,Pionero Empresas FCI Abierto Pymes,Macro,Bancaria,Destino Esp.,PYME,ARS,21433.6,2025-05-30
+2025-06-02,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,10567.8,2025-05-27
+2025-06-02,52,Blacktoro Ahorro,BlackToro,Independiente,T+1,T+1,ARS,707.653,2025-05-30
+2025-05-30,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,10567.8,2025-05-27
+2025-05-29,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,10567.8,2025-05-27
+2025-05-28,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,10567.8,2025-05-27
+2025-05-26,750,SBS Renta Dólar Argentina,SBS,Independiente,Renta Fija,RF USD corp loc,USD,52188.4,2025-05-23
+2025-05-26,753,SBS Renta Dólar Latam,SBS,Independiente,Renta Fija,RF USD GL Inc ARG,USD,25552.7,2025-05-23
+2025-05-26,1252,SBS Renta Mixta III,SBS,Independiente,Renta Fija,RF USD GL Inc ARG,USD,9906.89,2025-05-23
+2025-05-26,896,SBS Renta Patrimonio,SBS,Independiente,Renta Fija,RF USD corp loc,USD,8034.45,2025-05-23
+2025-05-26,1154,First Abierto Pymes II,First Cap Mkts,Independiente,Destino Esp.,PYME,ARS,7882.9,2025-05-23
+2025-05-26,1065,Fima Renta Fija Internacional,Galicia,Bancaria,Renta Fija,RF USD GL Ex ARG,USD,3834.66,2025-05-23
+2025-05-23,1488,Tandem Pesos Ahorro Plus,Tandem Capital,Independiente,Renta Fija,RF ARS Disc,ARS,2119.42,2025-05-22
+2025-05-23,52,Blacktoro Ahorro,BlackToro,Independiente,T+1,T+1,ARS,697.258,2025-05-22
+2025-05-23,1489,Tandem Dólares Retorno Total,Tandem Capital,Independiente,Renta Fija,RF USD Disc,USD,0.00577225,2025-05-22
+2025-05-22,62,Toronto Trust,Investis,Independiente,Renta Fija,RF MULT Disc,ARS,25080.6,2025-05-21
+2025-05-22,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,10567.8,2025-05-16
+2025-05-21,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,10567.8,2025-05-16
+2025-05-20,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,10567.8,2025-05-16
+2025-05-19,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,10567.8,2025-05-16
+2025-05-15,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,10567.8,2025-05-09
+2025-05-15,1593,Valiant Renta Fija Balanceado 3,Valiant,Independiente,Renta Fija,RF MULT Disc,ARS,2e-06,2025-05-08
+2025-05-14,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,10567.8,2025-05-09
+2025-05-14,1593,Valiant Renta Fija Balanceado 3,Valiant,Independiente,Renta Fija,RF MULT Disc,ARS,2e-06,2025-05-08
+2025-05-13,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,10567.8,2025-05-09
+2025-05-13,1650,MP Ahorro,Mercado Pago,Independiente,T+1,T+1,ARS,125.426,2025-05-12
+2025-05-13,1593,Valiant Renta Fija Balanceado 3,Valiant,Independiente,Renta Fija,RF MULT Disc,ARS,2e-06,2025-05-08
+2025-05-12,1207,Alycbur FCI abierto Pymes,Adcap,Independiente,Destino Esp.,PYME,ARS,18036.5,2025-05-09
+2025-05-12,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,10567.8,2025-05-09
+2025-05-12,52,Blacktoro Ahorro,BlackToro,Independiente,T+1,T+1,ARS,686.074,2025-05-09
+2025-05-12,1593,Valiant Renta Fija Balanceado 3,Valiant,Independiente,Renta Fija,RF MULT Disc,ARS,2e-06,2025-05-08
+2025-05-09,1521,Adcap Balanceado XX,Adcap,Independiente,Renta Fija,RF MULT Disc,ARS,185871,2025-05-08
+2025-05-09,1516,IOL Dólar Ahorro Plus,Adcap,Independiente,Renta Fija,RF USD Disc,USD,169511,2025-05-08
+2025-05-09,1517,Adcap Balanceado VII,Adcap,Independiente,Renta Fija,RF ARS Disc,ARS,74361.7,2025-05-08
+2025-05-09,1386,Adcap Balanceado XVI,Adcap,Independiente,Renta Fija,RF ARS Lecap,ARS,40779.1,2025-05-08
+2025-05-09,1388,Adcap Balance Multiactivo,Adcap,Independiente,Renta Fija,RF ARS Disc,ARS,15404.9,2025-05-08
+2025-05-09,1384,Adcap Balanceado XXVI,Adcap,Independiente,Renta Fija,RF MULT Disc,ARS,14741.4,2025-05-08
+2025-05-09,1382,Adcap Balanceado III,Adcap,Independiente,Renta Fija,RF ARS Disc,ARS,11967.9,2025-05-08
+2025-05-09,961,Adcap Balanceado XIII,Adcap,Independiente,Renta Fija,RF ARS Disc,ARS,10673.7,2025-05-08
+2025-05-09,1335,Adcap Balanceado XII,Adcap,Independiente,Renta Mixta,RM y Otros ARS,ARS,7336.76,2025-05-08
+2025-05-09,1320,Adcap Desarrollo e Infraestructura,Adcap,Independiente,Destino Esp.,INFRA,ARS,6239.15,2025-05-08
+2025-05-09,1519,Adcap Financiamiento Megra,Adcap,Independiente,T+1,T+1,ARS,5898.82,2025-05-08
+2025-05-09,1422,Adcap ASB Multiactivo,Adcap,Independiente,Renta Variable,RV ARG Otros,ARS,4316.89,2025-05-08
+2025-05-09,1556,Adcap Gestión Estratégica I,Adcap,Independiente,Renta Fija,RF ARS Disc,ARS,3236.12,2025-05-08
+2025-05-09,1419,Adcap Verde y Sustentable ASG,Adcap,Independiente,Destino Esp.,ASG,ARS,3104.02,2025-05-08
+2025-05-09,1387,Adcap Balanceado XVII,Adcap,Independiente,Renta Mixta,RM y Otros ARS,ARS,1482.45,2025-05-08
+2025-05-09,1518,Adcap Balanceado IX,Adcap,Independiente,Renta Fija,RF ARS Disc,ARS,0.1204,2025-05-08
+2025-05-09,1593,Valiant Renta Fija Balanceado 3,Valiant,Independiente,Renta Fija,RF MULT Disc,ARS,2e-06,2025-05-08
+2025-05-07,1327,ADBlick Granos Plus FCIC,Allaria,Independiente,,Sin clasificar,USD,12155.3,2025-04-30
+2025-05-07,1114,Allaria Adblick Granos FCIC Agropecuario,Allaria,Independiente,,Sin clasificar,USD,10944.1,2025-04-30
+2025-05-07,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,10567.8,2025-04-30
+2025-05-07,1144,ADBlick Ganaderia FCIC,Supervielle,Bancaria,,Sin clasificar,ARS,1852.7,2025-04-30
+2025-05-07,1593,Valiant Renta Fija Balanceado 3,Valiant,Independiente,Renta Fija,RF MULT Disc,ARS,2e-06,2025-05-06
+2025-05-06,1327,ADBlick Granos Plus FCIC,Allaria,Independiente,,Sin clasificar,USD,12155.3,2025-04-30
+2025-05-06,1114,Allaria Adblick Granos FCIC Agropecuario,Allaria,Independiente,,Sin clasificar,USD,10944.1,2025-04-30
+2025-05-06,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,10567.8,2025-04-30
+2025-05-06,1144,ADBlick Ganaderia FCIC,Supervielle,Bancaria,,Sin clasificar,ARS,1852.7,2025-04-30
+2025-05-05,701,Toronto Trust Renta Fija Plus,Investis,Independiente,Renta Fija,RF MULT Disc,ARS,57391.6,2025-04-30
+2025-05-05,1327,ADBlick Granos Plus FCIC,Allaria,Independiente,,Sin clasificar,USD,12155.3,2025-04-30
+2025-05-05,1114,Allaria Adblick Granos FCIC Agropecuario,Allaria,Independiente,,Sin clasificar,USD,10944.1,2025-04-30
+2025-05-05,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,10567.8,2025-04-30
+2025-05-05,954,IAM Renta Balanceada,BIND,Bancaria,Renta Fija,RF USD Linked,ARS,6252.88,2025-04-30
+2025-05-05,1144,ADBlick Ganaderia FCIC,Supervielle,Bancaria,,Sin clasificar,ARS,1852.7,2025-04-30
+2025-05-05,52,Blacktoro Ahorro,BlackToro,Independiente,T+1,T+1,ARS,684.038,2025-04-30
+2025-04-28,52,Blacktoro Ahorro,BlackToro,Independiente,T+1,T+1,ARS,685.385,2025-04-25
+2025-04-28,1650,MP Ahorro,Mercado Pago,Independiente,T+1,T+1,ARS,58.354,2025-04-25
+2025-04-25,566,Compass Renta Fija III,Investis,Independiente,Renta Fija,RF USD Linked,ARS,53346.2,2025-04-24
+2025-04-25,1029,Zofingen Pesos 24,Zofingen Inv.,Independiente,T+1,T+1,ARS,13526.3,2025-04-24
+2025-04-23,775,IAM Renta Plus,BIND,Bancaria,T+1,T+1,ARS,51294.2,2025-04-22
+2025-04-23,809,IAM Renta Capital,BIND,Bancaria,T+1,T+1,ARS,13376.3,2025-04-22
+2025-04-23,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,10567.8,2025-04-16
+2025-04-22,1403,FCIC Inmobiliario Puerto Nizuc,IEB,Independiente,,Sin clasificar,ARS,46621.9,2025-04-15
+2025-04-22,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,10567.8,2025-04-16
+2025-04-21,1403,FCIC Inmobiliario Puerto Nizuc,IEB,Independiente,,Sin clasificar,ARS,46621.9,2025-04-15
+2025-04-21,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,10567.8,2025-04-16
+2025-04-16,1403,FCIC Inmobiliario Puerto Nizuc,IEB,Independiente,,Sin clasificar,ARS,46621.9,2025-04-15
+2025-04-16,176,Investire Ahorro (Valor de Liq. Final de CP),GGAL AM,Bancaria,,RF ARS Lecap,ARS,1.48316,2025-04-10
+2025-04-16,177,Investire Renta en Pesos (Valor de Liq. Final CP),GGAL AM,Bancaria,,RF ARS Lecap,ARS,0.232408,2025-04-10
+2025-04-15,1516,IOL Dólar Ahorro Plus,Adcap,Independiente,Renta Fija,RF USD Disc,USD,171104,2025-04-14
+2025-04-15,1253,Adcap S&C Renta Corporativa CP Pymes,Adcap,Independiente,Destino Esp.,PYME,ARS,55340.7,2025-04-14
+2025-04-15,176,Investire Ahorro (Valor de Liq. Final de CP),GGAL AM,Bancaria,,RF ARS Lecap,ARS,1.48316,2025-04-10
+2025-04-15,177,Investire Renta en Pesos (Valor de Liq. Final CP),GGAL AM,Bancaria,,RF ARS Lecap,ARS,0.232408,2025-04-10
+2025-04-15,1593,Valiant Renta Fija Balanceado 3,Valiant,Independiente,Renta Fija,RF MULT Disc,ARS,2e-06,2025-04-11
+2025-04-14,176,Investire Ahorro (Valor de Liq. Final de CP),GGAL AM,Bancaria,,RF ARS Lecap,ARS,1.48316,2025-04-10
+2025-04-14,177,Investire Renta en Pesos (Valor de Liq. Final CP),GGAL AM,Bancaria,,RF ARS Lecap,ARS,0.232408,2025-04-10
+2025-04-14,1593,Valiant Renta Fija Balanceado 3,Valiant,Independiente,Renta Fija,RF MULT Disc,ARS,2e-06,2025-04-11
+2025-04-11,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9209.11,2025-04-04
+2025-04-11,176,Investire Ahorro (Valor de Liq. Final de CP),GGAL AM,Bancaria,,RF ARS Lecap,ARS,1.48316,2025-04-10
+2025-04-11,177,Investire Renta en Pesos (Valor de Liq. Final CP),GGAL AM,Bancaria,,RF ARS Lecap,ARS,0.232408,2025-04-10
+2025-04-10,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9209.11,2025-04-04
+2025-04-09,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9209.11,2025-04-04
+2025-04-08,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9209.11,2025-04-04
+2025-04-07,597,Allaria Abierto Pymes,Allaria,Independiente,Destino Esp.,PYME,ARS,38687.8,2025-04-04
+2025-04-07,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9209.11,2025-04-04
+2025-04-04,52,Blacktoro Ahorro,BlackToro,Independiente,T+1,T+1,ARS,687.994,2025-04-03
+2025-04-03,1548,BAVSA Renta Dólares,BAVSA,Independiente,Renta Fija,RF USD corp loc,USD,2832.02,2025-04-01
+2025-03-25,52,Blacktoro Ahorro,BlackToro,Independiente,T+1,T+1,ARS,914.945,2025-03-21
+2025-03-20,1581,Wise Capital Global Markets,Wise,Independiente,Renta Fija,RF USD GL Inc ARG,USD,12810.1,2025-03-19
+2025-03-18,121,Lombard Renta en Pesos,Patagonia,Bancaria,Money Market,MM ARS Clásico,ARS,1.1992e+06,2025-03-17
+2025-03-18,247,Lombard Ahorro,Patagonia,Bancaria,T+1,T+1,ARS,67.059,2025-03-17
+2025-03-18,1489,Tandem Dólares Retorno Total,Tandem Capital,Independiente,Renta Fija,RF USD Disc,USD,0.00626625,2025-03-17
+2025-03-17,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9209.11,2025-03-10
+2025-03-14,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9209.11,2025-03-10
+2025-03-13,1188,CYC Dolares Renta Fija,CYC,Independiente,Renta Fija,RF USD Disc,USD,22291.9,2025-03-12
+2025-03-13,1007,CYC Renta Mixta,CYC,Independiente,Renta Variable,RV ARG Otros,ARS,14176,2025-03-12
+2025-03-13,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9209.11,2025-03-10
+2025-03-13,1279,CyC Liquidez,CYC,Independiente,Money Market,MM ARS Clásico,ARS,6548.19,2025-03-12
+2025-03-13,1189,CYC Pesos Renta Fija,CYC,Independiente,Renta Fija,RF ARS Disc,ARS,5568.09,2025-03-12
+2025-03-13,1006,CYC Renta Fija Dolares,CYC,Independiente,Renta Fija,RF MULT Disc,ARS,326.098,2025-03-12
+2025-03-12,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9209.11,2025-03-10
+2025-03-12,1363,Quiron Money Market,Quiron,Independiente,Money Market,MM ARS Clásico,ARS,2462.3,2025-03-10
+2025-03-12,1307,Zofingen Faro Fund,Zofingen Inv.,Independiente,Renta Variable,RV ARG Otros,ARS,4.76653,2025-03-11
+2025-03-11,1188,CYC Dolares Renta Fija,CYC,Independiente,Renta Fija,RF USD Disc,USD,22162.5,2025-03-10
+2025-03-11,1007,CYC Renta Mixta,CYC,Independiente,Renta Variable,RV ARG Otros,ARS,13369.1,2025-03-10
+2025-03-11,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9209.11,2025-03-10
+2025-03-11,1279,CyC Liquidez,CYC,Independiente,Money Market,MM ARS Clásico,ARS,6807.15,2025-03-10
+2025-03-11,1189,CYC Pesos Renta Fija,CYC,Independiente,Renta Fija,RF ARS Disc,ARS,5538.7,2025-03-10
+2025-03-11,1363,Quiron Money Market,Quiron,Independiente,Money Market,MM ARS Clásico,ARS,2462.3,2025-03-10
+2025-03-11,1006,CYC Renta Fija Dolares,CYC,Independiente,Renta Fija,RF MULT Disc,ARS,325.737,2025-03-10
+2025-03-10,914,IAM Renta Dolares,BIND,Bancaria,Renta Fija,RF USD corp loc,USD,42165.2,2025-03-07
+2025-03-07,1051,Bull Market Renta Fija,Bull Market,Independiente,Renta Mixta,RM y Otros ARS,ARS,37798.4,2025-03-06
+2025-03-07,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9209.11,2025-02-28
+2025-03-06,1116,Fundcorp Liquidez,CMF,Bancaria,Money Market,MM ARS Clásico,ARS,91191.5,2025-02-28
+2025-03-06,1452,Fundcorp Performance Balanceado,CMF,Bancaria,Renta Fija,RF ARS Disc,ARS,20107.4,2025-02-28
+2025-03-06,1031,Fundcorp Long Performance,CMF,Bancaria,Renta Fija,RF ARS CER,ARS,12912.5,2025-02-28
+2025-03-06,1030,Fundcorp Long Performance Plus,CMF,Bancaria,Renta Fija,RF USD GL Inc ARG,USD,11932.2,2025-02-28
+2025-03-06,1451,Fundcorp Performance Multiestrategia,CMF,Bancaria,Renta Mixta,RM y Otros ARS,ARS,9618.16,2025-02-28
+2025-03-06,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9209.11,2025-02-28
+2025-03-06,983,Fundcorp Performance Plus,CMF,Bancaria,Renta Fija,RF USD Disc,USD,5176.15,2025-02-28
+2025-03-06,982,Fundcorp Performance,CMF,Bancaria,T+1,T+1,ARS,1373.11,2025-02-28
+2025-03-06,1192,Fundcorp Capital Abierto Pymes,CMF,Bancaria,Destino Esp.,PYME,ARS,821.752,2025-02-28
+2025-03-05,445,Fima Premium,Galicia,Bancaria,Money Market,MM ARS Clásico,ARS,6.53704e+06,2025-02-28
+2025-03-05,956,Mercado Fondo,Mercado Pago,Independiente,Money Market,MM ARS Clásico,ARS,4.18984e+06,2025-02-28
+2025-03-05,281,Premier Renta CP en Pesos,Supervielle,Bancaria,Money Market,MM ARS Clásico,ARS,953688,2025-02-28
+2025-03-05,577,SBS Ahorro Pesos,SBS,Independiente,Money Market,MM ARS Clásico,ARS,269999,2025-02-28
+2025-03-05,1096,SBS Renta Fija Total,SBS,Independiente,Renta Fija,RF MULT Corp,ARS,160009,2025-02-28
+2025-03-05,865,SBS Dolar Plus Ley 27260,SBS,Independiente,Renta Fija,RF USD CP,USD,112611,2025-02-28
+2025-03-05,1116,Fundcorp Liquidez,CMF,Bancaria,Money Market,MM ARS Clásico,ARS,91191.5,2025-02-28
+2025-03-05,608,SBS Balanceado,SBS,Independiente,Renta Mixta,RM y Otros ARS,ARS,55983.5,2025-02-28
+2025-03-05,750,SBS Renta Dólar Argentina,SBS,Independiente,Renta Fija,RF USD corp loc,USD,55258.6,2025-02-28
+2025-03-05,643,SBS Pesos Plus,SBS,Independiente,Renta Fija,RF ARS Lecap,ARS,42589.7,2025-02-28
+2025-03-05,609,SBS Gestion Renta Fija,SBS,Independiente,T+1,T+1,ARS,40493.2,2025-02-28
+2025-03-05,576,SBS Acciones Argentina,SBS,Independiente,Renta Variable,RV ARG Merval,ARS,36992,2025-02-28
+2025-03-05,1483,IAM Retorno Dólares,BIND,Bancaria,Money Market,MM USD Clásico,USD,36958.1,2025-02-28
+2025-03-05,578,SBS Renta Pesos,SBS,Independiente,Renta Fija,RF ARS Disc,ARS,36180.2,2025-02-28
+2025-03-05,751,SBS Renta Capital,SBS,Independiente,Renta Fija,RF MULT Disc,ARS,36161.8,2025-02-28
+2025-03-05,1250,SBS Patrimonio VI,SBS,Independiente,Renta Fija,RF MULT Disc,ARS,35372.5,2025-02-28
+2025-03-05,1439,Chaco FCI Money Market,Chaco,Bancaria,Money Market,MM ARS Clásico,ARS,34945.6,2025-02-28
+2025-03-05,645,SBS Desarrollo Infraestructura,SBS,Independiente,Destino Esp.,INFRA,ARS,31375.6,2025-02-28
+2025-03-05,753,SBS Renta Dólar Latam,SBS,Independiente,Renta Fija,RF USD GL Inc ARG,USD,26256.4,2025-02-28
+2025-03-05,646,SBS Abierto Pymes,SBS,Independiente,Destino Esp.,PYME,ARS,24691.5,2025-02-28
+2025-03-05,697,Chaco Abierto Ahorro,Chaco,Bancaria,T+1,T+1,ARS,23682.6,2025-02-28
+2025-03-05,1249,SBS Patrimonio V,SBS,Independiente,Renta Fija,RF MULT Disc,ARS,20334.1,2025-02-28
+2025-03-05,1452,Fundcorp Performance Balanceado,CMF,Bancaria,Renta Fija,RF ARS Disc,ARS,20107.4,2025-02-28
+2025-03-05,1252,SBS Renta Mixta III,SBS,Independiente,Renta Fija,RF USD GL Inc ARG,USD,14164.9,2025-02-28
+2025-03-05,1031,Fundcorp Long Performance,CMF,Bancaria,Renta Fija,RF ARS CER,ARS,12912.5,2025-02-28
+2025-03-05,1030,Fundcorp Long Performance Plus,CMF,Bancaria,Renta Fija,RF USD GL Inc ARG,USD,11932.2,2025-02-28
+2025-03-05,896,SBS Renta Patrimonio,SBS,Independiente,Renta Fija,RF USD corp loc,USD,11840.1,2025-02-28
+2025-03-05,752,SBS Capital Plus,SBS,Independiente,Renta Fija,RF USD Linked,ARS,10559.7,2025-02-28
+2025-03-05,1451,Fundcorp Performance Multiestrategia,CMF,Bancaria,Renta Mixta,RM y Otros ARS,ARS,9618.16,2025-02-28
+2025-03-05,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9209.11,2025-02-28
+2025-03-05,897,SBS Multiactivos,SBS,Independiente,Renta Fija,RF MULT Disc,ARS,8938.21,2025-02-28
+2025-03-05,848,SBS Patrimonio,SBS,Independiente,Renta Mixta,RM y Otros ARS,ARS,8760.98,2025-02-28
+2025-03-05,1484,Toronto Trust Infraestructura,Investis,Independiente,Destino Esp.,INFRA,ARS,7669.24,2025-02-28
+2025-03-05,610,SBS Estrategia,SBS,Independiente,Renta Fija,RF MULT Corp,ARS,7454.07,2025-02-28
+2025-03-05,847,SBS Patrimonio IV,SBS,Independiente,Renta Fija,RF MULT Disc,ARS,6788.73,2025-02-28
+2025-03-05,1095,SBS Patrimonio III,SBS,Independiente,Renta Fija,RF ARS Disc,ARS,6002.4,2025-02-28
+2025-03-05,588,Quiron Latam en U$S,Quiron,Independiente,Renta Fija,RF USD Disc,USD,5977.77,2025-02-28
+2025-03-05,983,Fundcorp Performance Plus,CMF,Bancaria,Renta Fija,RF USD Disc,USD,5176.15,2025-02-28
+2025-03-05,644,SBS Retorno Total,SBS,Independiente,Renta Fija,RF MULT Disc,ARS,4896.35,2025-02-28
+2025-03-05,1032,JA Roca Val. Negociables,Tutelar,Independiente,Renta Variable,RV ARG Otros,ARS,3828.34,2025-02-28
+2025-03-05,1097,SBS Patrimonio II,SBS,Independiente,Renta Fija,RF MULT Disc,ARS,3740.7,2025-02-28
+2025-03-05,1363,Quiron Money Market,Quiron,Independiente,Money Market,MM ARS Clásico,ARS,2746.38,2025-02-28
+2025-03-05,1566,SBS Liquidez USD,SBS,Independiente,Money Market,MM USD Clásico,USD,2484.66,2025-02-28
+2025-03-05,631,Quiron Fixed Income,Quiron,Independiente,Renta Fija,RF MULT Disc,ARS,2342.56,2025-02-28
+2025-03-05,758,Chaco FCI Abierto Pymes,Chaco,Bancaria,Destino Esp.,PYME,ARS,2322.74,2025-02-28
+2025-03-05,615,Quiron PYMEs,Quiron,Independiente,Destino Esp.,PYME,ARS,2001.56,2025-02-28
+2025-03-05,1472,Quiron Renta Mixta,Quiron,Independiente,Renta Variable,RV ARG Otros,ARS,1857.36,2025-02-28
+2025-03-05,759,Chaco FCI Abierto Infraestructura,Chaco,Bancaria,Destino Esp.,INFRA,ARS,1468.62,2025-02-28
+2025-03-05,586,Quiron Savings,Quiron,Independiente,T+1,T+1,ARS,1455.06,2025-02-28
+2025-03-05,982,Fundcorp Performance,CMF,Bancaria,T+1,T+1,ARS,1373.11,2025-02-28
+2025-03-05,1192,Fundcorp Capital Abierto Pymes,CMF,Bancaria,Destino Esp.,PYME,ARS,821.752,2025-02-28
+2025-03-05,696,Chaco Fondos Renta Fija I,Chaco,Bancaria,Renta Fija,RF MULT Disc,ARS,703.13,2025-02-28
+2025-03-05,52,Blacktoro Ahorro,BlackToro,Independiente,T+1,T+1,ARS,673.229,2025-02-28
+2025-03-05,1033,JA Roca Ahorro Pesos,Tutelar,Independiente,Renta Mixta,RM y Otros ARS,ARS,439.215,2025-02-28
+2025-03-05,1218,Quirón Agro Pymes,Quiron,Independiente,Destino Esp.,PYME,ARS,417.583,2025-02-28
+2025-03-05,1214,Julio A. Roca Abierto Pymes,Tutelar,Independiente,Destino Esp.,PYME,ARS,106.553,2025-02-28
+2025-03-05,1233,Quiron Pymes Capital Plus,Quiron,Independiente,Destino Esp.,ASG,ARS,91.2526,2025-02-28
+2025-03-05,1230,SBS Retorno Sustentable ASG,SBS,Independiente,Destino Esp.,ASG,ARS,11.1915,2025-02-28
+2025-02-28,926,FCIC Inmobiliario Al Rio Ley 27260,Cohen,Independiente,,Sin clasificar,USD,1227.42,2025-02-25
+2025-02-27,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9209.11,2025-02-21
+2025-02-27,926,FCIC Inmobiliario Al Rio Ley 27260,Cohen,Independiente,,Sin clasificar,USD,1227.42,2025-02-25
+2025-02-26,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9209.11,2025-02-21
+2025-02-26,926,FCIC Inmobiliario Al Rio Ley 27260,Cohen,Independiente,,Sin clasificar,USD,1227.42,2025-02-25
+2025-02-25,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9209.11,2025-02-21
+2025-02-24,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9209.11,2025-02-21
+2025-02-24,1370,Axis Estrategia 6,Axis,Independiente,Renta Fija,RF MULT Disc,ARS,6129.95,2025-02-21
+2025-02-20,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9209.11,2025-02-14
+2025-02-20,52,Blacktoro Ahorro,BlackToro,Independiente,T+1,T+1,ARS,667.606,2025-02-19
+2025-02-19,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9209.11,2025-02-14
+2025-02-18,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9209.11,2025-02-14
+2025-02-18,52,Blacktoro Ahorro,BlackToro,Independiente,T+1,T+1,ARS,666.343,2025-02-14
+2025-02-17,750,SBS Renta Dólar Argentina,SBS,Independiente,Renta Fija,RF USD corp loc,USD,53507.9,2025-02-14
+2025-02-17,270,Consultatio Income Fund,Consultatio,Independiente,Renta Fija,RF USD GL Ex ARG,USD,36250.2,2025-02-14
+2025-02-17,753,SBS Renta Dólar Latam,SBS,Independiente,Renta Fija,RF USD GL Inc ARG,USD,25491.3,2025-02-14
+2025-02-17,1188,CYC Dolares Renta Fija,CYC,Independiente,Renta Fija,RF USD Disc,USD,21164.1,2025-02-14
+2025-02-17,1007,CYC Renta Mixta,CYC,Independiente,Renta Variable,RV ARG Otros,ARS,14521.9,2025-02-14
+2025-02-17,1252,SBS Renta Mixta III,SBS,Independiente,Renta Fija,RF USD GL Inc ARG,USD,13744.8,2025-02-14
+2025-02-17,851,ST Retorno Total Dolares,Consultatio,Independiente,Renta Fija,RF USD GL Ex ARG,USD,13220.8,2025-02-14
+2025-02-17,896,SBS Renta Patrimonio,SBS,Independiente,Renta Fija,RF USD corp loc,USD,11468,2025-02-14
+2025-02-17,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9209.11,2025-02-14
+2025-02-17,1279,CyC Liquidez,CYC,Independiente,Money Market,MM ARS Clásico,ARS,6996.73,2025-02-14
+2025-02-17,1189,CYC Pesos Renta Fija,CYC,Independiente,Renta Fija,RF ARS Disc,ARS,5816.1,2025-02-14
+2025-02-17,1025,Cohen Renta Fija Dolares,Delta,Independiente,Renta Fija,RF USD GL Ex ARG,USD,2334.69,2025-02-14
+2025-02-17,52,Blacktoro Ahorro,BlackToro,Independiente,T+1,T+1,ARS,666.343,2025-02-14
+2025-02-17,1006,CYC Renta Fija Dolares,CYC,Independiente,Renta Fija,RF MULT Disc,ARS,324.929,2025-02-14
+2025-02-14,1439,Chaco FCI Money Market,Chaco,Bancaria,Money Market,MM ARS Clásico,ARS,35272.2,2025-02-13
+2025-02-14,697,Chaco Abierto Ahorro,Chaco,Bancaria,T+1,T+1,ARS,25811.5,2025-02-13
+2025-02-14,758,Chaco FCI Abierto Pymes,Chaco,Bancaria,Destino Esp.,PYME,ARS,2310.61,2025-02-13
+2025-02-14,759,Chaco FCI Abierto Infraestructura,Chaco,Bancaria,Destino Esp.,INFRA,ARS,1452.08,2025-02-13
+2025-02-14,696,Chaco Fondos Renta Fija I,Chaco,Bancaria,Renta Fija,RF MULT Disc,ARS,735.166,2025-02-13
+2025-02-11,1379,GMC Retorno Total II,GMC,Independiente,Renta Fija,RF ARS Disc,ARS,3477.92,2025-02-10
+2025-02-03,1439,Chaco FCI Money Market,Chaco,Bancaria,Money Market,MM ARS Clásico,ARS,31654.7,2025-01-31
+2025-02-03,697,Chaco Abierto Ahorro,Chaco,Bancaria,T+1,T+1,ARS,27793.3,2025-01-31
+2025-02-03,758,Chaco FCI Abierto Pymes,Chaco,Bancaria,Destino Esp.,PYME,ARS,2290.7,2025-01-31
+2025-02-03,759,Chaco FCI Abierto Infraestructura,Chaco,Bancaria,Destino Esp.,INFRA,ARS,1451.4,2025-01-31
+2025-02-03,696,Chaco Fondos Renta Fija I,Chaco,Bancaria,Renta Fija,RF MULT Disc,ARS,878.344,2025-01-31
+2025-01-31,1477,BAVSA Renta Balanceado IV,BAVSA,Independiente,Destino Esp.,PYME,ARS,13890.2,2025-01-30
+2025-01-31,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9209.11,2025-01-24
+2025-01-30,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9209.11,2025-01-24
+2025-01-29,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9209.11,2025-01-24
+2025-01-28,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9209.11,2025-01-24
+2025-01-28,588,Quiron Latam en U$S,Quiron,Independiente,Renta Fija,RF USD Disc,USD,6192.01,2025-01-27
+2025-01-27,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9209.11,2025-01-24
+2025-01-23,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9209.11,2025-01-17
+2025-01-22,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9209.11,2025-01-17
+2025-01-22,615,Quiron PYMEs,Quiron,Independiente,Destino Esp.,PYME,ARS,2644.35,2025-01-21
+2025-01-21,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9209.11,2025-01-17
+2025-01-20,750,SBS Renta Dólar Argentina,SBS,Independiente,Renta Fija,RF USD corp loc,USD,52015.1,2025-01-17
+2025-01-20,753,SBS Renta Dólar Latam,SBS,Independiente,Renta Fija,RF USD GL Inc ARG,USD,24779.1,2025-01-17
+2025-01-20,1252,SBS Renta Mixta III,SBS,Independiente,Renta Fija,RF USD GL Inc ARG,USD,13558.1,2025-01-17
+2025-01-20,896,SBS Renta Patrimonio,SBS,Independiente,Renta Fija,RF USD corp loc,USD,11182.2,2025-01-17
+2025-01-20,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9209.11,2025-01-17
+2025-01-20,903,Argenfunds Renta Capital,Argenfunds,Independiente,Renta Fija,RF USD GL Inc ARG,USD,5298.6,2025-01-17
+2025-01-20,1065,Fima Renta Fija Internacional,Galicia,Bancaria,Renta Fija,RF USD GL Ex ARG,USD,4600.48,2025-01-17
+2025-01-16,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9209.11,2025-01-10
+2025-01-15,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9209.11,2025-01-10
+2025-01-14,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9209.11,2025-01-10
+2025-01-13,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9209.11,2025-01-10
+2025-01-09,750,SBS Renta Dólar Argentina,SBS,Independiente,Renta Fija,RF USD corp loc,USD,51353.4,2025-01-08
+2025-01-09,753,SBS Renta Dólar Latam,SBS,Independiente,Renta Fija,RF USD GL Inc ARG,USD,24285.5,2025-01-08
+2025-01-09,944,Adcap Renta Dolar,Adcap,Independiente,Renta Fija,RF USD GL Inc ARG,USD,21850.7,2025-01-08
+2025-01-09,1252,SBS Renta Mixta III,SBS,Independiente,Renta Fija,RF USD GL Inc ARG,USD,13666.9,2025-01-08
+2025-01-09,896,SBS Renta Patrimonio,SBS,Independiente,Renta Fija,RF USD corp loc,USD,11278.4,2025-01-08
+2025-01-08,1218,Quirón Agro Pymes,Quiron,Independiente,Destino Esp.,PYME,ARS,403.924,2025-01-07
+2025-01-07,1191,Lombard Abierto Pymes,Patagonia,Bancaria,Destino Esp.,PYME,ARS,6495.82,2025-01-06
+2025-01-03,733,Lombard Abierto Plus,Patagonia,Bancaria,Renta Fija,RF ARS CER,ARS,54721.5,2024-12-30
+2025-01-03,910,Consultatio Inmobiliario FCIC Ley 27260,Consultatio G.F.C.I,Independiente,,Sin clasificar,USD,29831.4,2024-12-30
+2025-01-03,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9209.11,2024-12-27
+2025-01-03,1410,Axis Estrategia 12,Axis,Independiente,Renta Fija,RF ARS Disc,ARS,0.0165451,2025-01-02
+2025-01-02,733,Lombard Abierto Plus,Patagonia,Bancaria,Renta Fija,RF ARS CER,ARS,54721.5,2024-12-30
+2025-01-02,910,Consultatio Inmobiliario FCIC Ley 27260,Consultatio G.F.C.I,Independiente,,Sin clasificar,USD,29831.4,2024-12-30
+2025-01-02,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9209.11,2024-12-27
+2024-12-30,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9209.11,2024-12-27
+2024-12-26,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9450.4,2024-12-20
+2024-12-23,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9450.4,2024-12-20
+2024-12-20,771,Superfondo Equilibrado,Santander,Bancaria,Renta Fija,RF ARS Lecap,ARS,1017.45,2024-12-18
+2024-12-20,1591,Desarrollo Arg III Infra,Investis,Independiente,Destino Esp.,INFRA,ARS,0.001,2024-12-19
+2024-12-19,688,Adcap Pesos Plus,Adcap,Independiente,T+1,T+1,ARS,234230,2024-12-18
+2024-12-19,739,Lombard Pesos Plus,Patagonia,Bancaria,Renta Mixta,RM y Otros ARS,ARS,14276.5,2024-12-18
+2024-12-19,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9450.4,2024-12-13
+2024-12-19,771,Superfondo Equilibrado,Santander,Bancaria,Renta Fija,RF ARS Lecap,ARS,1017.45,2024-12-18
+2024-12-18,910,Consultatio Inmobiliario FCIC Ley 27260,Consultatio G.F.C.I,Independiente,,Sin clasificar,USD,28848.5,2024-12-17
+2024-12-18,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9450.4,2024-12-13
+2024-12-18,1279,CyC Liquidez,CYC,Independiente,Money Market,MM ARS Clásico,ARS,4746.63,2024-12-17
+2024-12-17,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9450.4,2024-12-13
+2024-12-16,121,Lombard Renta en Pesos,Patagonia,Bancaria,Money Market,MM ARS Clásico,ARS,1.10773e+06,2024-12-13
+2024-12-16,552,Lombard Capital,Patagonia,Bancaria,T+1,T+1,ARS,130121,2024-12-13
+2024-12-16,890,Lombard Renta Fija en Dolares,Patagonia,Bancaria,Renta Fija,RF USD GL Ex ARG,USD,92116.9,2024-12-13
+2024-12-16,733,Lombard Abierto Plus,Patagonia,Bancaria,Renta Fija,RF ARS CER,ARS,58473.3,2024-12-13
+2024-12-16,186,Lombard Renta Fija,Patagonia,Bancaria,Renta Fija,RF USD Linked,ARS,21260.4,2024-12-13
+2024-12-16,766,Lombard Acciones Lideres,Patagonia,Bancaria,Renta Variable,RV ARG Merval,ARS,20336.3,2024-12-13
+2024-12-16,739,Lombard Pesos Plus,Patagonia,Bancaria,Renta Mixta,RM y Otros ARS,ARS,14160.5,2024-12-13
+2024-12-16,984,Lombard Ahorro Plus,Patagonia,Bancaria,Renta Fija,RF USD Linked,ARS,9644.15,2024-12-13
+2024-12-16,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9450.4,2024-12-13
+2024-12-16,1440,Lombard Dinámico I,Patagonia,Bancaria,Renta Fija,RF ARS Lecap,ARS,5917.17,2024-12-13
+2024-12-16,1191,Lombard Abierto Pymes,Patagonia,Bancaria,Destino Esp.,PYME,ARS,5325.18,2024-12-13
+2024-12-16,247,Lombard Ahorro,Patagonia,Bancaria,T+1,T+1,ARS,63.3285,2024-12-13
+2024-12-13,926,FCIC Inmobiliario Al Rio Ley 27260,Cohen,Independiente,,Sin clasificar,USD,1081.53,2024-12-12
+2024-12-13,740,Cohen Cobertura,Cohen,Independiente,,RF ARS Disc,ARS,0.113033,2024-12-12
+2024-12-12,552,Lombard Capital,Patagonia,Bancaria,T+1,T+1,ARS,129705,2024-12-11
+2024-12-12,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9450.4,2024-12-06
+2024-12-11,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9450.4,2024-12-06
+2024-12-10,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9450.4,2024-12-06
+2024-12-09,121,Lombard Renta en Pesos,Patagonia,Bancaria,Money Market,MM ARS Clásico,ARS,1.09826e+06,2024-12-06
+2024-12-09,552,Lombard Capital,Patagonia,Bancaria,T+1,T+1,ARS,128294,2024-12-06
+2024-12-09,890,Lombard Renta Fija en Dolares,Patagonia,Bancaria,Renta Fija,RF USD GL Ex ARG,USD,88925.9,2024-12-06
+2024-12-09,733,Lombard Abierto Plus,Patagonia,Bancaria,Renta Fija,RF ARS CER,ARS,55745.8,2024-12-06
+2024-12-09,186,Lombard Renta Fija,Patagonia,Bancaria,Renta Fija,RF USD Linked,ARS,22734.3,2024-12-06
+2024-12-09,766,Lombard Acciones Lideres,Patagonia,Bancaria,Renta Variable,RV ARG Merval,ARS,18761.2,2024-12-06
+2024-12-09,739,Lombard Pesos Plus,Patagonia,Bancaria,Renta Mixta,RM y Otros ARS,ARS,13926.3,2024-12-06
+2024-12-09,984,Lombard Ahorro Plus,Patagonia,Bancaria,Renta Fija,RF USD Linked,ARS,9491.96,2024-12-06
+2024-12-09,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9450.4,2024-12-06
+2024-12-09,1440,Lombard Dinámico I,Patagonia,Bancaria,Renta Fija,RF ARS Lecap,ARS,5918.4,2024-12-06
+2024-12-09,1191,Lombard Abierto Pymes,Patagonia,Bancaria,Destino Esp.,PYME,ARS,5292.58,2024-12-06
+2024-12-09,1583,Wise Capital Multistrategy,Wise,Independiente,Renta Mixta,RM y Otros ARS,ARS,3800.34,2024-12-06
+2024-12-09,247,Lombard Ahorro,Patagonia,Bancaria,T+1,T+1,ARS,62.9961,2024-12-06
+2024-12-06,1144,ADBlick Ganaderia FCIC,Supervielle,Bancaria,,Sin clasificar,ARS,1423.43,2024-11-29
+2024-12-05,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9450.4,2024-11-29
+2024-12-05,1144,ADBlick Ganaderia FCIC,Supervielle,Bancaria,,Sin clasificar,ARS,1423.43,2024-11-29
+2024-12-04,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9450.4,2024-11-29
+2024-12-04,1144,ADBlick Ganaderia FCIC,Supervielle,Bancaria,,Sin clasificar,ARS,1423.43,2024-11-29
+2024-12-04,1214,Julio A. Roca Abierto Pymes,Tutelar,Independiente,Destino Esp.,PYME,ARS,99.7748,2024-12-03
+2024-12-03,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9450.4,2024-11-29
+2024-12-03,1144,ADBlick Ganaderia FCIC,Supervielle,Bancaria,,Sin clasificar,ARS,1423.43,2024-11-29
+2024-12-02,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9450.4,2024-11-29
+2024-12-02,1144,ADBlick Ganaderia FCIC,Supervielle,Bancaria,,Sin clasificar,ARS,1423.43,2024-11-29
+2024-11-29,910,Consultatio Inmobiliario FCIC Ley 27260,Consultatio G.F.C.I,Independiente,,Sin clasificar,USD,27648.3,2024-11-22
+2024-11-29,1223,Abierto Momentum Pymes,Zofingen Inv.,Independiente,Destino Esp.,PYME,ARS,0.998734,2024-11-26
+2024-11-28,750,SBS Renta Dólar Argentina,SBS,Independiente,Renta Fija,RF USD corp loc,USD,45636.4,2024-11-27
+2024-11-28,910,Consultatio Inmobiliario FCIC Ley 27260,Consultatio G.F.C.I,Independiente,,Sin clasificar,USD,27648.3,2024-11-22
+2024-11-28,753,SBS Renta Dólar Latam,SBS,Independiente,Renta Fija,RF USD GL Inc ARG,USD,21963.4,2024-11-27
+2024-11-28,1454,Axis Estrategia 22,Axis,Independiente,Renta Fija,RF ARS Disc,ARS,18897.8,2024-11-27
+2024-11-28,896,SBS Renta Patrimonio,SBS,Independiente,Renta Fija,RF USD corp loc,USD,14057.3,2024-11-27
+2024-11-28,1252,SBS Renta Mixta III,SBS,Independiente,Renta Fija,RF USD GL Inc ARG,USD,12519.2,2024-11-27
+2024-11-28,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9450.4,2024-11-22
+2024-11-28,1223,Abierto Momentum Pymes,Zofingen Inv.,Independiente,Destino Esp.,PYME,ARS,0.998734,2024-11-26
+2024-11-27,910,Consultatio Inmobiliario FCIC Ley 27260,Consultatio G.F.C.I,Independiente,,Sin clasificar,USD,27648.3,2024-11-22
+2024-11-27,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9450.4,2024-11-22
+2024-11-27,1583,Wise Capital Multistrategy,Wise,Independiente,Renta Mixta,RM y Otros ARS,ARS,48.2584,2024-11-26
+2024-11-27,1580,Wise Capital Equity,Wise,Independiente,Renta Mixta,RM y Otros ARS,ARS,11.8499,2024-11-26
+2024-11-27,1584,Wise Capital Saving,Wise,Independiente,T+1,T+1,ARS,11.1403,2024-11-26
+2024-11-27,1223,Abierto Momentum Pymes,Zofingen Inv.,Independiente,Destino Esp.,PYME,ARS,0.998734,2024-11-26
+2024-11-26,910,Consultatio Inmobiliario FCIC Ley 27260,Consultatio G.F.C.I,Independiente,,Sin clasificar,USD,27648.3,2024-11-22
+2024-11-26,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9450.4,2024-11-22
+2024-11-26,1582,Wise Capital Money Markets,Wise,Independiente,Money Market,MM ARS Clásico,ARS,30.12,2024-11-25
+2024-11-26,1581,Wise Capital Global Markets,Wise,Independiente,Renta Fija,RF USD GL Inc ARG,ARS,0.76489,2024-11-25
+2024-11-26,1579,Wise Capital Corporate Treasury,Wise,Independiente,Renta Mixta,RM y Otros ARS,ARS,0.11,2024-11-25
+2024-11-25,910,Consultatio Inmobiliario FCIC Ley 27260,Consultatio G.F.C.I,Independiente,,Sin clasificar,USD,27648.3,2024-11-22
+2024-11-25,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9450.4,2024-11-22
+2024-11-21,373,Schroder Corto Plazo,Schroder,Independiente,Renta Fija,RF MULT Disc,ARS,14305.1,2024-11-20
+2024-11-21,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9450.4,2024-11-15
+2024-11-21,1223,Abierto Momentum Pymes,Zofingen Inv.,Independiente,Destino Esp.,PYME,ARS,0.999318,2024-11-20
+2024-11-20,910,Consultatio Inmobiliario FCIC Ley 27260,Consultatio G.F.C.I,Independiente,,Sin clasificar,USD,28408.8,2024-11-14
+2024-11-20,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9450.4,2024-11-15
+2024-11-20,1024,Zofingen Renta Fija Dólar,Zofingen Inv.,Independiente,Renta Fija,RF USD CP,USD,55.0818,2024-11-19
+2024-11-19,910,Consultatio Inmobiliario FCIC Ley 27260,Consultatio G.F.C.I,Independiente,,Sin clasificar,USD,28408.8,2024-11-14
+2024-11-19,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9450.4,2024-11-15
+2024-11-15,910,Consultatio Inmobiliario FCIC Ley 27260,Consultatio G.F.C.I,Independiente,,Sin clasificar,USD,28408.8,2024-11-14
+2024-11-15,1024,Zofingen Renta Fija Dólar,Zofingen Inv.,Independiente,Renta Fija,RF USD CP,USD,56.5276,2024-11-14
+2024-11-14,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9450.4,2024-11-08
+2024-11-13,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9450.4,2024-11-08
+2024-11-13,1024,Zofingen Renta Fija Dólar,Zofingen Inv.,Independiente,Renta Fija,RF USD CP,USD,57.5441,2024-11-12
+2024-11-12,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9450.4,2024-11-08
+2024-11-12,1496,Argentaria BAVSA Global,BAVSA,Independiente,Renta Mixta,RM y Otros ARS,ARS,3824.26,2024-11-11
+2024-11-11,750,SBS Renta Dólar Argentina,SBS,Independiente,Renta Fija,RF USD corp loc,USD,46482.7,2024-11-08
+2024-11-11,753,SBS Renta Dólar Latam,SBS,Independiente,Renta Fija,RF USD GL Inc ARG,USD,22584.7,2024-11-08
+2024-11-11,944,Adcap Renta Dolar,Adcap,Independiente,Renta Fija,RF USD GL Inc ARG,USD,19783.4,2024-11-08
+2024-11-11,896,SBS Renta Patrimonio,SBS,Independiente,Renta Fija,RF USD corp loc,USD,14673.5,2024-11-08
+2024-11-11,1252,SBS Renta Mixta III,SBS,Independiente,Renta Fija,RF USD GL Inc ARG,USD,13100.2,2024-11-08
+2024-11-11,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9450.4,2024-11-08
+2024-11-07,423,FBA Horizonte,BBVA,Bancaria,Renta Fija,RF USD Linked,ARS,16250,2024-11-05
+2024-11-07,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9450.4,2024-11-01
+2024-11-05,376,FBA Renta Fija Pesos II,BBVA,Bancaria,T+1,T+1,ARS,127706,2024-11-04
+2024-11-05,1049,FBA Renta Fija Dólar I,BBVA,Bancaria,Renta Fija,RF USD GL Inc ARG,USD,85920.3,2024-11-04
+2024-11-05,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9450.4,2024-11-01
+2024-11-04,1227,Dracma FCIC Inmobiliario,Dracma,Independiente,,Sin clasificar,ARS,9450.4,2024-11-01
